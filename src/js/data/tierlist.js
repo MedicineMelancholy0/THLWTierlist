@@ -818,7 +818,7 @@ dataSet[dataSetVersion].characterData = [
   },
   { 
   name: "LS.1 Reimu", 
-  img: "ls.1 marisa.webp", 
+  img: "ls.1 reimu.webp", 
   tier: "S", 
   opts: { e: true, heal: true },
   explanation: {
