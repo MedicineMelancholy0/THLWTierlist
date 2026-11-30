@@ -612,6 +612,29 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   // start of S
+    { 
+    name: "LS.1 Marisa", 
+    img: "ls.1 marisa.webp", 
+    tier: "S", 
+    opts: { e: true, heal: true },
+    explanation: {
+      pros: [
+        "Very good buffs per gauge paired with atk anoms and sufficient scaling, 40% damage to res and being insanely slow that makes it super easy to use her as damage dealer.",
+        "5CD +3 Party Barriers (3T)!"
+      ],
+      mixed: [
+        "Gimmick isn't that strong practically in DS but it doesn't matter too much for her."
+      ],
+      cons: [
+        "Cannot inflict anomalies in skills in which she is required to be paired with a 7/7 breaker and random self-fast in S3 that further restricts her pairing",
+        "%crit def down is basically unusable in DS and is not worth much overall",
+        "Ass anti that hurts her damage role"
+      ],
+      dates: [
+        "Last updated 30/11/2026"
+      ]
+    }
+  },
   { 
     name: "Cf1# Koishi", 
     img: "cf1 koishi.webp", 
@@ -793,6 +816,29 @@ dataSet[dataSetVersion].characterData = [
       ]
     }
   },
+  { 
+  name: "LS.1 Reimu", 
+  img: "ls.1 marisa.webp", 
+  tier: "S", 
+  opts: { e: true, heal: true },
+  explanation: {
+    pros: [
+      "Good buffs per gauge paired with atk anoms, 60% damage to res and being insanely slow that makes it super easy to use her as a damage dealer (what the deja vu)",
+      "Stun Utility!"
+    ],
+    mixed: [
+      "Gimmick isn't impactful in DS but innate kit is strong enough to mitigate the problem.",
+      "Lower damage ceiling but again, generally sufficient damage."
+    ],
+    cons: [
+      "Cannot inflict anomalies in skills in which she is required to be paired with a 7/7 breaker and random self-fast in S3 that further restricts her pairing",
+      "Ass anti that hurts her damage role but her line 6 hits quite a lot which resembles Shecc/Nursen"
+    ],
+    dates: [
+      "Last updated 30/11/2026"
+    ]
+  }
+},
 {
   name: "C5> Hecatia",
   img: "spring hecatia.webp",
@@ -8411,5 +8457,16 @@ dataSet[dataSetVersion].characterData = [
         "Has more party P and supp than her dumpling gf"
       ]
     }
+  },
+  { 
+  name: "Aa Satori", 
+  img: "aa satori.webp", 
+  tier: "Yukkuri", 
+  opts: { spd: true, y: true },
+  explanation: {
+    pros: [
+      "she has agi reso + agi up????"
+    ]
   }
+}
 ];
