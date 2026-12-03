@@ -932,30 +932,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "Lr Aya", 
-    img: "zenki.webp", 
-    tier: "S", 
-    opts: { tec: true, u: true },
-    explanation: {
-      pros: [
-        "Obscene Damage Across both her AoE and Last Word supported by Good Killers and a Shiny New BIS, along with having good self-sustainability.",
-        "Spamming Debuffs across her kit makes her valuable on all 3 gauges supported by Fast AoE Breaks and Praecards. New D-Card helps her support too.",
-        "Good Utility throughout her Kit"
-      ],
-      mixed: [
-        "Killers, while Numerically Wide, are somewhat Unconventional in use. Would like to have Youkai Killer for Full Consistency, as her damage very quickly falls off killer.",
-        "Being disjointed between Wood on AoE and Earth on her LW makes only one usable at a time, usually having her AoE being more valuable while her LW often can't be used to its full potential. Still, it has much use outside of just damage so it's okay.",
-        "Breaks are just average (5/3) combined with not having innate 3p meaning you NEED to pair her with a burn inflictor with some party P rather than having her act as a psuedo-geng."
-      ],
-      cons: [
-        "On top of the above issues, really needs more Yin and Crit Atk to maximize her damage."
-      ],
-      extra: [
-        "Very underrated character especially post rein and d-cards. A bit limited by killers (@@@) and pairings but otherwise tends to destroys stages that she hits killer on lol."
-      ]
-    }
-  },
-  { 
     name: "A9.4& Sakuya", 
     img: "a9.4& sakuya.webp", 
     tier: "S", 
@@ -1146,25 +1122,6 @@ dataSet[dataSetVersion].characterData = [
       extra: [
         "expounding on the first ?; not only does she have killer issue but when used as the unit to absorb buffs (her better role if aligned), she seriously just runs out of yin attack and crit attack too fast. supplemented by cards somewhat, but its why shes here. In theory she works but she ends up unable to push her damage far enough.",
         "Notable teammates: L80 Kasen, C3int Reisen, Gengetsu, C8<< Kokoro, F1 Marisa",
-      ]
-    }
-  },
-  { 
-    name: "L80 Kokoro", 
-    img: "l80 kokoro.webp", 
-    tier: "S", 
-    opts: { r: true, atk: true },
-    explanation: {
-      pros: [
-        "Great Damage Output Across the Board",
-        "Good Utility (7 AoE Breaks), Good Self Buffs"
-      ],
-      mixed: [
-        "Killers are Passable but flawed (similar to Sprae)",
-        "Tends to have Weirdly Selfish Buffs"
-      ],
-      cons: [
-        "Wants more Innate Debuffs (UNLESS YOU PULL HER BANNER CARD, WHICH CAN REMEDY THAT)"
       ]
     }
   },
@@ -1672,6 +1629,25 @@ dataSet[dataSetVersion].characterData = [
       ]
     }
   },
+  { 
+    name: "L80 Kokoro", 
+    img: "l80 kokoro.webp", 
+    tier: "A", 
+    opts: { r: true, atk: true },
+    explanation: {
+      pros: [
+        "Great Damage Output Across the Board",
+        "Good Utility (7 AoE Breaks), Good Self Buffs"
+      ],
+      mixed: [
+        "Killers are Passable but flawed (similar to Sprae)",
+        "Tends to have Weirdly Selfish Buffs"
+      ],
+      cons: [
+        "Wants more Innate Debuffs (UNLESS YOU PULL HER BANNER CARD, WHICH CAN REMEDY THAT)"
+      ]
+    }
+  },
   {
     name: "L80 Nue",
     img: "l80 nue.webp",
@@ -1977,6 +1953,31 @@ dataSet[dataSetVersion].characterData = [
       ],
       extra: [
         "Not included in tiering, but actual use may prove difficult as there are few actual characters that work with her. Yang units with Party P that go after her with good AoEs are few and far between. Pink Flan, Ekari, Mv Sanae might work if you can get around the anomaly difference. Sadly Yang/Blind is an extremely underdeveloped archetype where the only characters are Gunko (no party p, is spd, bad killer) and mugetsu (is spd, bad killer). And freaki ig "
+      ]
+    }
+  },
+  { 
+    name: "Lr Aya", 
+    img: "zenki.webp", 
+    tier: "A", 
+    opts: { tec: true, u: true },
+    explanation: {
+      pros: [
+        "Obscene Damage Across both her AoE and Last Word supported by Good Killers and a Shiny New BIS, along with having good self-sustainability.",
+        "Spamming Debuffs across her kit makes her valuable on all 3 gauges supported by Fast AoE Breaks and Praecards. New D-Card helps her support too.",
+        "Good Utility throughout her Kit"
+      ],
+      mixed: [
+        "Killers, while Numerically Wide, are somewhat Unconventional in use. Would like to have Youkai Killer for Full Consistency, as her damage very quickly falls off killer.",
+        "Being disjointed between Wood on AoE and Earth on her LW makes only one usable at a time, usually having her AoE being more valuable while her LW often can't be used to its full potential. Still, it has much use outside of just damage so it's okay.",
+        "Breaks are just average (5/3) combined with not having innate 3p meaning you NEED to pair her with a burn inflictor with some party P rather than having her act as a psuedo-geng."
+      ],
+      cons: [
+        "On top of the above issues, really needs more Yin and Crit Atk to maximize her damage.",
+        "Res damage is honestly not great and she lacks a lot of the buffs to make up for it usually."
+      ],
+      extra: [
+        "Very underrated character especially post rein and d-cards. A bit limited by killers (@@@) and pairings but otherwise tends to destroys stages that she hits killer on lol."
       ]
     }
   },
@@ -3755,36 +3756,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "L80 Mokou",
-    img: "l80 mokou.webp",
-    tier: "C",
-    opts: { heal: true, r: true },
-    explanation: {
-      pros: [
-        "The Primary Appeal of her Kit is her Yang Def and Atk II Buffs for the Party which can go a long way with proper support",
-        "Has up to 5 Def Down on her Last Word with innate debuff + Barrier Status card"
-      ],
-      boons: [
-        "Immortal vs. 1 unit"
-      ],
-      mixed: [
-        "Generally lacks Utility outside of Party Acc on Graze, Graze restoration and her 2 Unbinds"
-      ],
-      cons: [
-        "Skill 2 Combined P, Yang Attack and Unbinds which can make her practical use very limited in situations where you want them to be spread out",
-        "Extremely bad Rank I buffs between Gauges made exponentially worse by being Dual Scaling as well as having 0 Crit Attack and Very Few Innate Yang Atk Buffs",
-        "High Damage Potential is further limited by having her Gensokyo killers being secondary while her p0 killers on her AoE and Last Word are virtually nonexistent (yes even if they're Para Pres, see FAQ)"
-      ],
-      nitpick: [
-        "Extremely Long LW"
-      ],
-      extra: [
-        "Immortal vs. Solo Enemy",
-        "Basically she is now an EBR merchant like the other recently buffed old relics."
-      ]
-    }
-  },
-  {
     name: "L80 Junko",
     img: "l80 junko.webp",
     tier: "C",
@@ -5402,6 +5373,36 @@ dataSet[dataSetVersion].characterData = [
       cons: [
         "Terrible Spellcard Damage",
         "In practice cant buff or debuff properly so just kinda does nothing if you dont babysit her"
+      ]
+    }
+  },
+  {
+    name: "L80 Mokou",
+    img: "l80 mokou.webp",
+    tier: "D",
+    opts: { heal: true, r: true },
+    explanation: {
+      pros: [
+        "The Primary Appeal of her Kit is her Yang Def and Atk II Buffs for the Party which can go a long way with proper support",
+        "Has up to 5 Def Down on her Last Word with innate debuff + Barrier Status card"
+      ],
+      boons: [
+        "Immortal vs. 1 unit"
+      ],
+      mixed: [
+        "Generally lacks Utility outside of Party Acc on Graze, Graze restoration and her 2 Unbinds"
+      ],
+      cons: [
+        "Skill 2 Combined P, Yang Attack and Unbinds which can make her practical use very limited in situations where you want them to be spread out",
+        "Extremely bad Rank I buffs between Gauges made exponentially worse by being Dual Scaling as well as having 0 Crit Attack and Very Few Innate Yang Atk Buffs",
+        "High Damage Potential is further limited by having her Gensokyo killers being secondary while her p0 killers on her AoE and Last Word are virtually nonexistent (yes even if they're Para Pres, see FAQ)"
+      ],
+      nitpick: [
+        "Extremely Long LW"
+      ],
+      extra: [
+        "Immortal vs. Solo Enemy",
+        "Basically she is now an EBR merchant like the other recently buffed old relics."
       ]
     }
   },
