@@ -612,29 +612,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   // start of S
-    { 
-    name: "LS.1 Marisa", 
-    img: "ls.1 marisa.webp", 
-    tier: "S", 
-    opts: { e: true, heal: true },
-    explanation: {
-      pros: [
-        "Very good buffs per gauge paired with atk anoms and sufficient scaling, 40% damage to res and being insanely slow that makes it super easy to use her as damage dealer.",
-        "5CD +3 Party Barriers (3T)!"
-      ],
-      mixed: [
-        "Gimmick isn't that strong practically in DS but it doesn't matter too much for her."
-      ],
-      cons: [
-        "Cannot inflict anomalies in skills in which she is required to be paired with a 7/7 breaker and random self-fast in S3 that further restricts her pairing",
-        "%crit def down is basically unusable in DS and is not worth much overall",
-        "Ass anti that hurts her damage role"
-      ],
-      dates: [
-        "Last updated 30/11/2026"
-      ]
-    }
-  },
   { 
     name: "Cf1# Koishi", 
     img: "cf1 koishi.webp", 
@@ -656,6 +633,29 @@ dataSet[dataSetVersion].characterData = [
       ],
       extra: [
         "You use her as a gap filler seemingly? Her usage is hard to judge because she is prone to frauding out at any given opportunity. She is an example of a unit who is too min maxed, with barely enough of everything to get the job done...yet if there is any resistance to her she sort of dies? I will be looking into out of ele preformance overtime as her util would ordinarily stop that from happening. usually more raw damage (cz2) or over abundance of util (exmamizou, mvmu, etc) would prevent such issues but they don't here. give me time please"
+      ]
+    }
+  },
+  { 
+    name: "LS.1 Marisa", 
+    img: "ls.1 marisa.webp", 
+    tier: "S", 
+    opts: { e: true, def: true },
+    explanation: {
+      pros: [
+        "Very good buffs per gauge paired with atk anoms and sufficient scaling, 40% damage to res and being insanely slow that makes it super easy to use her as damage dealer.",
+        "5CD +3 Party Barriers (3T)!"
+      ],
+      mixed: [
+        "Gimmick isn't that strong practically in DS but it doesn't matter too much for her."
+      ],
+      cons: [
+        "Cannot inflict anomalies in skills in which she is required to be paired with a 7/7 breaker and random self-fast in S3 that further restricts her pairing",
+        "%crit def down is basically unusable in DS and is not worth much overall",
+        "Ass anti that hurts her damage role"
+      ],
+      dates: [
+        "Last updated 30/11/2026"
       ]
     }
   },
