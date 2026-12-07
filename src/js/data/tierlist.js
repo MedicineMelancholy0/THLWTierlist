@@ -1515,6 +1515,29 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "C5= Yuuka",
+    img: "c5= yuuka.webp",
+    tier: "A",
+    opts: { dbf: true, e: true },
+    explanation: {
+      pros: [
+        "Perm Yin Def Down being permanently usable always, easy-to-utilize skill matchups that assists her LW damage",
+        "Really good damage in LW which is further supported by the bulk debuffs in skill and Damage to Res + Killer"
+      ],
+      cons: [
+        "The usual Debuff having absolutely zero buffs makes her role of AoE nuking super gutted, AoE primary killer is also really bad so with that paired, she can't really nuke as well as Shecc/Nursen/Flutemu with the same issues (can still nuke in prim anti with decent support)."
+      ],
+      mixed: [
+        "Can stun but... her stuns aren't exactly reliable outside of LW which is still good utility but inconsistent so it just exists (as if you'll ever use this outside of ds120/ebr)",
+        "Isn't immune to paralyze herself (lol)",
+        "Yin freeze... no one is yin freeze (oh I wonder). She doesn't need to use skill 1 but in that case, she would need a 7/7 breaker"
+      ],
+      dates: [
+        "Last updated 7/12/2026"
+      ]
+    }
+  },
+  {
     name: "C3' Nemuno",
     img: "c3' nemuno.webp",
     tier: "A",
