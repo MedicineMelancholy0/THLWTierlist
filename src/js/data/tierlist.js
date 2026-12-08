@@ -1001,32 +1001,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "Lm1 Maribel (Mugetsu)", 
-    img: "mugetsu.webp", 
-    tier: "S", 
-    opts: { spd: true, r: true },
-    explanation: {
-      pros: [
-        "High-Damaging Last Word with Early Breaks and Debuffs",
-        "Powerful Yang and Crit Support throughout all Gauges thanks to her Kit and Card Options",
-        "Generally Great Party P and Breaking Utility (7/4) also supported by having Good Debuffs on All Attacks"
-      ],
-      mixed: [
-        "In general, she will tend to struggle if you burn her skills early as her last word buffing isnt very helpful at enabling her own nuking",
-        "Niche Resonance limits pairing and doesn't give as much Damage Amplification vs. Modern Rank II-Era Buffs"
-      ],
-      cons: [
-        "Having Bad Self Anomaly Infliction is a genuine concern now as it can really limit her pairings, especially seeing as her AoE lacks a Poison Break thus hurting her role as a Universal Yang Buffer",
-        "Horrible AoE Spellcard Damage"
-      ],
-      nitpick: [
-        "Can't Quite take advantage of her Excessive Crit Acc Buffs",
-        "Needs to use extremely rare and tedious to grind cards to get her Ekari tier support (not accounting tediousness of cards into tiering it is just annoying)",
-        "Not Freeze/Para Immune"
-      ]
-    }
-  },
-  { 
   name: "A14.5& Mamizou", 
   img: "A15.5& Mamizou.webp", 
   tier: "S", 
@@ -1653,6 +1627,32 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
+    name: "Lm1 Maribel (Mugetsu)", 
+    img: "mugetsu.webp", 
+    tier: "A", 
+    opts: { spd: true, r: true },
+    explanation: {
+      pros: [
+        "High-Damaging Last Word with Early Breaks and Debuffs",
+        "Powerful Yang and Crit Support throughout all Gauges thanks to her Kit and Card Options",
+        "Generally Great Party P and Breaking Utility (7/4) also supported by having Good Debuffs on All Attacks"
+      ],
+      mixed: [
+        "In general, she will tend to struggle if you burn her skills early as her last word buffing isnt very helpful at enabling her own nuking",
+        "Niche Resonance limits pairing and doesn't give as much Damage Amplification vs. Modern Rank II-Era Buffs"
+      ],
+      cons: [
+        "Having Bad Self Anomaly Infliction is a genuine concern now as it can really limit her pairings, especially seeing as her AoE lacks a Poison Break thus hurting her role as a Universal Yang Buffer",
+        "Horrible AoE Spellcard Damage"
+      ],
+      nitpick: [
+        "Can't Quite take advantage of her Excessive Crit Acc Buffs",
+        "Needs to use extremely rare and tedious to grind cards to get her Ekari tier support (not accounting tediousness of cards into tiering it is just annoying)",
+        "Not Freeze/Para Immune"
+      ]
+    }
+  },
+  { 
     name: "L80 Kokoro", 
     img: "l80 kokoro.webp", 
     tier: "A", 
@@ -1798,47 +1798,6 @@ dataSet[dataSetVersion].characterData = [
       extra: [
         "She is used as a joker card; you throw her into any stage to nuke and she doesn't do much else.",
         "That nuke is great though"
-      ]
-    }
-  },
-  {
-    name: "A15& Clownpiece",
-    img: "a16& clownpiss.webp",
-    tier: "A",
-    opts: { tec: true, ex: true },
-    explanation: {
-      pros: [
-        "Killers hit more than you'd expect",
-        "Exceptional Breaking Ability",
-        "Actually Great Supportive Ability and debuffing somehow"
-      ],
-      cons: [
-        "Tends to Fall Short in terms of Personal Damage due to low base power and dual setup issues",
-        "No sources of Acc"
-      ],
-      mixed: [
-        "She is mini-gengetsu in terms of breaking and support/util, HOWEVER as she lacks spd anoms she will require careful agi manipulation (for ds100) and/or stalling (for 120). This isn't too hard with Prae Cards and you can generally make it work however it might make some situations more difficult to work with than they should be"
-      ],
-      extra: [
-        "Similar use to C8<< Kokoro wherein she has the gengetsu-esque util/support but falls short in terms of damage. Kokoro is still more realistically better but because we anti bias solo LW's (because those don't tend to work in practice) here she is."
-      ]
-    }
-  },
-  {
-    name: "A15.3& Doremy",
-    img: "a15.3& doremy.webp",
-    tier: "A",
-    opts: { def: true, ex: true },
-    explanation: {
-      pros: [
-        "Overall Good Damage with Good Killers across the Board",
-        "Good Overall Buffing Throughout her Kit makes said damage actually achievable, decent overall support/util in addition"
-      ],
-      cons: [
-        "Extremely Disjointed Elements kills her practical immensely really ruining her."
-      ],
-      nitpicks: [
-        "Evil Self Yin Atk on AoE"
       ]
     }
   },
@@ -2887,6 +2846,47 @@ dataSet[dataSetVersion].characterData = [
       mixed: [
         "Breaks are a bit below Average",
         "Killers are still Very Unconventional and Inconsistent aside from God"
+      ]
+    }
+  },
+  {
+    name: "A15& Clownpiece",
+    img: "a16& clownpiss.webp",
+    tier: "B",
+    opts: { tec: true, ex: true },
+    explanation: {
+      pros: [
+        "Killers hit more than you'd expect",
+        "Exceptional Breaking Ability",
+        "Actually Great Supportive Ability and debuffing somehow"
+      ],
+      cons: [
+        "Tends to Fall Short in terms of Personal Damage due to low base power and dual setup issues",
+        "No sources of Acc"
+      ],
+      mixed: [
+        "She is mini-gengetsu in terms of breaking and support/util, HOWEVER as she lacks spd anoms she will require careful agi manipulation (for ds100) and/or stalling (for 120). This isn't too hard with Prae Cards and you can generally make it work however it might make some situations more difficult to work with than they should be"
+      ],
+      extra: [
+        "Similar use to C8<< Kokoro wherein she has the gengetsu-esque util/support but falls short in terms of damage. Kokoro is still more realistically better but because we anti bias solo LW's (because those don't tend to work in practice) here she is."
+      ]
+    }
+  },
+  {
+    name: "A15.3& Doremy",
+    img: "a15.3& doremy.webp",
+    tier: "B",
+    opts: { def: true, ex: true },
+    explanation: {
+      pros: [
+        "Overall Good Damage with Good Killers across the Board",
+        "Good Overall Buffing Throughout her Kit makes said damage actually achievable, decent overall support/util in addition"
+      ],
+      cons: [
+        "Extremely Disjointed Elements kills her practical immensely really ruining her."
+      ],
+      nitpicks: [
+        "Evil Self Yin Atk on AoE"
       ]
     }
   },
