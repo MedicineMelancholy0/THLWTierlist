@@ -386,6 +386,33 @@ dataSet[dataSetVersion].characterData = [
       ]
     }
   },
+  {
+    name: "C5= Keine",
+    img: "c5= keine.webp",
+    tier: "SS",
+    opts: { tec: true, e: true },
+    explanation: {
+      pros: [
+        "70% Damage to Res, literally fb by herself and low agi makes it really easy for her to be usable as an AoE nuker",
+        "Good Killer in LW and Malice card + %Ele Dmg Up gimmick spells certain death to G3",
+        "A lot of barrier support and breaks a lot as utility",
+        "Excessive anomaly inflict actually helps her if the stage is either Burn or Freeze immune (which is a problem for most techs), effectively making her a 7/4 fast break nuker (in such situations"
+      ],
+      nitpick: [
+        "Her AoE anomaly break is actually a bit later than the usual tech epic so there might be a problem with her role"
+      ],
+      cons: [
+        "Ass AoE killers accompanied by really low buff count (w/ self fast turn 1) makes nuking fairly undesirable but it's her support's job to set her up (preferably one with self fast and large buff counts + sp, i.e villainflan, nursen, cs2)",
+        "Her supportive breaker role is basically nonexistent, don't use her for this (unless your aoe nuker has plenty of buffs in that case then... why are you using her)"
+      ],
+      extra: [
+        "Note: NN was bored and made the first 11/11 breaker (even if it's more like 14/8). We need to test her because this is very similar to liveflan lol"
+      ],
+      dates: [
+        "Last updated 14/12/2026"
+      ]
+    }
+  },
   { 
     name: "Cb3# Reisen", 
     img: "cb3 reisen.webp", 
