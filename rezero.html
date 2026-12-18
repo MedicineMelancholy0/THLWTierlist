@@ -1,0 +1,81 @@
+<html class="system">
+
+<head>
+  <link rel="shortcut icon" href="/THLWTierlist/src/assets/medi.ico" type="image/x-icon">
+  <link rel="icon" href="/THLWTierlist/src/assets/medi.ico" type="image/x-icon">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <meta property="og:site_name" content="Re:Zero Public Web Novel Re-Host">
+  <meta property="og:description" content="Re-Host WCT WN Chapters">
+  <meta property="og:image" content="https://i.postimg.cc/yxr7MKrw/148526778-p0.png">
+  
+  <title>Re:Uploaded WCT Translations</title>
+
+  <link rel="stylesheet" type="text/css" href="/THLWTierlist/src/css/styles.css">
+  <script src="/THLWTierlist/src/js/data/tierlist.js" defer></script>
+</head>
+
+<body>
+    <div id="bg-overlay"></div>
+    <div class="Frontpage">
+
+    <div class="theme-toggle">
+      <input type="radio" id="mode_dark" name="mode" value="dark">
+      <label for="mode_dark" aria-label="Switch to dark mode">Dark Mode</label>
+      <input type="radio" id="mode_light" name="mode" value="light">
+      <label for="mode_light" aria-label="Switch to light mode">Light Mode</label>
+    </div>
+    </div>
+    </div>
+
+    <script>
+      const savedTheme = localStorage.getItem('siteTheme');
+      if (savedTheme === 'dark') {
+        document.getElementById('mode_dark').checked = true;
+      } else if (savedTheme === 'light') {
+        document.getElementById('mode_light').checked = true;
+      }
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+          const darkRadio = document.getElementById('mode_dark');
+          const lightRadio = document.getElementById('mode_light');
+          const savedTheme = localStorage.getItem('siteTheme');
+
+          // 1. Restore saved theme or default based on system dark mode preference
+          if (savedTheme === 'dark') {
+            darkRadio.checked = true;
+          } else if (savedTheme === 'light') {
+            lightRadio.checked = true;
+          } else {
+            // Fallback if user has no saved theme preference
+            if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+              darkRadio.checked = true;
+            } else {
+              lightRadio.checked = true;
+            }
+          }
+
+          // 2. Save theme to localStorage whenever toggled on this page
+          darkRadio.addEventListener('change', () => {
+            if (darkRadio.checked) localStorage.setItem('siteTheme', 'dark');
+          });
+          lightRadio.addEventListener('change', () => {
+            if (lightRadio.checked) localStorage.setItem('siteTheme', 'light');
+          });
+        });
+      </script>
+
+    <div class="quick-access-bar">
+    <a href="https://medicinemelancholy0.github.io/THLWTierlist/form" class="quick-btn">Arc 9: Light of a Nameless Star</a>
+    <button class="quick-btn" id="back-to-top-btn" onclick="scrollToTop()">↑ Top</button>
+    </div>
+
+    <div style="text-align:center;">
+      <h1><b>Read Re:One Translations Here</b></h1>
+      </div>
+
+</body>
