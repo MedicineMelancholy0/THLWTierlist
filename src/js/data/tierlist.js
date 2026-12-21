@@ -1007,27 +1007,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "A13& Seiga", 
-    img: "a13& seiga.webp", 
-    tier: "S", 
-    opts: { dest: true, ex: true },
-    explanation: {
-      pros: [
-        "High Damage Across the Board complemented by Ikaruga and Good Killer",
-        "7 AoE break made even better by having good buffs through her kit. 2 Party Crit Acc II gives her 4 NLM lines and helps party damage significantly."
-      ],
-      mixed: [
-        "Buff Counts are good but she would like better buffs between gauges (particularly in agility)"
-      ],
-      cons: [
-        "Accuracy and SP issues do hurt her consistency, ruining her breaking niche"
-      ],
-      extra: [
-        "Gets a lot from the P Luck Buff"
-      ]
-    }
-  },
-  { 
   name: "A14.5& Mamizou", 
   img: "A15.5& Mamizou.webp", 
   tier: "S", 
@@ -1053,6 +1032,27 @@ dataSet[dataSetVersion].characterData = [
     ]
   }
 },
+  { 
+    name: "A13& Seiga", 
+    img: "a13& seiga.webp", 
+    tier: "S", 
+    opts: { dest: true, ex: true },
+    explanation: {
+      pros: [
+        "High Damage Across the Board complemented by Ikaruga and Good Killer",
+        "7 AoE break made even better by having good buffs through her kit. 2 Party Crit Acc II gives her 4 NLM lines and helps party damage significantly."
+      ],
+      mixed: [
+        "Buff Counts are good but she would like better buffs between gauges (particularly in agility)"
+      ],
+      cons: [
+        "Accuracy and SP issues do hurt her consistency, ruining her breaking niche"
+      ],
+      extra: [
+        "Gets a lot from the P Luck Buff"
+      ]
+    }
+  },
   { 
     name: "C3≥ Nitori", 
     img: "mech nitori.webp", 
@@ -1779,6 +1779,26 @@ dataSet[dataSetVersion].characterData = [
       ],
       mixed: [
         "Will want much more P and Crit Atk to maximize her breaking and damage, which is fine for trios but prevents her from going higher"
+      ]
+    }
+  },
+  { 
+    name: "A8& Eirin", 
+    img: "a8& eirin.webp", 
+    tier: "A", 
+    opts: { ex: true, tec: true },
+    explanation: {
+      pros: [
+        "Has 7/7 Breaks like any competent Tec unit with a great amount of Agi to necessitate it."
+      ],
+      mixed: [
+        "While her killers are AWESOME, her damage tends to be very bad. She is too fast to be used as a nuker 99% of the time. Low scaling and doesn't even have Dmg to Eff or Res"
+      ],
+      cons: [
+        "In addition to having subpar damage her support is also pretty bad, mostly on gauge 2. So she tends to die there as she generally has nothing to work with on that gauge."
+      ],
+      dates: [
+        "Last updated 21/12/2026"
       ]
     }
   },
@@ -4216,6 +4236,24 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "D8.-5 Youmu",
+    img: "d8.-5 youmu.webp",
+    tier: "C",
+    opts: { atk: true, b: true },
+    explanation: {
+      pros: [
+        "High Agi Buffs and has 4 AoE Burn"
+      ],
+      cons: [
+        "Basically has no other kinds of buffs",
+        "Doesn't work well as an AoE Nuke also in part because she likes to debuff herself???"
+      ],
+      dates: [
+        "Last updated 21/12/2026"
+      ]
+    }
+  },
+  {
     name: "B2 Junko",
     img: "b2 junko.webp",
     tier: "C",
@@ -5210,32 +5248,6 @@ dataSet[dataSetVersion].characterData = [
         "Her Yin Def II Down is ST for no reason",
         "Lacks Quick",
         "You either debuff or you break, no in between with this unit thanks to how her skills work. Kind of defeats her entire point"
-      ]
-    }
-  },
-  {
-    name: "C3 Komachi",
-    img: "c3 komatits.webp",
-    tier: "D",
-    opts: { atk: true, e: true },
-    explanation: {
-      pros: [
-        "Self Setup is slightly more ok(?)"
-      ],
-      boons: [
-        "Competent ST LW (On Swimsuit)"
-      ],
-      mixed: [
-        "Gimmick is extremely niche"
-      ],
-      cons: [
-        "ST LW? On an Efes? REALLY???",
-        "Bad Killers (the sole unit they overlap is c3 youmu)",
-        "Extremely Selfish Buffs"
-      ],
-      extra: [
-        "Now capable of AoE anom breaks",
-        "\"4+ Game\" with that LW cutin..."
       ]
     }
   },
@@ -7242,6 +7254,32 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   // E tier
+  {
+    name: "C3 Komachi",
+    img: "c3 komatits.webp",
+    tier: "E",
+    opts: { atk: true, e: true },
+    explanation: {
+      pros: [
+        "Self Setup is slightly more ok(?)"
+      ],
+      boons: [
+        "Competent ST LW (On Swimsuit)"
+      ],
+      mixed: [
+        "Gimmick is extremely niche"
+      ],
+      cons: [
+        "ST LW? On an Efes? REALLY???",
+        "Bad Killers (the sole unit they overlap is c3 youmu)",
+        "Extremely Selfish Buffs"
+      ],
+      extra: [
+        "Now capable of AoE anom breaks",
+        "\"4+ Game\" with that LW cutin..."
+      ]
+    }
+  },
   { 
   name: "F1;4 Reimu", 
   img: "f1;4 Reimu.webp", 
