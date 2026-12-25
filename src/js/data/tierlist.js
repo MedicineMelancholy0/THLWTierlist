@@ -85,30 +85,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "Cs2# Satori", 
-    img: "cs2 satori.webp", 
-    tier: "EX", 
-    opts: { e: true, supp: true },
-    explanation: {
-      pros: [
-        "7 breaks 1 turn, with four on spell. In combination with amazing p up for cards and amazing combination of t1 buffs means she can outpace gengetsu in cases",
-        "Her card options are amazing especially helped by her over abundance of p up, letting her do every role outside of aoe damage perfectly with not one major gap",
-        "One of the best buff cheesers on the last gauge despite not having anom buffing, -4 yin def 45% wood anyone?"
-      ],
-      cons: [
-        "Her aoe damage is lacking in general, with questionable killers and even on killer the base damage is quite low for that role (as we compare aoe damage without t2 buffs since t2 buffs is what keeps aoe spell nuking relevant)"
-      ],
-      nitpick: [
-        "Breaks are Late and locked to 3p",
-        "Lacks Acc Between Gauges",
-        "For universal notes, while her base damage still isnt high enough to cheese out things at cap (like most of the tier) her buff cheesing for the last gauge is also much better, so she wont run into fraud issues where she just fails a last gauge kill in a duo comp (like nyfishi for example)"
-      ],
-      extra: [
-        "Usage: Look at the first pro listed, she is gengetsu effectively. The main realistic con is that her inflict skill is on her p skill and she needs 3p, but she has enough tools to get around that (p from anoms, another p skill), so while that may break some synergies if it works it will work better than gengetsu, crazy"
-      ]
-    }
-  },
-  { 
     name: "C3>> Toyohime", 
     img: "c3 toyohime.webp", 
     tier: "EX", 
@@ -203,6 +179,30 @@ dataSet[dataSetVersion].characterData = [
       ],
       dates: [
         "Last updated 30/10/2026"
+      ]
+    }
+  },
+  { 
+    name: "Cs2# Satori", 
+    img: "cs2 satori.webp", 
+    tier: "EX", 
+    opts: { e: true, supp: true },
+    explanation: {
+      pros: [
+        "7 breaks 1 turn, with four on spell. In combination with amazing p up for cards and amazing combination of t1 buffs means she can outpace gengetsu in cases",
+        "Her card options are amazing especially helped by her over abundance of p up, letting her do every role outside of aoe damage perfectly with not one major gap",
+        "One of the best buff cheesers on the last gauge despite not having anom buffing, -4 yin def 45% wood anyone?"
+      ],
+      cons: [
+        "Her aoe damage is lacking in general, with questionable killers and even on killer the base damage is quite low for that role (as we compare aoe damage without t2 buffs since t2 buffs is what keeps aoe spell nuking relevant)"
+      ],
+      nitpick: [
+        "Breaks are Late and locked to 3p",
+        "Lacks Acc Between Gauges",
+        "For universal notes, while her base damage still isnt high enough to cheese out things at cap (like most of the tier) her buff cheesing for the last gauge is also much better, so she wont run into fraud issues where she just fails a last gauge kill in a duo comp (like nyfishi for example)"
+      ],
+      extra: [
+        "Usage: Look at the first pro listed, she is gengetsu effectively. The main realistic con is that her inflict skill is on her p skill and she needs 3p, but she has enough tools to get around that (p from anoms, another p skill), so while that may break some synergies if it works it will work better than gengetsu, crazy"
       ]
     }
   },
