@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Touhou Lostword Community Tierlist</title>
   <meta name="description" content="The Official Touhou LostWord Community Tierlist by Medi and Hibi. View the #1 rated Tierlist of 2026 for Touhou LostWord Global.">
-  <meta name="keywords" content="Touhou LostWord tier list, THLW tierlist, Touhou LostWord best characters, LostWord TL, Touhou LostWord guide, lostword tierlist, thlw community tierlist, thlw tl, best touhou lostword characters, touhou lostword meta">
+  <meta name="keywords" content="Touhou LostWord tier list, THLW tierlist, Touhou LostWord best characters, LostWord TL, Touhou LostWord guide, lostword tierlist, thlw community tierlist, thlw tl, best touhou lostword characters, touhou lostword meta, 東方LostWord, 東方LostWord tier list, 東方LW tier list, 東方LostWord ティアリスト, touhou lostword jp tierlist, best touhou lostword tierlist, touhou lostword tierlist reddit">
   <meta name="google-site-verification" content="K23sVFWj_hCVviOn21yRcFfU64xJ0RxGsKVgloVvlUY" />
 
   <!-- Favicons -->
@@ -206,7 +206,7 @@
     
     <h1>Filter by Rarity</h1>
     <input type="checkbox" id="class9" value="p" onclick="filterPureChars()">
-    <label for="class9">Pure Fes</label>
+    <label for="class9">Pure/Dark Fes</label>
     <input type="checkbox" id="class10" value="e" onclick="filterEpicChars()">
     <label for="class10">Epic Fes</label>
     <input type="checkbox" id="class11" value="ph" onclick="filterPhChars()">
@@ -243,6 +243,8 @@
 
 </div>
 
+<!-- Stats -->
+
 <input type="checkbox" id="toggle-stats" class="visually-hidden-checkbox">
 <label for="toggle-stats" class="filters-toggle-label">Show/Hide Tier Statistics</label>
 
@@ -271,8 +273,37 @@
 
   </div>
 </div>
+<br>
 
-  <p>I think Bl4 (Cf1 Reimu) can be S given time. She needs to have proven feats but she's quite decent as basically the best pure breaker in the game.</p>
+  <div class="introtext">
+  <div style="text-align:center">
+  <h1>NEW INFO PLEASE REREAD FOR NOVEMBER 2026</h1>
+  <p>New players picking units from the start dash should pick as follows: Lr Aya and E1 Flandre from Ultra Fes, L80 Kasen and Yuyuko from Relic, C3 Yuyuko from Epic.</p>
+  <p>Reasoning: Lr Aya and E1 Flan benefit well from Yin Meta while also being relatively low investment making them easy for new players to use while scaling well later.</p>
+  <p>L80 Kasen is free 2x damage while scaling incredibly well as a nuker and buffer throughout all content in the game making her an extremely obvious choice. L80 Yuyuko similarly is vital for any stage of the game due to her Wood Weakness Inflict while functioning with 0 investment beyond skills.</p>
+  <p>C3 Yuyuko is an extremely potent Yang nuker that scales incredibly well for all content in the game.</p>
+  <br>
+  <p>Prioritize the new start dash banner (power prayer) by rerolling for mvkasen/mvyuyu/c3 yuyu in the banner, start clearing the story + events + perma events to get the other 2 you didn't get, if you somehow get all 3 before sparking, go for L80 Patchouli.</p>
+  <br>
+  <p>Also, Medi, the lead maintainer of the tierlist, has formally quit maintenance and THLW as a whole. This website will continue to remain maintained and active, as with our server. She will continue to remain as an observer. Hibi now retains full maintenance.</p>
+  </div>
+  </div>
+<br>
+
+<!-- PH -->
+<div class="tier-group" id="tier-group-EX">
+  <div class="tier-section">
+    <div class="tiers" onclick="toggleTierRow('PH')">
+      <img src="src/assets/tiers/ph.png" class="tier-banner" alt="PH Tier">
+    </div>
+    <div class="tier-expl" onclick="openModal('ph-tier-modal')">
+      Tier Explanation (ORDERED) <span class="unit-count">(0 Units)</span>
+    </div>
+  </div>
+
+  <div id="EX" class="tier-row"></div>
+  <hr class="tier-divider">
+</div>
 
 <!-- EX -->
 <div class="tier-group" id="tier-group-EX">
@@ -646,6 +677,10 @@
       exp.extra.forEach(e => body.innerHTML += `<p class="modal-p">${e}</p>`);
     }
 
+    if (exp.dates && exp.dates.length > 0) {
+      exp.dates.forEach(d => body.innerHTML += `<p class="modal-date">${d}</p>`);
+    }
+
     modal.style.display = "block";
   }
 
@@ -716,8 +751,8 @@
       </div>
       <div class="f-tier-col">
         - L1 Star<br>- L1 Luna<br>- L1 Sunny<br>- L1 Kasen<br>- L1 Akyuu<br>
-        - L1 Rei'sen<br>- L1 Yorihime<br>- A7 Alice<br>- B5 Medicine<br>- Y5 Tewi<br>
-        - L1 Medicine<br>- L1 Eirin<br>- A6 Alice
+        - L1 Rei'sen<br>- L1 Yorihime<br>- L1 Medicine<br>- L1 Eirin<br>
+        - A6 Alice<br>- A7 Alice<br>- A9 Aya<br>- Y5 Tewi
       </div>
     </div>
   </div>
@@ -750,7 +785,7 @@
   <img src='src/assets/chara/l1 kuro.png' alt='title1' width="150" height="60">
   <p><b>Kuro</b> - ✞︎☜︎☼︎✡︎📬︎ ✞︎☜︎☼︎✡︎📬︎ ✋︎☠︎❄︎☜︎☼︎☜︎💧︎❄︎✋︎☠︎☝︎</p>
 
-  <p>Tierlist Beta 0.1.1, Copyright @MedicineMelancholy0, Updated 17/8/2026</p>
+  <p>Tierlist Beta 0.1.4, Copyright @MedicineMelancholy0, Updated 2/11/2026</p>
   <p>Thank you to Fritty, Chonmi, Firework and Okina Nekomata for WebDev Assistance</p>
 
   <div id="expls" class="modal">
@@ -766,6 +801,62 @@
       <div class="con">
         <span class="close-btn" onclick="closeModal('changelog-modal')">&times;</span>
         <div class="sub-header header-pro">Changelog</div>
+        <p class="modal-p">21/12/26 ~ Added A8& Eirin to A and D8.-5 Youmu to C. Downtiered C3 Komachi to E.</p>
+        <p class="modal-p">14/12/26 ~ Added C5= Keine to SS.</p>
+        <p class="modal-p">7/12/26 ~ Added C5= Yuuka to A. Downtiered Lm1 Mugetsu to A. Downtiered A15& Clownpiece and A15.3& Doremy to B.</p>
+        <p class="modal-p">3/12/26 ~ Downtiered Lr Aya and L80 Kokoro to A. Downtiered L80 Mokou to D.</p>
+        <p class="modal-p">30/11/26 ~ Added LS.1 Reimu and Marisa to S. Added Aa Satori to Yukkuri.</p>
+        <p class="modal-p">20/11/26 ~ Added Lm1 Maribel (Yumemi) to High SS. Added S2.-5 Satori to B (honestly this is pretty generous). And... 
+        <ul class="modal-list">
+          <li>Highered Laa1 Marisa in S</li>
+          <li>Lowered C5> Miko in SS</li>
+          <li>Downtiered Cf1# Koishi, L0g Kanako, A6ae Rumia, and Ce9 Remilia to S</li>
+          <li>Downtiered C5> Zanmu, L0g Sanae, C3' Urumi, and Laa1 Sakuya to A.</li>
+          <li>Downtiered L80 Sanae, L80 Reimu, C3 Cirno, L10.1 Reimu, F1 Koishi, C5> Eiki, A10& Shizuha, A12& Nazrin, A12& Shou, C3lte Clownpiece, and Lr Ibaraki's Arm to B.</li>
+          <li>Downitered C5= Mokou, C3 Wakasagihime, C3 Tenshi, C3 Miko, C3 Byakuren, Villain Kokoro, Lr1 Shinki, L80 Sakuya, B3 Toyohime, B3 Sagume, E1 Koakuma, W2 Kanako, W5 Yuugi, and Z3 Satori to C.</li>
+        </ul>
+        <p class="modal-p">13/11/26 ~ Added Fall Megumu to High SS. Dropped C5> Miko to SS. Added L1 Shizuha to E. Highered Laa1 Marisa above Lr Aya in S. Downtiered L80 Aya to S. Downtiered C3 Remilia to D.</p>
+        <p class="modal-p">11/11/26 ~ Downtiered E1 Sakuya to D.</p>
+        <p class="modal-p">6/11/26 ~ Added Fall Mayumi to Mid SS and A16.8& Kasen (Ibaraki-Douji) to Low A.</p>
+        <p class="modal-p">3/11/26 ~ It continues
+        <ul class="modal-list">
+          <li>Downtiered A7& Lily, A6 Patchouli, B3;6 Eirin to D.</li>
+          <li>Added L1 Yorihime to E.</li>
+          <li>Downtiered A15& Seiran and C3 Reimu to B.</li>
+          <li>Downtiered A13 Miko to D.</li>
+          <li>Uptiered Villain Kokoro to B.</li>
+        </ul>
+        <p class="modal-p">2/11/26 ~ Rebellion Arc
+        <ul class="modal-list">
+          <li>Downtiered Gengetsu to SS</li>
+          <li>Reordered some of SS</li>
+          <li>Downtiered C5= Mokou, Lr1 Shinki, A13 Seiga, Both BP Yuyukos, BP Suika, BP Koishi, B3 Seiran, and A13 Seiga to B</li>
+          <li>Uptiered C3 Kagerou and Wakasagihime to B</li>
+          <li>Downtiered C5> Zanmu to S</li>
+          <li>Uptiered C8>> Yuuma and Cf1 Reimu to S</li>
+          <li>Downtiered C3int Yachie to A</li>
+          <li>Downtiered L80 Junko to C.</li>
+        </ul>
+        <p class="modal-p">23/10/26 ~ Added L0r Byakuren to EX above L80 Kasen and Laa1 Marisa to Mid S above EX Mamizou.</p>
+        <p class="modal-p">23/10/26 ~ Added A16ae Okina to EX and F1.-5 Reimu to D.</p>
+        <p class="modal-p">22/10/26 ~ Downtiered Cf1# Reimu and C3' Junko to B.</p>
+        <p class="modal-p">16/10/26 ~ Added T5 Orin to A and added L1 Nareko to E.</p>
+        <p class="modal-p">15/10/26 ~ Downtiered L80 Marisa to D.</p>
+        <p class="modal-p">14/10/26 ~ Downtiered L80 Koishi to D.</p>
+        <p class="modal-p">9/10/26 ~ Added L80 Nue to A (would be top of A if it was ordered btw)</p>
+        <p class="modal-p">3/10/26 ~ Uptiered A6& Cirno to C and A11 Koishi to D.</p>
+        <p class="modal-p">30/8/26 ~ Downtiered A9& Medicine and A13& Futo to C.</p>
+        <p class="modal-p">29/9/26 ~ Added D8 Alice to top EX (New top 1!), Added C8>> Yuuma to A, Uptiered C3>= Komachi to A (Finally)</p>
+        <p class="modal-p">24/9/26 ~ Added Villain Flandre to SS above Ce9 remi. Added A7& Yukari to B. Added B1-1 Reisen to D. Downtiered Villain Koishi and R8.-5 Youmu to D. Downtiered C3' Seiga and L80 Yuyuko to B.</p>
+        <p class="modal-p">22/9/26 ~ Uptiered A16ae Eternity Larva to S. Downtiered T5 Tenshi to D and Downtiered A9 Aya to F.</p>
+        <p class="modal-p">15/9/26 ~ Added C3lte Yuyuko to SS below L10.1 Flandre. Added H5 Yamame to D. Uptiered L80 Satori to B. Downtiered Lm1 Mima to B.</p>
+        <p class="modal-p">14/9/26 ~ Downtiered Cb3# Reisen back down to SS, Lowered C5> Miko to Bottom EX. Started investigation into Gengetsu's tier.</p>
+        <p class="modal-p">13/9/26 ~ Uptiered B3 Reisen to D, Uptiered B5 Medicine to E, Uptiered T5 Reisen to D.</p>
+        <p class="modal-p">8/9/26 ~ Downtiered A16& Satono to A.</p>
+        <p class="modal-p">7/9/26 ~ Added C3 Tewi to S and added A11& Kisume to B. Uptiered A6 Rumia to C.</p>
+        <p class="modal-p">1/9/26 ~ Downtiered C3 Yukari to A</p>
+        <p class="modal-p">31/8/26 ~ Added PH Eternity to A, Added C3lte Hisami to A, added Aa Sakuya to Bottom of Yukkuri</p>
+        <p class="modal-p">29/8/26 ~ Uptiered Cf1 Sanae to S and Downtiered C3int Ran to D</p>
         <p class="modal-p">21/8/26 ~ Added F1;4 Marisa to A, C3 Kagerou to C, Ar8 Youmu to D. Updated notes for L80 Sakuya.</p>
         <p class="modal-p">17/8/26 ~ Uptiered L1 Kyouko and Eika to E</p>
         <p class="modal-p">16/8/26 ~ Downtiered E1 Meiling to D</p>
@@ -926,6 +1017,18 @@
         <p class="modal-p"><b>Will you ever make a story card tierlist?</b></p>
         <p class="modal-p">No and we never will. The issue is, by design, theyre all supposed to be puzzle pieces. So the only real way to rate them is how often they can be used as such.</p>
 
+      </div>
+    </div>
+  </div>
+
+  <div id="ph-tier-modal" class="modal">
+    <div class="modal-overlay">
+      <div class="con">
+        <span class="close-btn" onclick="closeModal('ph-tier-modal')">&times;</span>
+        <div class="sub-header header-pro">PH Tier Explanation</div>
+        <p class="modal-p">
+          Characters that are universal in every aspect and are basically a must-have pairing for most units in the game, with next to no real flaws capable of holding them back even in anti-shill content. 
+        </p>
       </div>
     </div>
   </div>
@@ -1271,11 +1374,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <a href="https://forms.gle/ZNQekaaZD7ubDtpQ8" class="quick-btn" title="Now tracking 870+ forms! The form is checked roughly once per day, dms accepted asap, all data is valuable and will get a response. Some changes may take a bit due to schedule issues. You can also DM me on discord if you want. My @ is medicine.melancholy">Q&A Form</a>
   <a href="https://medicinemelancholy0.github.io/THLWTierlist/form" class="quick-btn">Responses</a>
   <div class="quick-btn" onclick="openModal('changelog-modal')">Changelog</div>
-  <div class="jtt">
-  <button class="tier-nav-btn" id="back-to-top-btn" onclick="scrollToTop()">
-    ↑ Back to Top
-  </button>
-  </div>
+  <button class="quick-btn" id="back-to-top-btn" onclick="scrollToTop()">↑ Top</button>
   <div class="search-container">
   <input
     type="text" 
@@ -1286,24 +1385,25 @@ document.addEventListener('DOMContentLoaded', () => {
   </div>
 </div>
 
+<!-- piss ass stats -->
 <script>
 
-const TIER_SCORES = { EX: 8, SS: 7, S: 6, A: 5, B: 4, C: 3, D: 2, E: 1 };
+const TIER_SCORES = { PH: 11, EX: 9, SS: 7.5, S: 6, A: 5, B: 3, C: 2, D: 1.5, E: 1 };
 
 const TIER_COLORS = {
-  EX: "#e91e8f", SS: "#8e5bd6", S: "#e8b4b8", A: "#f0af6e",
+  PH: "#e0b324", EX: "#e91e8f", SS: "#8e5bd6", S: "#e8b4b8", A: "#f0af6e",
   B: "#8fbf82", C: "#5aa9e6", D: "#6a41db", E: "#cf9a5c"
 };
 
-const SCORE_TIER_LABELS = { 8: "EX", 7: "SS", 6: "S", 5: "A", 4: "B", 3: "C", 2: "D", 1: "E" };
+const SCORE_TIER_LABELS = { 9: "PH", 8: "EX", 7: "SS", 6: "S", 5: "A", 4: "B", 3: "C", 2: "D", 1: "E" };
 function scoreToTierLabel(avg) {
-  const rounded = Math.min(8, Math.max(1, Math.round(avg)));
+  const rounded = Math.min(9, Math.max(1, Math.round(avg)));
   return SCORE_TIER_LABELS[rounded];
 }
 
 // `short` = axis label (fits narrow columns), `label` = full name (shown on hover)
 const RARITY_KEYS = [
-  { key: "p",  label: "Pure Fes", short: "Pure" },
+  { key: "p",  label: "Pure/Dark Fes", short: "Ema" },
   { key: "e",  label: "Epic Fes", short: "Epic" },
   { key: "ph", label: "Phantasm Fes", short: "Phantasm" },
   { key: "r",  label: "Relics and Genics", short: "R&G" },
@@ -1377,7 +1477,7 @@ function renderStats() {
 
   const rarityStats = computeAveragesByGroup(characters, RARITY_KEYS);
   renderVBarChart(document.getElementById("stats-rarity"), rarityStats, {
-    maxValue: 8,
+    maxValue: 9,
     colorFn: () => "#d4a017",
     renderTop: row => row.count === 0
       ? `<div class="vbar-tier">—</div>`
@@ -1387,7 +1487,7 @@ function renderStats() {
 
   const classStats = computeAveragesByGroup(characters, CLASS_KEYS);
   renderVBarChart(document.getElementById("stats-class"), classStats, {
-    maxValue: 8,
+    maxValue: 9,
     colorFn: () => "#a83232",
     renderTop: row => row.count === 0
       ? `<div class="vbar-tier">—</div>`
@@ -1395,6 +1495,7 @@ function renderStats() {
     tooltip: row => `${row.label} — avg ${row.value.toFixed(1)}, ${row.count} characters`
   });
 }
+
 
 function computeOverallStats(charList) {
   const scores = charList
@@ -1422,11 +1523,12 @@ function renderStatsSummary() {
   summaryEl.innerHTML = `
     <span><strong>${totalTracked}</strong> Total Characters Tracked</span>
     <span><strong>${count}</strong> Tiered (Excl. F / Yukkuri)</span>
-    <span>Mean Tier: <strong>${scoreToTierLabel(mean)}</strong> (${mean.toFixed(1)})</span>
-    <span>Median Tier: <strong>${scoreToTierLabel(median)}</strong> (${median.toFixed(1)})</span>
   `;
 }
 </script>
+
+<!--    <span>Mean Tier: <strong>${scoreToTierLabel(mean)}</strong> (${mean.toFixed(1)})</span>
+    <span>Median Tier: <strong>${scoreToTierLabel(median)}</strong> (${median.toFixed(1)})</span> -->
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
@@ -1434,20 +1536,15 @@ document.addEventListener("DOMContentLoaded", () => {
   const panel = document.getElementById("stats-panel");
   if (!checkbox || !panel) return;
 
-  const isCollapsed = localStorage.getItem("stats_collapsed") === "true";
-  if (isCollapsed) {
-    checkbox.checked = true;
-    panel.classList.add("is-collapsed");
-  }
+  const saved = localStorage.getItem("stats_collapsed");
+  const isCollapsed = saved !== null ? saved === "true" : true;
+
+  checkbox.checked = isCollapsed;
+  panel.classList.toggle("is-collapsed", isCollapsed);
 
   checkbox.addEventListener("change", () => {
-    if (checkbox.checked) {
-      panel.classList.add("is-collapsed");
-      localStorage.setItem("stats_collapsed", "true");
-    } else {
-      panel.classList.remove("is-collapsed");
-      localStorage.setItem("stats_collapsed", "false");
-    }
+    panel.classList.toggle("is-collapsed", checkbox.checked);
+    localStorage.setItem("stats_collapsed", checkbox.checked ? "true" : "false");
   });
 });
 </script>
