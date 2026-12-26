@@ -31,9 +31,36 @@ dataSet[dataSetVersion].characterData = [
   
   // start of EX
   { 
+    name: "D8 Alice", 
+    img: "d8 alice.webp", 
+    tier: "PH", 
+    opts: { p: true, tec: true },
+    explanation: {
+      pros: [
+        "Obscenely high damage everywhere best aoe spellcard in the game best g3 damage in the game with great wide killers literally what do you want me to say",
+        "Extremely great buffs literally has every yin buff in the game leading to perfect synergy with basically every yin unit while also reducing enemy barriers by 3 for 3 turns so they're always full broken basically with her p0 anom breaks",
+        "Simply has great utility in basically all aspects therefore with negative p issues and good acc "
+      ],
+      cons: [
+        "is $300"
+      ],
+      mixed: [
+        "Innate AoE buffs are kinda lackluster and she kinda wants more yin atk there. She is basically 1 yin atk away from killing everything at all times but this is obviously an easy fix",
+        "Nerfs the party so she doesn't pair as well with mv kasen / mv patchouli (genuinely who cares)",
+        "Doesn't have agi anomalies so if for whatever reason you can't use her for damage she can have trouble outspeeding other units (genuinely who cares)"
+      ],
+      extra: [
+        "TLDR she solos everything that doesn't go out of its way to nerf her into the ground"
+      ],
+      dates: [
+        "Last updated 29/9/2026"
+      ]
+    }
+  },
+  { 
     name: "L0o Satori", 
     img: "lo satori.webp", 
-    tier: "EX", 
+    tier: "PH", 
     opts: { p: true, dbf: true },
     explanation: {
       pros: [
@@ -58,51 +85,21 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "Cz1# Marisa", 
-    img: "cz2 marisa.webp", 
-    tier: "EX", 
-    opts: { atk: true, e: true },
+    name: "A16æ Okina", 
+    img: "a16ae okina.webp", 
+    tier: "PH", 
+    opts: { tec: true, ph: true },
     explanation: {
       pros: [
-        "Incredible double damage skill forces a lot of comps that shouldnt \"work\"",
-        "Great support with a focus on crit in combination with her stored power compliment her other pros",
-        "Broken Killer Range, Big Damage. Aoe is basically ekari lw (prerein) thanks to stored power, with all these attributes she is quite obvious in her gameplan (Cheese buffs and damage)"
+        "Insane practical damage boosted by 50% Damage to Res, Atk Anoms with 7/7 Early Breaks makes this unit effectively a Yang Froyo with an amazing skillset that allows her to retain gimmick for her gauge 3.",
+        "Agility is in a good range for both supporting units as a Gengbot (especially since her targets are Yang Hard units) and to function as a nuker with a higher agi supporter"
       ],
       mixed: [
-        "Although she has qol issues, such as party freeze, in practice she can brute force any problem in exchange for freedoms in your other units.",
-        "Acc is kinda schizo - Lacks Party Acc Buffs"
-      ],
-      nitpick: [
-        "Primary killers on ST are kinda whack (but it doesnt matter much cause of her raw dmg!)",
-        "Stored Power lasting only 2 turns which can make t3 nuking ever so slightly suboptimal"
-      ],
-      extra: [
-        "Has nn bias because nn loves the color red so her secondary killer is bluemu secondary killer but better????",
-        "DS Solo Count: IDK a lot"
-      ]
-    }
-  },
-  { 
-    name: "Cs2# Satori", 
-    img: "cs2 satori.webp", 
-    tier: "EX", 
-    opts: { e: true, supp: true },
-    explanation: {
-      pros: [
-        "7 breaks 1 turn, with four on spell. In combination with amazing p up for cards and amazing combination of t1 buffs means she can outpace gengetsu in cases",
-        "Her card options are amazing especially helped by her over abundance of p up, letting her do every role outside of aoe damage perfectly with not one major gap",
-        "One of the best buff cheesers on the last gauge despite not having anom buffing, -4 yin def 45% wood anyone?"
+        "Fitting a gengbot role herself is hard for her due to lack of additional agi and the overall low buffs outside of Yang Hard but as a damage unit this doesnt ever matter and it moreso benefits her usage of atk anoms much more."
       ],
       cons: [
-        "Her aoe damage is lacking in general, with questionable killers and even on killer the base damage is quite low for that role (as we compare aoe damage without t2 buffs since t2 buffs is what keeps aoe spell nuking relevant)"
-      ],
-      nitpick: [
-        "Breaks are Late and locked to 3p",
-        "Lacks Acc Between Gauges",
-        "For universal notes, while her base damage still isnt high enough to cheese out things at cap (like most of the tier) her buff cheesing for the last gauge is also much better, so she wont run into fraud issues where she just fails a last gauge kill in a duo comp (like nyfishi for example)"
-      ],
-      extra: [
-        "Usage: Look at the first pro listed, she is gengetsu effectively. The main realistic con is that her inflict skill is on her p skill and she needs 3p, but she has enough tools to get around that (p from anoms, another p skill), so while that may break some synergies if it works it will work better than gengetsu, crazy"
+        "Has precisely zero acc in her kit which doesnt affect her breaker role as she has sure-hit but it sure as hell hurts her damage role lol",
+        "Damage is cleanly cleaved into three thanks to being dual scaling where she has next to no scaling buffs for last gauge which can make her lw damage end up mid despite the atrociously high calc number kinda like smiko"
       ]
     }
   },
@@ -136,29 +133,101 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "Lr1 Renko (Gengetsu)", 
-    img: "SPOILER_gengetsu.webp", 
+    name: "Cz1# Marisa", 
+    img: "cz2 marisa.webp", 
     tier: "EX", 
-    opts: { r: true, tec: true },
+    opts: { atk: true, e: true },
     explanation: {
       pros: [
-        "Incredible Buffs AND Card Freedoms giving her a swiss army knife-esque kit",
-        "All of that support complimented by incredible breaking, paired with agi anoms",
-        "Generally good nuking ability for last word, solid amounts of all buffs for the nuking turn, strong ST Spellcard, incredible buff cheesing due to def down, card options, and buffs",
-        "Similar to prime mvmu, abusing all those freedoms allows her to effectively \"out util\" any bad situation. Where as others would get utterly destroyed by a burn immune enemy, geng would just util bullshit her way through if needed"
+        "Incredible double damage skill forces a lot of comps that shouldnt \"work\"",
+        "Great support with a focus on crit in combination with her stored power compliment her other pros",
+        "Broken Killer Range, Big Damage. Aoe is basically ekari lw (prerein) thanks to stored power, with all these attributes she is quite obvious in her gameplan (Cheese buffs and damage)"
       ],
-      cons: [
-        "Below questionable AoE spellcard killer, completely shafting her to just that role"
+      mixed: [
+        "Although she has qol issues, such as party freeze, in practice she can brute force any problem in exchange for freedoms in your other units.",
+        "Acc is kinda schizo - Lacks Party Acc Buffs"
       ],
       nitpick: [
-        "shit p0 killers (but it doesnt matter much!)",
-        "ST doesn't break the anoms it inflicts",
-        "Not Freeze/Para Immune"
+        "Primary killers on ST are kinda whack (but it doesnt matter much cause of her raw dmg!)",
+        "Stored Power lasting only 2 turns which can make t3 nuking ever so slightly suboptimal"
+      ],
+      cons: [
+        "Unlike everyone else in EX++, she doesn't have 7 aoe break—only 6/3. Leading to worse solo performance and more reliance on breakers to do her thing. That said, she has fast overflow, so this isn't actually that big a deal provided you have a breaker of some kind for her."
       ],
       extra: [
-        "If yin = true, use gengetsu, accept no substitute.",
-        "Many many characters require gengetsu to exist simply due to her ability to break debuff AND fix their flaws with her buffs AND still nuke in effective content. Just spam aoe spells and save her own burn skill for second gauge.",
-        "Solos 4 Ele EX"
+        "Has nn bias because nn loves the color red so her secondary killer is bluemu secondary killer but better????",
+        "DS Solo Count: IDK a lot"
+      ]
+    }
+  },
+  { 
+    name: "L0r Byakuren", 
+    img: "l0r byakuren.webp", 
+    tier: "EX", 
+    opts: { p: true, def: true },
+    explanation: {
+      pros: [
+        "John damage with 60% dmg to eff + res, atk anom, insane sk3 scale, self sufficient buffs all round and wide range of anti, aoe def down bis that makes her usable everywhere",
+        "Insane acc replenishment girl is NOT missing 😭, also good sp which basically makes any 4 para breakers usable for her "
+      ],
+      boons: [
+        "7/4 break albeit really slow + no good overflow so this is more situational for supporting yang hard units who are notoriously slower anyways"
+      ],
+      mixed: [
+        "She doesn't actually provide the atk anom herself so she will need support still",
+        "Reliance on a yang gengbot is somewhat high"
+      ],
+      dates: [
+        "Last updated 30/10/2026"
+      ]
+    }
+  },
+  { 
+    name: "Cs2# Satori", 
+    img: "cs2 satori.webp", 
+    tier: "EX", 
+    opts: { e: true, supp: true },
+    explanation: {
+      pros: [
+        "7 breaks 1 turn, with four on spell. In combination with amazing p up for cards and amazing combination of t1 buffs means she can outpace gengetsu in cases",
+        "Her card options are amazing especially helped by her over abundance of p up, letting her do every role outside of aoe damage perfectly with not one major gap",
+        "One of the best buff cheesers on the last gauge despite not having anom buffing, -4 yin def 45% wood anyone?"
+      ],
+      cons: [
+        "Her aoe damage is lacking in general, with questionable killers and even on killer the base damage is quite low for that role (as we compare aoe damage without t2 buffs since t2 buffs is what keeps aoe spell nuking relevant)"
+      ],
+      nitpick: [
+        "Breaks are Late and locked to 3p",
+        "Lacks Acc Between Gauges",
+        "For universal notes, while her base damage still isnt high enough to cheese out things at cap (like most of the tier) her buff cheesing for the last gauge is also much better, so she wont run into fraud issues where she just fails a last gauge kill in a duo comp (like nyfishi for example)"
+      ],
+      extra: [
+        "Usage: Look at the first pro listed, she is gengetsu effectively. The main realistic con is that her inflict skill is on her p skill and she needs 3p, but she has enough tools to get around that (p from anoms, another p skill), so while that may break some synergies if it works it will work better than gengetsu, crazy"
+      ]
+    }
+  },
+  { 
+    name: "L0o Koishi", 
+    img: "lo koishi.webp", 
+    tier: "EX", 
+    opts: { p: true, dest: true },
+    explanation: {
+      pros: [
+        "Obviously High Damage with Great Killers Across the Board",
+        "Her raw buffing is noteable, as if she is used to drive someone else the person being driven wont have much issue",
+        "High raw breaks (8/5 is quite huge, Geng-tier) combined with fast breaking is generally great and works well with both archetypes she tries to be"
+      ],
+      cons: [
+        "$300 who doesn’t solo everything",
+        "Despite the above, the buffs she needs for her own minimum requirements are still lacking, much like logwako, especially due to her lack of accuracy and lack of any practical buffing last gauge outside ability. Due to these reasons she is highly inconsistent at both those roles (1/3 and 3/3) which can lead to her damage quickly frauding out (especially on Gauge 3)",
+        "Lacking Innate Debuffs especially doesn't help with her last gauge problem. As her damage is actually below average for modern l0s. Still high, but not high enough to make 3 crit yang atk and def work (if that, she can run into p issues as well)"
+      ],
+      nitpick: [
+        "AoE Spell, while it should be fine for most content, can do a bit less damage than one would expect"
+      ],
+      extra: [
+        "You know, for a unit trying to be many things at once like lootori, she somehow misses? Lootori gets by because her numbers are frankly just higher and she does more with less (big focus on agi and crit help, and def down), in addition has agi anoms for more consistency overall.",
+        "noteable pairings:\nif you like running shrine maiden training, use nysen. nysen saves a lot of units with this sorta \"build\" (see: exyuuka) and will basically get around all these issues. NOT FREEZE IMMUNE DO NOT USE LOOTORI WITH HER"
       ]
     }
   },
@@ -191,54 +260,6 @@ dataSet[dataSetVersion].characterData = [
       extra: [
         "NOTABLE PAIRINGS (Not included in tiering): ??? EVeryone? Esp in conjunction with Gengetsu lol",
         "Solos 4 ele ex"
-      ]
-    }
-  },
-  { 
-    name: "L0o Koishi", 
-    img: "lo koishi.webp", 
-    tier: "EX", 
-    opts: { p: true, dest: true },
-    explanation: {
-      pros: [
-        "Obviously High Damage with Great Killers Across the Board",
-        "Her raw buffing is noteable, as if she is used to drive someone else the person being driven wont have much issue",
-        "High raw breaks (8/5 is quite huge, Geng-tier) combined with fast breaking is generally great and works well with both archetypes she tries to be"
-      ],
-      cons: [
-        "$300 who doesn’t solo everything",
-        "Despite the above, the buffs she needs for her own minimum requirements are still lacking, much like logwako, especially due to her lack of accuracy and lack of any practical buffing last gauge outside ability. Due to these reasons she is highly inconsistent at both those roles (1/3 and 3/3) which can lead to her damage quickly frauding out (especially on Gauge 3)",
-        "Lacking Innate Debuffs especially doesn't help with her last gauge problem. As her damage is actually below average for modern l0s. Still high, but not high enough to make 3 crit yang atk and def work (if that, she can run into p issues as well)"
-      ],
-      nitpick: [
-        "AoE Spell, while it should be fine for most content, can do a bit less damage than one would expect"
-      ],
-      extra: [
-        "You know, for a unit trying to be many things at once like lootori, she somehow misses? Lootori gets by because her numbers are frankly just higher and she does more with less (big focus on agi and crit help, and def down), in addition has agi anoms for more consistency overall.",
-        "noteable pairings:\nif you like running shrine maiden training, use nysen. nysen saves a lot of units with this sorta \"build\" (see: exyuuka) and will basically get around all these issues. NOT FREEZE IMMUNE DO NOT USE LOOTORI WITH HER"
-      ]
-    }
-  },
-  { 
-    name: "C5> Miko", 
-    img: "c5 miko.webp", 
-    tier: "EX", 
-    opts: { dest: true, e: true },
-    explanation: {
-      pros: [
-        "Second highest damage in the game lw, CURRENT HIGHEST ON AOE FULL KILLER (until lootori gets her bis anyways)",
-        "Damage is complimented by her having a surprisingly solid buff count throughout her kit avoiding the large issues logwako and looshi (aoe) have. Making her absurd damage very practical",
-        "In addition to her buffing, which is pretty solid for herself and very above average for party, she has proper 4 break aoe and 3 inflict, allowing her to be used both as the damage bot in teams like an l0 and the supportive unit for poison comps",
-        "Lw nlm lets her hit above nyshi...off killer...what"
-      ],
-      cons: [
-        "AoE p0 killers are lacking for her to reach said damage bot peaks, this can be mitigated by attempting to abuse the nlm. But it is a flaw that inhibits her use cases as the damage bot like she wants to do",
-        "Due to the lack of def down and lack of acc, the most common means of shafting, she can very much \"fraud out\" in a similar vain to how f1mors was perceived after release...only...worse. to the point of being an issue.",
-        "worst theme in the game?"
-      ],
-      extra: [
-        "Tldr: a unit with such silly rank ii, scaling, and raw damage gets to keep their raw neutral damage. However, it's only 7mil. A lot to be sure! But not...silly like her eff dmg is.",
-        "The final con is a genuine concern to remember before calling her undertiered, no other character in ex has to deal with both of these issues and they become very prominent very quickly unless the stage is designed to do neither def up nor acc shaft. These issues CAN be fixed by much easier than normal though, due to the sheer damage output. To the point something silly like mv ran can work if 5 actions can work."
       ]
     }
   },
@@ -289,14 +310,113 @@ dataSet[dataSetVersion].characterData = [
         "2t Gimmicks are Kinda Annoying but Mostly Savable"
       ],
       cons: [
-        "Lacks Utility outside of Party P (Self Acc) so she is essentially just a very big damage bot."
+        "Lacks Utility outside of Party P (Self Acc, bad breaks) so she is essentially just a very big damage bot."
+      ]
+    }
+  },
+  // start of SS
+  { 
+    name: "L10.1 Flandre", 
+    img: "l10.1 flandre.webp", 
+    tier: "SS", 
+    opts: { atk: true, e: true },
+    explanation: {
+      pros: [
+        "Thanks to very high damage complimented further by 70% damage to res her nukes are incredibly versatile and reliable on killer. She is one the best g3 nukes in the game on killer lmao.",
+        "Scintillating Crit Buffs and high overall raw buffs her kit in synergy with D cards with gives her a good supportive niche that complements her damage in tandem with her decent innate Util"
+      ],
+      mixed: [
+        "Will tend to want more Yin Atk Buffs in Practice",
+        "Killers, while not bad, will tend to leave more to be desired and her high innate Crit Acc will lead to much Damage Variance outside Killer",
+        "Having a Quick skill on a Party P skill will lead to whatever damage she has on the gauge it's used on to be usually ass and the Quick is essentially a debuff"
+      ]
+    }
+  },
+  { 
+    name: "C3< Megumu", 
+    img: "fall megumu.webp", 
+    tier: "SS", 
+    opts: { e: true, dest: true },
+    explanation: {
+      pros: [
+        "Universal Damage with 50% Dmg to Res (again), good anti range, no outspeeding mechanic and 3T gimmick makes it extremely convenient for her to fulfill the damage role.",
+        "She has consistent offensive buffs with really good NLM in her nuking spell which makes it truly universal even with (some) anti change scenarios"
+      ],
+      boons: [
+        "Similar to Mayumi, for some reasons has both Freeze and Poison break that doesn't change anything from her usage."
+      ],
+      nitpick: [
+        "Her SC2 genuinely has no use despite also being an AoE spell"
+      ],
+      mixed: [
+        "Her Rank 2 gimmicks aren't really impactful for her use case but it's generally fine with just the base stuffs and you can utilize this to manage skills at will)",
+        "Kinda lack scaling buffs which hurts her damage role a bit"
+      ],
+      cons: [
+        "No Def Down, No Accuracy, No Utility (6/3 breaks anyone? would be EX EASILY with 7), not really doing anything much else other than nuking and it might hinder her G3 nuke without assistance"
+      ],
+      dates: [
+        "Last updated 13/11/2026"
+      ]
+    }
+  },
+  { 
+    name: "Lm1 Maribel (Yumemi)", 
+    img: "lm1 yumemi.webp", 
+    tier: "SS", 
+    opts: { r: true, atk: true },
+    explanation: {
+      pros: [
+        "Universal damage unit with damage to res, insane self sufficient buffs (reaching 10 yang atk + crit atk g1/g2) thanks to atk anoms + perma buffing and further amplified by early anomaly breaking in her AoE and def down in her BiS for LW.",
+        "Due to her self sufficient buffs, her more preferred supporter only needs to give agi + acc so any 7/4 units work, even yin units such as bl4, froyo."
+      ],
+      mixed: [
+        "Skill 2 has self 3 perma agi which is a condition that needs to be worked around. If using it in turn 1, you're locked behind a supporter that can outspeed via agi anoms or self fast and you'll lose out on the early freeze break. If using it in turn 2, you would want a supporter that can cover her buffs for g1 still. HOWEVER her skills 2 (and 3) are pretty disposable all things considered so this shouldn't be that bad a problem."
+      ],
+      cons: [
+        "Has next to no accuracy in her entire kit. Also lacks Agility buffs",
+        "AoE killer is uhm... kinda mediocre with only 2 usable tags. That's it. This might pose to be a really big problem for her later on because this aoe killer is really not that good."
+      ],
+      extra: [
+        "Just use yumors, reso counts as 2 people, acc + agi support every turn, self fast 3 skills, and def + crit def down in sk3... yikes",
+        "Also this tier is very theoretical based on her numbers because her damage calcs are awesome (her AoE is basically l0 tier) and her buffs are great in spite of her kit being... itself. Stay tuned for any potential updates."
+      ],
+      dates: [
+        "Last updated 20/11/2026"
+      ]
+    }
+  },
+  {
+    name: "C5= Keine",
+    img: "c5= keine.webp",
+    tier: "SS",
+    opts: { tec: true, e: true },
+    explanation: {
+      pros: [
+        "70% Damage to Res, literally fb by herself and low agi makes it really easy for her to be usable as an AoE nuker",
+        "Good Killer in LW and Malice card + %Ele Dmg Up gimmick spells certain death to G3",
+        "A lot of barrier support and breaks a lot as utility",
+        "Excessive anomaly inflict actually helps her if the stage is either Burn or Freeze immune (which is a problem for most techs), effectively making her a 7/4 fast break nuker (in such situations"
+      ],
+      nitpick: [
+        "Her AoE anomaly break is actually a bit later than the usual tech epic so there might be a problem with her role"
+      ],
+      cons: [
+        "Ass AoE killers accompanied by really low buff count (w/ self fast turn 1) makes nuking fairly undesirable but it's her support's job to set her up (preferably one with self fast and large buff counts + sp, i.e villainflan, nursen, cs2)",
+        "Her supportive breaker role is basically nonexistent, don't use her for this (unless your aoe nuker has plenty of buffs in that case then... why are you using her)"
+      ],
+      extra: [
+        "Note: NN was bored and made the first 11/11 breaker (even if it's more like 14/8). We need to test her because this is very similar to liveflan lol"
+      ],
+      dates: [
+        "Last updated 14/12/2026"
       ]
     }
   },
   { 
     name: "Cb3# Reisen", 
     img: "cb3 reisen.webp", 
-    tier: "EX", 
+    tier: "SS", 
     opts: { e: true, dbf: true },
     explanation: {
       pros: [
@@ -316,32 +436,30 @@ dataSet[dataSetVersion].characterData = [
       ]
     }
   },
-  // start of SS
   { 
-    name: "A6æ Rumia", 
-    img: "phfes rumia.webp", 
+    name: "Lr1 Renko (Gengetsu)", 
+    img: "SPOILER_gengetsu.webp", 
     tier: "SS", 
-    opts: { dest: true, ph: true },
+    opts: { r: true, tec: true },
     explanation: {
       pros: [
-        "L0g-Tier Damage Numbers across the Board complemented both by High Natural Crit Counts",
-        "Aforementioned Damage Numbers are Supported by Good T1 Buffs and Great Rank II's, along with the ever-useful 50% Light -3 Def Down D-Cards",
-        "All this with basically Negative P issues allowing her to Spam Damage + Breaks + Debuffs without running out of Gas"
-      ],
-      boons: [
-        "Immortal vs. 1 Enemy"
-      ],
-      mixed: [
-        "Will want more Crit Acc Support to utilize her NLM (Crit) Lines",
-        "7/4 Breaking Spellcard is on the Spellcard with Worse Damage and Buffs (sc2) which is not optimal"
+        "Incredible Buffs AND Card Freedoms giving her a swiss army knife-esque kit",
+        "All of that support complimented by incredible breaking, paired with agi anoms",
+        "Generally good nuking ability for last word, solid amounts of all buffs for the nuking turn, strong ST Spellcard, incredible buff cheesing due to def down, card options, and buffs",
+        "Similar to prime mvmu, abusing all those freedoms allows her to effectively \"out util\" any bad situation. Where as others would get utterly destroyed by a burn immune enemy, geng would just util bullshit her way through if needed"
       ],
       cons: [
-        "Lacks Innate Accuracy Entirely (outside X-Change which isn't considered) putting a Damper on her Kit",
-        "Basically Lacks Utility outside Party P mostly due to being confined to basically 6/3 Breaks which is really behind for the tier."
+        "Completely falls apart whenever she is in a stage that inflicts anoms that aren't burn/blind rendering her kit entirely worthless as she cannot do her one job in such stages (not uncommon). Her base kit is still EX on content that gives her Blind/Burn anoms but because she offers nothing beyond her geng-ing (unlike C8>> Toyohime, who has the same anomaly problems but has high damage) it's borderline misinformation to still put her in EX.",
+        "Below questionable AoE spellcard killer, completely shafting her to just that role"
+      ],
+      nitpick: [
+        "shit p0 killers (but it doesnt matter much!)",
+        "ST doesn't break the anoms it inflicts"
       ],
       extra: [
-        "*Note: X-Change Swap-Ins are NOT considered for her tier.",
-        "ExRumia pairing/X-Change is only really useful for EBR. For more info, check the FAQ"
+        "If yin = true, use gengetsu, accept no substitute.",
+        "Many many characters require gengetsu to exist simply due to her ability to break debuff AND fix their flaws with her buffs AND still nuke in effective content. Just spam aoe spells and save her own burn skill for second gauge.",
+        "Solos 4 Ele EX"
       ]
     }
   },
@@ -366,174 +484,69 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "L10.1 Flandre", 
-    img: "l10.1 flandre.webp", 
-    tier: "SS", 
-    opts: { atk: true, e: true },
-    explanation: {
-      pros: [
-        "Thanks to very high damage complimented further by 70% damage to res her nukes are incredibly versatile and reliable on killer. She is one the best g3 nukes in the game on killer lmao.",
-        "Scintillating Crit Buffs and high overall raw buffs her kit in synergy with D cards with gives her a good supportive niche that complements her damage in tandem with her decent innate Util"
-      ],
-      mixed: [
-        "Will tend to want more Yin Atk Buffs in Practice",
-        "Killers, while not bad, will tend to leave more to be desired and her high innate Crit Acc will lead to much Damage Variance outside Killer",
-        "Having a Quick skill on a Party P skill will lead to whatever damage she has on the gauge it's used on to be usually ass and the Quick is essentially a debuff"
-      ]
-    }
-  },
-  { 
-    name: "Cf1# Koishi", 
-    img: "cf1 koishi.webp", 
-    tier: "SS", 
-    opts: { e: true, tec: true },
-    explanation: {
-      pros: [
-        "Amazing lw damage provided proper play, with great aoe spell damage.",
-        "Above roles are complimented by her extremely fast break and otherwise solid utilities, most noteably party poison spam.",
-        "Overall good buffing"
-      ],
-      mixed: [
-        "Two quick skills making using her for her great damage and between gauge buffs a NIGHTMARE, but its really only an issue past the first gauge in some combos."
-      ],
-      cons: [
-        "She is lacking in universal damage outside of her metal element content as her damage is largely gated behind her 45% dmg to eff (not an issue for lw, is an issue for aoe). aka, dmg to eff issues",
-        "Lower than wanted t1 buffs, but it isn't bad just..lower than what is wanted in this tier and given what she gives.",
-        "Lacks Def Down on LW, and her LW damage tends to suffer greatly for it"
-      ],
-      extra: [
-        "You use her as a gap filler seemingly? Her usage is hard to judge because she is prone to frauding out at any given opportunity. She is an example of a unit who is too min maxed, with barely enough of everything to get the job done...yet if there is any resistance to her she sort of dies? I will be looking into out of ele preformance overtime as her util would ordinarily stop that from happening. usually more raw damage (cz2) or over abundance of util (exmamizou, mvmu, etc) would prevent such issues but they don't here. give me time please"
-      ]
-    }
-  },
-  { 
-    name: "L0g Kanako", 
-    img: "lg kanako.webp", 
-    tier: "SS", 
-    opts: { p: true, def: true },
-    explanation: {
-      pros: [
-        "Nuking everything with Utterly Stupid Damage on everything she has is her main use. Anything she touches tends to die w/ proper support (not hard to do)",
-        "Good Acc Utility + Decent Barrier + P Util on her AoE"
-      ],
-      boons: [
-        "Immortal vs. 1 unit"
-      ],
-      mixed: [
-        "Reliant on Story Cards or Teammates for Debuffs to properly capitalize on said damage, though her Domain Expansion remedies this a good bit"
-      ],
-      cons: [
-        "300$ unit that doesnt solo everything",
-        "Amazingly subpar buffs and breaks on her own, though going last will tend to mended these problems."
-      ],
-      nitpick: [
-        "Impossible to consistency check with due to the nature of her rarity"
-      ],
-      extra: [
-        "Essentially Yang Cstroos that trades buffs for damage. Essentially, you pair her with Nysen and stages very quickly fall apart.",
-        "You play this unit like you do whitenae, a fiddle, just how nn played you into purchase",
-        "NOTABLE PAIRINGS (Not included in tiering): !!!!!NYSEN!!!!!, Ex Mamizou, Mugetsu, Ekari, Ex Kutaka, Susak, Anyone that breaks before her in general"
-      ]
-    }
-  },
-  { 
-    name: "L80 Aya", 
-    img: "l80 aya.webp", 
-    tier: "SS", 
-    opts: { r: true, spd: true },
-    explanation: {
-      pros: [
-        "7 t1 breaks and -2 cd reduce contribute to helping her be a useful overall utility tool",
-        "High Buff Counts in All Major Stats across her Kit, further complemented by her Anthology card"
-      ],
-      mixed: [
-        "Great LW Damage tends to be held back by lacking Debuffs and having severe Dmg to Eff issues",
-        "AoE killer is below average for her tier, limiting use further",
-        "Needs to pair with someone with Party P for optimal use as she can’t get 3p t1 by herself without being able to save her sk1 to g2 for some reason (unless you are in a freeze/para/poison stage)",
-        "Lacks party Acc outside of her Sk2 (8cd) which can make pairing/card use a bit annoying"
-      ],
-      extra: [
-        "While she doesn’t have true major flaws there are a lot of aspects in her kit that make her practical use kinda annoying unless you pair with specific people (like c5> hecatia or something) but overall her good aspects are strong enough to weigh them out generally",
-        "Usage: For the love of god pair with someone with party p on their skill. Pairing her with Cb3# Reisen kinda makes stages fall apart lmao you just need to watch for acc. Regardless she has high buff counts in everything and nysen covers the debuff/dmg to eff issue well so... yea... Pinkhecc is also good here."
-      ]
-    }
-  },
-  { 
-    name: "C5> Zanmu", 
-    img: "spring zanmu.webp", 
+    name: "C3< Mayumi", 
+    img: "fall mayumi.webp", 
     tier: "SS", 
     opts: { e: true, spd: true },
     explanation: {
       pros: [
-        "Wide Killer Range, High Dmg, even slight aoe nuking",
-        "Just stupid reliable as a yang gengetsu (almost, but not quite) equal, which is by far her best role (she is flexible enough to play the other ones)",
-        "Stupidly consistent support and breaking in addition to unique card options (flexibility) and unique pros+util (more flexibility)",
-        "Huge dmg to Res complements said buffs and damage (the even more flexibility in question)"
+        "Great Damage with 75% Damage to Res, good anti range, no agi anom with self fast and most of all, all of her gimmicks being 3T making it really easy to use her as your usual nuker",
+        "Can slot debuff cards for her LW thanks to 80% Sharp 3T!! (holy powercreep)"
+      ],
+      boons: [
+        "For some reasons, she breaks both Poison and Freeze, this isn't exactly useful but it exists"
       ],
       mixed: [
-        "Wants more debuffs through cards",
-        "Very Late Breaks hurt AoE SC Damage if used as the nuke"
+        "Is a Freeze unit with only 6/3 breaks so it's noticeably harder for you to pair her with (even if she is this high)",
+        "LW Hits the entire game but her AoE is a lot more niche (still around 220 though)"
       ],
       cons: [
-        "Generally lacking in buffs and debuffs found in her kit, similar to mvmu without debuffs",
-        "Lacking utility to compliment her remaining versatility forcing other good options (example: needs to pair with unit who already doesnt lack p because no party p, also needs acc because no party acc between gauges, etc. Just less freedom compared to gengetsu)"
+        "She lacks Yang Atk + Crit Atk after using her skills and her buffs are noticeably low in Gauge 2 and 3, making it more dependent on her teammate's buffs.",
+        "In general she lacks a utility role (looks at 6/3 breaks)."
       ],
-      nitpick: [
-        "should have been Mamizou"
-      ],
-      extra: [
-        "NOTABLE PAIRINGS (Not included in tiering): Cz2. She is Cz2's real girlfriend."
+      dates: [
+        "Last updated 6/11/2026"
       ]
     }
   },
   { 
-    name: "Ce9 Remilia", 
-    img: "ce9 remilia.webp", 
+    name: "C5> Miko", 
+    img: "c5 miko.webp", 
     tier: "SS", 
-    opts: { e: true, atk: true },
+    opts: { dest: true, e: true },
     explanation: {
       pros: [
-        "Spams Yin Buffs & Rank II Buffs for the Party, further complemented by Cards",
-        "Amazing Damage across the board Complemented by Killers and Dmg to Eff and Res"
-      ],
-      mixed: [
-        "No Atk Anoms (Booo) Leading to post buff remove issues a lot of the time",
-        "Reliant on Cards or Teammates for Debuffs"
+        "Second highest damage in the game lw, CURRENT HIGHEST ON AOE FULL KILLER (until lootori gets her bis anyways)",
+        "Damage is complimented by her having a surprisingly solid buff count throughout her kit avoiding the large issues logwako and looshi (aoe) have. Making her absurd damage very practical",
+        "In addition to her buffing, which is pretty solid for herself and very above average for party, she has proper 4 break aoe and 3 inflict, allowing her to be used both as the damage bot in teams like an l0 and the supportive unit for poison comps",
+        "Lw nlm lets her hit above nyshi...off killer...what"
       ],
       cons: [
-        "Terrible Breaking Potential"
-      ],
-      nitpick: [
-        "Susceptible to Paralyze/Stun"
+        "AoE p0 killers are lacking for her to reach said damage bot peaks, this can be mitigated by attempting to abuse the nlm. But it is a flaw that inhibits her use cases as the damage bot like she wants to do",
+        "Due to the lack of def down and lack of acc, the most common means of shafting, she can very much \"fraud out\" in a similar vain to how f1mors was perceived after release...only...worse. to the point of being an issue.",
+        "worst theme in the game?"
       ],
       extra: [
-        "BUT has card options and stalling options to actually be able to use non gengetsu options like ex piece (what)",
-        "NOTABLE PAIRINGS (Not included in tiering): Gengetsu, F1 Marisa, Sprae, again just anyone who breaks before her)"
+        "Tldr: a unit with such silly rank ii, scaling, and raw damage gets to keep their raw neutral damage. However, it's only 7mil. A lot to be sure! But not...silly like her eff dmg is.",
+        "The final con is a genuine concern to remember before calling her undertiered, no other character in ex has to deal with both of these issues and they become very prominent very quickly unless the stage is designed to do neither def up nor acc shaft. These issues CAN be fixed by much easier than normal though, due to the sheer damage output. To the point something silly like mv ran can work if 5 actions can work."
       ]
     }
   },
-  { 
-    name: "C5> Saki", 
-    img: "c5 saki.webp", 
-    tier: "SS", 
-    opts: { atk: true, e: true },
+  {
+    name: "C3≦ Yuyuko",
+    img: "c3lte yuyuko.webp",
+    tier: "SS",
+    opts: { tec: true, e: true },
     explanation: {
       pros: [
-        "High Damage Output on her Last Word",
-        "High Yang Atk Buffs Counts across her Kit means she can propel her teammates highly"
-      ],
-      mixed: [
-        "AoE Killers are subpar (Like pinkhecc) and will be her main make-or-break point",
-        "Somewhat lags behind in Yang Def which can also make to hold her damage back",
-        "Requires Cards for Def Down",
-        "Utility is a bit below average for the tier"
+        "7/7 Breaks on an AoE with Low P Cost, that Breaks Almost Instantly, across 3 Different Anomalies is the Key Secret to Success that lets her Instantly Enable Damage throughout Both AoE Gauges. Further supported by Double Quick + Agility Anoms to Solidify her Breaking Role",
+        "High Dmg to Res Pairs Excellently with her Self Buffs and Def Down II on her Last Word to Capitulate on her Damage Role giving her an Excellent Niche there as well"
       ],
       cons: [
-        "Really wants more Crit Atk Buffs to maximize damage",
-        "In general she is unrealistic, will preform worse than assumed."
+        "Lackluster Killers pose a Massive Threat to her Damage Role, Preventing her from being a Universal Damaging Option in spite of her Dmg to Res as her Killer Range on her Last Word and AoE range from Unimpressive to Bad Respectively"
       ],
-      extra: [
-        "Essentially the same unit as Pinkhecc but slightly better. Worse T1 than pinkhecc but her RankIIs should let her perform ever so slightly better <- should be incorrect as worse t1 for her results in less damage due to needing more t1 in the first place"
+      mixed: [
+        "Support Role holds her back from being a True Gengetsu as her Buffing is Lacking for EX, mostly due to Self Yin Atk on Boost (While 2t Yin II + Dmg to Eff Up is Underwhelming for the Tier). Additionally, her P is Selfish, further hampering her from being a true Gengetsu with Universal Support"
       ]
     }
   },
@@ -562,6 +575,51 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "C8<< Flandre",
+    img: "c8 flandre.webp",
+    tier: "SS",
+    opts: { supp: true, e: true },
+    explanation: {
+      pros: [
+        "Incredibly high buff cheese complementing the modern efes support p buffing and 4 inflict opens to her an extremely wide range of options. Realistically speaking, making her one of the actually perfect units. ",
+        "Decently wide killer range supports her damage output particularly on her Last Word/G3 damage which is great thanks to def down on her card and aforementioned high buffs while res dmg is good enough across the board."
+      ],
+      mixed: [
+        "Only has AoE anom inflict on her skill meaning her personal breaking ability is quite bad"
+      ],
+      cons: [
+        "The weird self quick and reflect anoms do sort of counteract the versatility gained from her spread. Quite often she will be without a proper geng to contribute to her aside from specifically bl4 especially with her interesting reflect anoms. However, this is not weighed against her in this case. As realistically speaking it can be worked around thanks to how many modern tech units fill the role and flandre's 'fixing of them.' aka the con is a so and so"
+      ],
+      nitpick: [
+        "AoE damage is a little worse than usual for modern efes but it is still generally high enough (375k res vs expected 450k). This can be somewhat compensated when her AoE has a bis as it currently doesnt have a 100% card. "
+      ]
+    }
+  },
+  { 
+    name: "C5> Saki", 
+    img: "c5 saki.webp", 
+    tier: "SS", 
+    opts: { atk: true, e: true },
+    explanation: {
+      pros: [
+        "Great Damage Across her Entire Kit propelled by her Buffs and Cards, along with her High Scalings and Great Last Word Killers",
+        "One of the Best Raw Yang Supporters in the Entire Game due to her Rank IIs and Effects, Further Complementing her Damage"
+      ],
+      mixed: [
+        "Sources of Damage are Cleanly Divided into 3 as a Dual Scaling Unit, requiring Yang Def and Agi Buffs to Truly Maximize her Damage. Unfortunately, this is unrealistic at best in spite of her Anomaly Buffs, and her Support for Either of the two is Lackluster for her Tier",
+        "Really wants more Crit Atk Buffs to maximize damage",
+        "AoE's p0 Killer isn't Amazing, leading to Worse Consistency in Stages where she Doesn't Hit its Killer"
+
+      ],
+      cons: [
+        "Generally just Lacks Utility. Having 6/3 Breaks with 0 Overflow while having Spd Anomalies makes her Pairings Very Very Annoying Unless you have Someone Breaking for her (Nysen). Due to her Late Breaks, her AoE Damage Largely can't have its Damage Maximized, Especially with the amount of Support it Needs."
+      ],
+      extra: [
+        "Would be EX if she had 7/4 Breaks like Smiko. Generally just really wants more Scaling/Crit Buffs and as soon as that's provided her stages just die. Due to her Yang Buffs her Damage Floor is Very High regardless."
+      ]
+    }
+  },
+  {
     name: "C3>> Yorihime",
     img: "c3 yorihime.webp",
     tier: "SS",
@@ -581,6 +639,138 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   // start of S
+  { 
+    name: "Cf1# Koishi", 
+    img: "cf1 koishi.webp", 
+    tier: "S", 
+    opts: { e: true, tec: true },
+    explanation: {
+      pros: [
+        "Amazing lw damage provided proper play, with great aoe spell damage.",
+        "Above roles are complimented by her extremely fast break and otherwise solid utilities, most noteably party poison spam.",
+        "Overall good buffing"
+      ],
+      mixed: [
+        "Two quick skills making using her for her great damage and between gauge buffs a NIGHTMARE, but its really only an issue past the first gauge in some combos."
+      ],
+      cons: [
+        "She is lacking in universal damage outside of her metal element content as her damage is largely gated behind her 45% dmg to eff (not an issue for lw, is an issue for aoe). aka, dmg to eff issues",
+        "Lower than wanted t1 buffs, but it isn't bad just..lower than what is wanted in this tier and given what she gives.",
+        "Lacks Def Down on LW, and her LW damage tends to suffer greatly for it"
+      ],
+      extra: [
+        "You use her as a gap filler seemingly? Her usage is hard to judge because she is prone to frauding out at any given opportunity. She is an example of a unit who is too min maxed, with barely enough of everything to get the job done...yet if there is any resistance to her she sort of dies? I will be looking into out of ele preformance overtime as her util would ordinarily stop that from happening. usually more raw damage (cz2) or over abundance of util (exmamizou, mvmu, etc) would prevent such issues but they don't here. give me time please"
+      ]
+    }
+  },
+  { 
+    name: "LS.1 Marisa", 
+    img: "ls.1 marisa.webp", 
+    tier: "S", 
+    opts: { e: true, def: true },
+    explanation: {
+      pros: [
+        "Very good buffs per gauge paired with atk anoms and sufficient scaling, 40% damage to res and being insanely slow that makes it super easy to use her as damage dealer.",
+        "5CD +3 Party Barriers (3T)!"
+      ],
+      mixed: [
+        "Gimmick isn't that strong practically in DS but it doesn't matter too much for her."
+      ],
+      cons: [
+        "Cannot inflict anomalies in skills in which she is required to be paired with a 7/7 breaker and random self-fast in S3 that further restricts her pairing",
+        "%crit def down is basically unusable in DS and is not worth much overall",
+        "Ass anti that hurts her damage role"
+      ],
+      dates: [
+        "Last updated 30/11/2026"
+      ]
+    }
+  },
+  { 
+    name: "L0g Kanako", 
+    img: "lg kanako.webp", 
+    tier: "S", 
+    opts: { p: true, def: true },
+    explanation: {
+      pros: [
+        "Nuking everything with Utterly Stupid Damage on everything she has is her main use. Anything she touches tends to die w/ proper support (not hard to do)",
+        "Good Acc Utility + Decent Barrier + P Util on her AoE"
+      ],
+      boons: [
+        "Immortal vs. 1 unit"
+      ],
+      mixed: [
+        "Reliant on Story Cards or Teammates for Debuffs to properly capitalize on said damage, though her Domain Expansion remedies this a good bit"
+      ],
+      cons: [
+        "300$ unit that doesnt solo everything",
+        "Amazingly subpar buffs and breaks on her own, though going last will tend to mended these problems."
+      ],
+      nitpick: [
+        "Impossible to consistency check with due to the nature of her rarity"
+      ],
+      extra: [
+        "Essentially Yang Cstroos that trades buffs for damage. Essentially, you pair her with Nysen and stages very quickly fall apart.",
+        "You play this unit like you do whitenae, a fiddle, just how nn played you into purchase",
+        "NOTABLE PAIRINGS (Not included in tiering): !!!!!NYSEN!!!!!, Ex Mamizou, Mugetsu, Ekari, Ex Kutaka, Susak, Anyone that breaks before her in general"
+      ]
+    }
+  },
+  { 
+    name: "A6æ Rumia", 
+    img: "phfes rumia.webp", 
+    tier: "S", 
+    opts: { dest: true, ph: true },
+    explanation: {
+      pros: [
+        "L0g-Tier Damage Numbers across the Board complemented both by High Natural Crit Counts",
+        "Aforementioned Damage Numbers are Supported by Good T1 Buffs and Great Rank II's, along with the ever-useful 50% Light -3 Def Down D-Cards",
+        "All this with basically Negative P issues allowing her to Spam Damage + Breaks + Debuffs without running out of Gas"
+      ],
+      boons: [
+        "Immortal vs. 1 Enemy"
+      ],
+      mixed: [
+        "Will want more Crit Acc Support to utilize her NLM (Crit) Lines",
+        "7/4 Breaking Spellcard is on the Spellcard with Worse Damage and Buffs (sc2) which is not optimal"
+      ],
+      cons: [
+        "Lacks Innate Accuracy Entirely (outside X-Change which isn't considered) putting a Damper on her Kit",
+        "Basically Lacks Utility outside Party P mostly due to being confined to basically 6/3 Breaks which is really behind for the tier."
+      ],
+      extra: [
+        "*Note: X-Change Swap-Ins are NOT considered for her tier.",
+        "ExRumia pairing/X-Change is only really useful for EBR. For more info, check the FAQ"
+      ]
+    }
+  },
+  { 
+    name: "L80 Aya", 
+    img: "l80 aya.webp", 
+    tier: "S", 
+    opts: { r: true, spd: true },
+    explanation: {
+      pros: [
+        "7 t1 breaks and -2 cd reduce contribute to helping her be a useful overall utility tool",
+        "High Yang/Agi Buff Counts Stats across her Kit, further complemented by her Anthology card allows her to utilize her damage role",
+        "Great Damage through her kit allows her to contribute as a nuker and a util bot"
+      ],
+      mixed: [
+        "AoE killer is somewhat below average for her tier, limiting use further",
+        "Lacks party Acc outside of her Sk2 (8cd) which can make pairing/card use a bit annoying",
+        "Generally needs more Crit Atk while lacking Debuffs on her LW. This + Acc Issues can make her consistency questionable without certain pairings",
+        "7/3 breaks with late breaks really holds back her potential utility due to simply being suboptimal and missing a lot of damage if she goes first (very common)",
+        "Generally just lacks the Rank II damage amplification other characters in this tier have. Party Dmg to Eff is quite possibly the least useful offensive Rank II buff as far as this tierlist is concerned, effectively making her only buff Agi II on her Last Word"
+      ],
+      cons: [
+        "Res damage for her is a genuine concern, mostly on her AoE which tends to fraud out like nyfishi but worse",
+        "Extremely held back by her skills. Requires an extraneous unit to maximize her first skill's use (as she has 3p breaks but can't get to 3p unless she uses her first skill twice) which can make for suboptimal play. Further, the Quick on her 3rd skill (her main P skill) is more or less a debuff due to the above flaws. While her buffing skill is on an 8 turn cooldown skill. This makes her optimal use very very limited without proper teammates and can make her fraud out very quickly."
+      ],
+      extra: [
+        "Usage: This character is lowkey high SS with 150 luck / a party P unit or someone like NYsen, however she is saddled by 100000 micro issues. Performance is similar to nyfishi but worse, where she can very quickly make stages fall apart with proper pairings but has a tendency to stop working the instant a stage has a res enemy or any acc requirements at all. Not to say she is bad, but fixing her issues requires a lot of careful play and she's not as simple a unit as someone like nyfishi while having lower highs. Still, her kit IS real, even when it doesn't agree with herself, and it can really shred stages in the right hands. Recommended pairings: again nyfishi, psaki, smiko (watch for acc), etc."
+      ]
+    }
+  },
   { 
     name: "A16& Okina", 
     img: "a16& okina.webp", 
@@ -631,54 +821,48 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "Lm1 Maribel (Mugetsu)", 
-    img: "mugetsu.webp", 
+    name: "A17& Eika", 
+    img: "a17& eika.webp", 
     tier: "S", 
-    opts: { spd: true, r: true },
+    opts: { tec: true, ex: true },
     explanation: {
       pros: [
-        "High-Damaging Last Word with Early Breaks and Debuffs",
-        "Powerful Yang and Crit Support throughout all Gauges thanks to her Kit and Card Options",
-        "Generally Great Party P and Breaking Utility (7/4) also supported by having Good Debuffs on All Attacks"
+        "Great Inflicting + Breaking Ability like the C3 Cirno, but even better since she can break 7 without needing to pop both skills.",
+        "Good Support Across her Kit"
       ],
       mixed: [
-        "In general, she will tend to struggle if you burn her skills early as her last word buffing isnt very helpful at enabling her own nuking",
-        "Niche Resonance limits pairing and doesn't give as much Damage Amplification vs. Modern Rank II-Era Buffs"
+        "High Damage tends to be restricted by Suboptimal KIllers"
       ],
       cons: [
-        "Having Bad Self Anomaly Infliction is a genuine concern now as it can really limit her pairings, especially seeing as her AoE lacks a Poison Break thus hurting her role as a Universal Yang Buffer",
-        "Horrible AoE Spellcard Damage"
+        "While she has many universal qualities, her p economy is quite bad, requiring the unit she is supporting or the stage in play to fix this issue",
+        "Wants more Crit Atk"
       ],
-      nitpick: [
-        "Can't Quite take advantage of her Excessive Crit Acc Buffs",
-        "Needs to use extremely rare and tedious to grind cards to get her Ekari tier support (not accounting tediousness of cards into tiering it is just annoying)",
-        "Not Freeze/Para Immune"
+      extra: [
+        "She basically wants to be the geng to the freeze and para yin units (all two of them) but unfortunately, she runs into a few issues here and there. she does the job but dont expect too much (funnily enough she buffs mv kasen better than geng)",
+        "Mid SS Performance with the Luck P Buff"
       ]
     }
   },
   { 
-  name: "A14.5& Mamizou", 
-  img: "A15.5& Mamizou.webp", 
+  name: "LS.1 Reimu", 
+  img: "ls.1 reimu.webp", 
   tier: "S", 
-  opts: { dbf: true, ex: true },
+  opts: { e: true, heal: true },
   explanation: {
     pros: [
-      "High damage spells complimented by good killer, average lw nuke effectively carried by defense down patching all damage inconsistency",
-      "Just spams breaks from her spells",
-      "Support from her kit is very good, particularly good for buff remove stages and further compliments her ability to be a support/buff bot",
-      "Killer is perfect overlap, leading to her being very reliable"
+      "Good buffs per gauge paired with atk anoms, 60% damage to res and being insanely slow that makes it super easy to use her as a damage dealer (what the deja vu)",
+      "Stun Utility!"
     ],
     mixed: [
-      "Unlike other units around her, she is p hungry and wants to spam boosts, leading to poor card usability without sacrifice."
+      "Gimmick isn't impactful in DS but innate kit is strong enough to mitigate the problem.",
+      "Lower damage ceiling but again, generally sufficient damage."
     ],
     cons: [
-      "Amazing buffing is spread throughout spells not as concentrated on skills (admits to having amazing support)",
-      "Utility outside breaking is very bad (admits to having atleast decent breaking utility)",
-      "LONGEST AOE ANIM (sc2) LITERALLY 22.5 SECONDS"
+      "Cannot inflict anomalies in skills in which she is required to be paired with a 7/7 breaker and random self-fast in S3 that further restricts her pairing",
+      "Ass anti that hurts her damage role but her line 6 hits quite a lot which resembles Shecc/Nursen"
     ],
-    extra: [
-      "Listen guys im trying to be unbiased but its getting to a point where im sounding biased against her. Her weaknesses arent even weaknesses we put for some of these other units. To top it all off, she has amazing off ele content performance in a no poison immune stage as a breaker supporter debuffer potentially nuker etc. Basically another mvmors/gengetsu who has nuking aoe like what?? her first aoe hits 1mil easily no bis rn!!",
-      "NOTABLE PAIRINGS (Not included in tiering): Any yang unit who isn't Earth"
+    dates: [
+      "Last updated 30/11/2026"
     ]
   }
 },
@@ -701,6 +885,25 @@ dataSet[dataSetVersion].characterData = [
     ],
     nitpick: [
       "Not Freeze Immune",
+    ]
+  }
+},
+{ 
+  name: "Laa1 Marisa", 
+  img: "laa1 marisa.webp", 
+  tier: "S", 
+  opts: { tec: true, e: true },
+  explanation: {
+    pros: [
+      "7/7 multi-anom breaker with average support capability supported by her self fast + skill distribution",
+      "Decent Anti Range with okay damage, paired with a lot of Yang DEF Debuffs for G3"
+    ],
+    cons: [
+      "She has close to zero buffs in G3, mediocre buffs and the spread out triple self fast skill setup makes it rather difficult to utilize her damage role",
+      "Her Rank II is terrible, Yukkuri Sync is not good for DS standards"
+    ],
+    dates: [
+      "Last updated 30/10/2026"
     ]
   }
 },
@@ -733,70 +936,25 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "A17& Eika", 
-    img: "a17& eika.webp", 
+    name: "C3 Tewi", 
+    img: "c3 tewi.webp", 
     tier: "S", 
-    opts: { tec: true, ex: true },
+    opts: { e: true, supp: true },
     explanation: {
       pros: [
-        "Great Inflicting + Breaking Ability like the C3 Cirno, but even better since she can break 7 without needing to pop both skills.",
-        "Good Support Across her Kit"
+        "high buffs between gauges helps her between gauge performance a lot. Making it reach the expected minimum for this tier.",
+        "Rather solid damage with a high damage last word compliments these buffs although they can fall behind modern minimums. However this is notably made more realistic due to having 3t gimmicks on both of her skills so she can use them for all 3 gauges without worrying about saving them..",
+        "High Acc and P Utility, with 2 Party P from her Skills to allow for Team Flexibility"
       ],
       mixed: [
-        "High Damage tends to be restricted by Suboptimal KIllers"
+        "Has No Innate Def Down BUT the 3t Gimmicks let her use Finest Day for her Last Word. But even so, having no innate def down puts her behind other nukes who generally preform better in modern content despite her amazing buff cheese"
       ],
       cons: [
-        "While she has many universal qualities, her p economy is quite bad, requiring the unit she is supporting or the stage in play to fix this issue",
-        "Wants more Crit Atk"
+        "Lacking crit attack, large portion of that good between gauge buffs is behind what one would expect",
+        "Due to having average (6/3) break utility. A lot of her qualities are wasted in both self damage and pairings. Being extremely limited in options for covering this utility and those she can buff. Similar to other characters like nyshi"
       ],
       extra: [
-        "She basically wants to be the geng to the freeze and para yin units (all two of them) but unfortunately, she runs into a few issues here and there. she does the job but dont expect too much (funnily enough she buffs mv kasen better than geng)",
-        "Mid SS Performance with the Luck P Buff"
-      ]
-    }
-  },
-  { 
-    name: "Lr Aya", 
-    img: "zenki.webp", 
-    tier: "S", 
-    opts: { tec: true, u: true },
-    explanation: {
-      pros: [
-        "Obscene Damage Across both her AoE and Last Word supported by Good Killers and a Shiny New BIS, along with having good self-sustainability.",
-        "Spamming Debuffs across her kit makes her valuable on all 3 gauges supported by Fast AoE Breaks and Praecards. New D-Card helps her support too.",
-        "Good Utility throughout her Kit"
-      ],
-      mixed: [
-        "Killers, while Numerically Wide, are somewhat Unconventional in use. Would like to have Youkai Killer for Full Consistency, as her damage very quickly falls off killer.",
-        "Being disjointed between Wood on AoE and Earth on her LW makes only one usable at a time, usually having her AoE being more valuable while her LW often can't be used to its full potential. Still, it has much use outside of just damage so it's okay.",
-        "Breaks are just average (5/3) combined with not having innate 3p meaning you NEED to pair her with a burn inflictor with some party P rather than having her act as a psuedo-geng."
-      ],
-      cons: [
-        "On top of the above issues, really needs more Yin and Crit Atk to maximize her damage."
-      ],
-      extra: [
-        "Very underrated character especially post rein and d-cards. A bit limited by killers (@@@) and pairings but otherwise tends to destroys stages that she hits killer on lol."
-      ]
-    }
-  },
-  { 
-    name: "A13& Seiga", 
-    img: "a13& seiga.webp", 
-    tier: "S", 
-    opts: { dest: true, ex: true },
-    explanation: {
-      pros: [
-        "High Damage Across the Board complemented by Ikaruga and Good Killer",
-        "7 AoE break made even better by having good buffs through her kit. 2 Party Crit Acc II gives her 4 NLM lines and helps party damage significantly."
-      ],
-      mixed: [
-        "Buff Counts are good but she would like better buffs between gauges (particularly in agility)"
-      ],
-      cons: [
-        "Accuracy and SP issues do hurt her consistency, ruining her breaking niche"
-      ],
-      extra: [
-        "Gets a lot from the P Luck Buff"
+        "A vanilla unit with a weirdly low floor given she can't be supportive. Nysen would be an obvious pairing but even with her tewi doesn't have minimum damage for modern stages. Definitely would be ex of not for the 6/3 breaks. Additionally. Could go up a lot with a normal damage card. 50% normal bullet +4'crit helps a lot for her damage role"
       ]
     }
   },
@@ -826,21 +984,94 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "L80 Kokoro", 
-    img: "l80 kokoro.webp", 
+    name: "C5= Kaguya", 
+    img: "c35= kaguya.webp", 
     tier: "S", 
-    opts: { r: true, atk: true },
+    opts: { dest: true, e: true },
     explanation: {
       pros: [
-        "Great Damage Output Across the Board",
-        "Good Utility (7 AoE Breaks), Good Self Buffs"
+        "Actually has achievable and very high damage thanks to wide killers, good ability to take advantage of -3 def, 50% light and generally going last along with having a high dmg floor and good crit acc",
+        "Great Yin/Crit Buffs between All Gauges makes her High Damage Actually Achievable while Providing Good Party Support in All Aspects. Further complemented by Party P and Acc Util for Consistency Buffing"
       ],
       mixed: [
-        "Killers are Passable but flawed (similar to Sprae)",
-        "Tends to have Weirdly Selfish Buffs"
+        "AoE Damage is Extremely Hit or Miss. Calc Numbers, while Extremely High, are Inflated by Damage to Eff and Reliance on her p0 Killer Range which isn't the Greatest. So Res/Neutral Enemies, Even those she hits Killer on or Especially those who she doesn't, will tend to just... live.",
+        "Kaguya decided she's a special girl and, instead of having 1.5 Self P and 0.5 Party P, she is instead 1.4/0.6. This is a flaw because it means she can't get to 3p by herself with her only real duo partner (A6ae Rumia) unless she burns her 2nd skill which hurts her Gauge 2/3. This translates into most other duo partners (with the obvious exception of Cs2 and L80 Kasen, though those clash with her Freeze application so be aware) which generally makes her AoE less consistent as it's not 3p generally.",
+        "Poor Innate Breaks Supplanted by Random Fire Inline on AoE that she doesn't Break"
       ],
       cons: [
-        "Wants more Innate Debuffs (UNLESS YOU PULL HER BANNER CARD, WHICH CAN REMEDY THAT)"
+        "Generally lacks Utility as a Damage Bot, but doesn't have the Universal/Consistent Damage to Warrant a Higher Placement due to the Above Issues"
+      ],
+      extra: [
+        "You can think of her as Ex Kosuzu that trades consistent AoE damage for more util and ease of use. (Kosuzu will tend to be more realistically usable due to killers and pairing)"
+      ]
+    }
+  },
+  { 
+  name: "A14.5& Mamizou", 
+  img: "A15.5& Mamizou.webp", 
+  tier: "S", 
+  opts: { dbf: true, ex: true },
+  explanation: {
+    pros: [
+      "High damage spells complimented by good killer, average lw nuke effectively carried by defense down patching all damage inconsistency",
+      "Just spams breaks from her spells",
+      "Support from her kit is quite good, particularly good for buff remove stages and further compliments her ability to be a support/buff bot",
+      "Killer is perfect overlap, leading to her being very reliable"
+    ],
+    mixed: [
+      "Unlike other units around her, she is p hungry and wants to spam boosts, leading to poor card usability without sacrifice."
+    ],
+    cons: [
+      "Amazing buffing is spread throughout spells not as concentrated on skills (admits to having amazing support)",
+      "Utility outside breaking is very bad (admits to having atleast decent breaking utility)",
+      "LONGEST AOE ANIM (sc2) LITERALLY 22.5 SECONDS"
+    ],
+    extra: [
+      "Listen guys im trying to be unbiased but its getting to a point where im sounding biased against her. Her weaknesses arent even weaknesses we put for some of these other units. To top it all off, she has amazing off ele content performance in a no poison immune stage as a breaker supporter debuffer potentially nuker etc. Basically another mvmors/gengetsu who has nuking aoe like what?? her first aoe hits 1mil easily no bis rn!!",
+      "NOTABLE PAIRINGS (Not included in tiering): Any yang unit who isn't Earth"
+    ]
+  }
+},
+  { 
+    name: "A13& Seiga", 
+    img: "a13& seiga.webp", 
+    tier: "S", 
+    opts: { dest: true, ex: true },
+    explanation: {
+      pros: [
+        "High Damage Across the Board complemented by Ikaruga and Good Killer",
+        "7 AoE break made even better by having good buffs through her kit. 2 Party Crit Acc II gives her 4 NLM lines and helps party damage significantly."
+      ],
+      mixed: [
+        "Buff Counts are good but she would like better buffs between gauges (particularly in agility)"
+      ],
+      cons: [
+        "Accuracy and SP issues do hurt her consistency, ruining her breaking niche"
+      ],
+      extra: [
+        "Gets a lot from the P Luck Buff"
+      ]
+    }
+  },
+  { 
+    name: "C3≥ Nitori", 
+    img: "mech nitori.webp", 
+    tier: "S", 
+    opts: { supp: true, e: true },
+    explanation: {
+      pros: [
+        "Buffs all Relevant Stats Well across her Kit, mostly on her Spells. Additionally boasts good Acc util for all 3 gauges."
+      ],
+      mixed: [
+        "Great LW and AoE Damage is held back by her Subpar Killers.",
+        "Her 2nd AoE (the one that buffs acc) is very useless in terms of damage",
+        "Having Sk3 being reserved entirely for g3, and then having all her major buffs on a single skill can make practical use a bit problematic in regards to saving her skills between gauges. Essentially used on a gauge-by-gauge basis"
+      ],
+      cons: [
+        "Entirely lacking Debuffs expedites all these issues so much more in terms of practical use"
+      ],
+      extra: [
+        "Essentially this character just doesn’t have enough of anything to be higher. Breaks, buffs, etc all basically just passing marks but she is basically kinda just a yang version of Chimata with worse killer and card options. Run sanshoku card on her Last Word (50% body -2 yang def)"
       ]
     }
   },
@@ -866,79 +1097,6 @@ dataSet[dataSetVersion].characterData = [
       extra: [
         "Ex in swimsuit just due to her sheer versatility in support and damage. However swimsuit as a niche has very little standing and the rest of her kit isn't really aging that well tbh she is mostly still SS due to technicality",
         "NOTABLE PAIRINGS (Not included in tiering): Again, basically any yang unit that isn't metal. Ideally someone who can cover her lackluster AoE nuke. Doesn't mesh with Ex Mamizou quite as well as you'd like but can still work."
-      ]
-    }
-  },
-  { 
-    name: "C5= Kaguya", 
-    img: "c35= kaguya.webp", 
-    tier: "S", 
-    opts: { dest: true, e: true },
-    explanation: {
-      pros: [
-        "Actually has achievable high damage thanks to wide killers, good ability to take advantage of -3 def, 50% light and generally going last along with having a high dmg floor and good crit acc",
-        "Generally good party buffs complemented by some slight util"
-      ],
-      mixed: [
-        "AoE damage, like f1 marisa, has a tendency to vary wildly thanks to only having 1 crit line",
-        "Innate Yin Atk are almost all Self",
-        "Essentially Mono Water"
-      ],
-      cons: [
-        "Breaks fall off heavy, made worse due to a lack of yin/freeze units besides A6& Rumia lol???"
-      ],
-      nitpick: [
-        "Stupid evil random fire inline on AoE"
-      ],
-      extra: [
-        "You can think of her as Ex Kosuzu that trades consistent AoE damage for more util and ease of use. (Kosuzu will tend to be more realistically usable due to killers and pairing)"
-      ]
-    }
-  },
-  { 
-    name: "L0g Sanae", 
-    img: "fake ass sanae.webp", 
-    tier: "S", 
-    opts: { p: true, heal: true },
-    explanation: {
-      pros: [
-        "Good Nuking AoE (despite lacking p0 killer) and Last Word that features Innate Debuffs. Further supported thanks to her myriad of inline buffs.",
-        "Consistent Yang Support letting her not be entirely useless while doing your teams damage (her one job)",
-        "Decent Barrier Restore, Party P, and Unbind Utility"
-      ],
-      mixed: [
-        "Crit and Dual Scaling Support tends to be Flaccid in Practice due Mid-Size Numbers",
-        "Her only Rank II Damage Amp is her Domain Expansion which itself isn't even that good",
-        "Party Anomaly Cleanse can be Annoying",
-        "Pretty Questionable killer placement leads to inconsistent damage (at times)"
-      ],
-      cons: [
-        "Bad Innate Accuracy and Breaking Ability makes her already bad Consistency Problems even worse."
-      ],
-      extra: [
-        "In terms of Cost:Potency, which isn't reflected in this tierlist, she is at the bottom."
-      ]
-    }
-  },
-  { 
-    name: "C3≥ Nitori", 
-    img: "mech nitori.webp", 
-    tier: "S", 
-    opts: { supp: true, e: true },
-    explanation: {
-      pros: [
-        "Buffs all Relevant Stats Well across her Kit, mostly on her Spells. Additionally boasts good Acc util for all 3 gauges."
-      ],
-      mixed: [
-        "Great LW and AoE Damage is held back by her Subpar Killers.",
-        "Her 2nd AoE (the one that buffs acc) is very useless in terms of damage",
-        "Having Sk3 being reserved entirely for g3, and then having all her major buffs on a single skill can make practical use a bit problematic in regards to saving her skills between gauges. Essentially used on a gauge-by-gauge basis"
-      ],
-      cons: [
-        "Entirely lacking Debuffs expedites all these issues so much more in terms of practical use"
-      ],
-      extra: [
-        "Essentially this character just doesn’t have enough of anything to be higher. Breaks, buffs, etc all basically just passing marks but she is basically kinda just a yang version of Chimata with worse killer and card options. Run sanshoku card on her Last Word (50% body -2 yang def)"
       ]
     }
   },
@@ -969,6 +1127,50 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
+    name: "Ce9 Remilia", 
+    img: "ce9 remilia.webp", 
+    tier: "S", 
+    opts: { e: true, atk: true },
+    explanation: {
+      pros: [
+        "Spams Yin Buffs & Rank II Buffs for the Party, further complemented by Cards",
+        "Amazing Damage across the board Complemented by Killers and Dmg to Eff and Res"
+      ],
+      mixed: [
+        "No Atk Anoms (Booo) Leading to post buff remove issues a lot of the time",
+        "Reliant on Cards or Teammates for Debuffs"
+      ],
+      cons: [
+        "Terrible Breaking Potential"
+      ],
+      nitpick: [
+        "Susceptible to Paralyze/Stun"
+      ],
+      extra: [
+        "BUT has card options and stalling options to actually be able to use non gengetsu options like ex piece (what)",
+        "NOTABLE PAIRINGS (Not included in tiering): Gengetsu, F1 Marisa, Sprae, again just anyone who breaks before her)"
+      ]
+    }
+  },
+  { 
+    name: "C3 Narumi", 
+    img: "c3 narumi.webp", 
+    tier: "S", 
+    opts: { atk: true, e: true },
+    explanation: {
+      pros: [
+        "High LW Damage with Decent Buffs for it and Decent Killers making up most of her tier"
+      ],
+      mixed: [
+        "Utility and Buffs, whilst not necessarily bad, are underwhelming for her tier and can lead to consistency issues when not paired with units like Cz2",
+        "Also held back by Dmg to Eff issues"
+      ],
+      cons: [
+        "Let down by lacking good AoE killers and Def Down (Run the Sanshoku card on her Last Word)"
+      ]
+    }
+  },
+  { 
     name: "C3< Nitori", 
     img: "fall nitori.webp", 
     tier: "S", 
@@ -985,55 +1187,6 @@ dataSet[dataSetVersion].characterData = [
       ],
       cons: [
         "Wants more debuffs to maximize damage"
-      ]
-    }
-  },
-  { 
-    name: "Laa1 Sakuya", 
-    img: "laa1 sakuya.webp", 
-    tier: "S", 
-    opts: { atk: true, e: true },
-    explanation: {
-      pros: [
-        "Great Damage with Good Killers throughout her kit, complemented by Good Overflow",
-        "Decent Utility in All Aspects"
-      ],
-      mixed: [
-        "Support/Buffs are somewhat Below Average for her Tier. Notably lacking in Agility buffs (which she requires a lot of for her LW)",
-        "Has P issues which hurt her damage/breaking roles a good deal"
-      ],
-      cons: [
-        "Lacking Def Down exacerbates all these issues"
-      ],
-      nitpick: [
-        "Gimmicks are Very Mid"
-      ],
-      extra: [
-        "This character’s kit is rather generic and she is basically the epitome of S. Decent in all aspects without true flaws but lacks anything to be higher.",
-        "Note: Counts as 2 units for Yukkuri and Genic skills"
-      ]
-    }
-  },
-  { 
-    name: "A16& Satono", 
-    img: "a16& satono.webp", 
-    tier: "S", 
-    opts: { ex: true, spd: true },
-    explanation: {
-      pros: [
-        "Wide Killer Range and Overall High Damage on her lw, with great damage on her aoe",
-        "Very Capable Self Buffs and Decent Party Utility to benefit from said damage",
-        "Great Breaking Ability, akin to C3 Sekibanki"
-      ],
-      boons: [
-        "Immortal vs. 1 unit"
-      ],
-      mixed: [
-        "Support is far below average for her tier, though not necessarily bad."
-      ],
-      cons: [
-        "Lacks Def Down",
-        "Lowkey aoe kinda mid if you dont hit the full killer because only p0 youkai"
       ]
     }
   },
@@ -1059,86 +1212,120 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "C3 Yukari", 
-    img: "c3 yukari.webp", 
+    name: "A16æ Eternity", 
+    img: "a16ae eternity.webp", 
     tier: "S", 
-    opts: { heal: true, e: true },
+    opts: { heal: true, ph: true },
     explanation: {
       pros: [
-        "High Yang/Crit Support across All Gauges supported by Good Innate Accuracy",
-        "Good Unbind/Party P Utility, along with some Party P",
-        "Very High Damage across her AoE Spellcards"
+        "Great Debuffing Ability leads to Consistent Gauge 3 Performance, Allowing her to Capitalize on her High Damage and Great Dmg to Eff and Res",
+        "Good Utility Mostly Found in her 7/4 Break + Quick and High Accuracy Support"
       ],
       mixed: [
-        "Party Anomaly Cleanse can be annoying"
+        "Lacks Barrier Restoration Abilities meaning her Utility isn't as Good as it could be",
+        "Slow Innate Agility will make her Gauge 2 Breaks mostly go to Waste, tying her to that role as a breaker for only 1 Gauge"
       ],
       cons: [
-        "Lacks AoE Anomaly Infliction on Skill making her require a Yang Breaker/Gengetsu type unit to Duo",
-        "Despite having Good Killers and Innate Debuffs her LW tends to hold her back because of being mismatched between AoE and Last Word elements while having... really not that high innate damage on top of lacking Rank II innate damage amplification outside of 1 Party Yang Atk II on her Last Word "
-      ]
-    }
-  },
-  { 
-    name: "C3 Narumi", 
-    img: "c3 narumi.webp", 
-    tier: "S", 
-    opts: { atk: true, e: true },
-    explanation: {
-      pros: [
-        "High LW Damage with Decent Buffs for it and Decent Killers making up most of her tier"
+        "Tragic Killer Range hurts her Damage Role Immensely, leading her to rely on Raw Damage and Debuffs",
+        "Essentially has ZERO buffs for any Gauge besides Some Crit on her AoE (Which is mostly wasted due to her aforementioned Bad Killers) which kills her Damage Role even more"
       ],
-      mixed: [
-        "Utility and Buffs, whilst not necessarily bad, are underwhelming for her tier and can lead to consistency issues when not paired with units like Cz2",
-        "Also held back by Dmg to Eff issues"
-      ],
-      cons: [
-        "Let down by lacking good AoE killers and Def Down (Run the Sanshoku card on her Last Word)"
+      extra: [
+        "70% of this Character's Utility is found in her X-Change which is not counted for her tier. For reference, with X-Change she would likely be EX and have one of the highest Damage in the game. However as is rn she's kinda just a better version of C3 Wakasagihime, where it looks like she should have buffs + debuffs + util but fails in everything but debuffs. Atrocious in-between performance + bad killer range makes her unsuitable both as a supporter and an attacker unless practically babied enough to warrant just using her EX counterpart as a switch-in, leaving her overall extremely mid."
       ]
     }
   },
   {
-    name: "C3' Urumi",
-    img: "c3' urumi.webp",
+    name: "C8>> Yuuma",
+    img: "c8 yuuma.webp",
     tier: "S",
-    opts: { atk: true, e: true },
+    opts: { dbf: true, e: true },
     explanation: {
       pros: [
-        "Good focus on yang attack while really only being reliant on it for her damage.",
-        "Complimenting her specialization she has quite great damage"
+        "High damage across her kit complemented by great killers and great base damage letting her damage scale well with proper support",
+        "Good debuffing abilities complement said damage notably for Gauge 3 while she herself has reasonable P sustainability meaning she effectively just needs help in buffs/breaking"
+      ],
+      boons: [
+        "Absorbs P from all anoms (lets her be usable kinda anywhere without being insta shafted)"
       ],
       cons: [
-        "Largely lacks most of the utility and support to be useful in other roles, and due to the above, isn't particularly consistent in her own damage role either."
+        "Lacks buffs/accuracy on her own making her dependent on a geng to do things but otherwise has a very reasonable kit",
+        "Do note however she is dual scaling which, while that does help her calc numbers, makes properly supporting her a lot harder because she doesn't really buff her dual scaling and her calc numbers are unrealistic therefore"
       ],
-      mixed: [
-        "Largely falls short in the realistic damage side, due to low scale buffs  low crit attack buffs"
+      dates: [
+        "Last updated 29/9/2026"
       ]
     }
   },
   {
-    name: "C3∫ Yachie",
-    img: "c3int yachie.webp",
+    name: "Cf1 Sanae",
+    img: "cf1 sanae.webp",
     tier: "S",
     opts: { spd: true, e: true },
     explanation: {
       pros: [
-        "Kit's Practicality is Saved by High Damage to Res, Innate Def Down, and Seperated Inflict and P Skills making her duos far more viable",
-        "Functions as a great Dest Support thanks to her Crit Acc buffing and otherwise decent utility (party 1.2p)"
+        "Extremely High Last Word damage with killer that hits basically 90% of the game",
+        "High Agility Support throughout her Kit"
       ],
-      cons: [
-        "Bad p0 AoE killers do hold her back quite significantly",
-        "Just has no Accuracy or Crit Atk throughout her kit exasperating all her problems"
-      ],
-      boons: [
-        "LW Breaks 7",
-        "Has party unbind and CD reduce as well... for some reason"
+      boon: [
+        "90% of her AoE damage is in P0 which makes saving SP/not having to use skill 1 an advantage for her"
       ],
       mixed: [
-        "Generally doesn't have enough buffs for full consistency between all gauges, notably being a problem for her last word despite having def down.",
-        "Notably numbers-locked as her raw damage just isn't high enough, especially as she doesn't benefit at all from her Crit Acc II or crit acc at all, making her highly reliant on outside support"
+        "Self fast on inflict and Self P is still a detriment on her accuracy support even if it doesn't hurt her as much",
+        "Lacks Youkai Killer on her AoE (still hits a lot of characters)"
+      ],
+      cons: [
+        "Generally just lacks buffs throughout Gauges 2-3 making her AoE inconsistent while her LW lacks Def Down while she herself is rather difficult to properly support and make the most of."
       ]
     }
   },
-  // start of A
+  {
+    name: "Cf1 Reimu",
+    img: "cf1 reimu.webp",
+    tier: "S",
+    opts: { tec: true, e: true },
+    explanation: {
+      pros: [
+        "Extremely High Damage to Res that she can Support makes her and her party have Decently Practical Damage on Res",
+        "7/7 Breaks make her value skyrocket"
+      ],
+      mixed: [
+        "Though her Damage is still High she Lacks p0 Killer Across her Entire Kit which does hurt her quite a bit",
+        "Can't act as a Geng despite having 7/7 breaks due to generally lacking good buffs and having low util outside of breaking so in practice she still kinda needs to be carried"
+      ],
+      cons: [
+        "Generally lacks t1 buffs across all 3 gauges, made even worse thanks to having double quick and high innate agi"
+      ],
+      extra: [
+        "Usage: Do not ever even THINK of using this unit without an amazingly competent AoE damage unit because she will just fucking die immediately she genuinely does nothing of value outside of having an upgraded version of eextewi skill but somehow worse util like what are we doing"
+      ]
+    }
+  },
+  // start of A tier
+  { 
+    name: "L0g Sanae", 
+    img: "fake ass sanae.webp", 
+    tier: "A", 
+    opts: { p: true, heal: true },
+    explanation: {
+      pros: [
+        "Good Nuking AoE (despite lacking p0 killer) and Last Word that features Innate Debuffs. Further supported thanks to her myriad of inline buffs.",
+        "Consistent Yang Support letting her not be entirely useless while doing your teams damage (her one job)",
+        "Decent Barrier Restore, Party P, and Unbind Utility"
+      ],
+      mixed: [
+        "Crit and Dual Scaling Support tends to be Flaccid in Practice due Mid-Size Numbers",
+        "Her only Rank II Damage Amp is her Domain Expansion which itself isn't even that good",
+        "Party Anomaly Cleanse can be Annoying",
+        "Pretty Questionable killer placement leads to inconsistent damage (at times)"
+      ],
+      cons: [
+        "Bad Innate Accuracy and Breaking Ability makes her already bad Consistency Problems even worse."
+      ],
+      extra: [
+        "In terms of Cost:Potency, which isn't reflected in this tierlist, she is at the bottom."
+      ]
+    }
+  },
   {
     name: "A16.3& Kosuzu",
     img: "a16.3& kosuzu.webp",
@@ -1168,26 +1355,22 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "C3 Cirno", 
-    img: "C3 cirno.webp", 
+    name: "C3 Yukari", 
+    img: "c3 yukari.webp", 
     tier: "A", 
-    opts: { spd: true, e: true },
+    opts: { heal: true, e: true },
     explanation: {
       pros: [
-        "Two freeze inflict skills, basically confirms her role as a great breaker",
-        "Buffing between gauges is extremely useful"
+        "High Yang/Crit Support across All Gauges supported by Good Innate Accuracy",
+        "Good Unbind/Party P Utility, along with some Party P",
+        "Very High Damage across her AoE Spellcards"
       ],
       mixed: [
-        "Damage on killer all around her kit is very good but it's limited to swimsuit and fairy content",
-        "Last gauge buffing specifically tends to cause her to suffer"
+        "Party Anomaly Cleanse can be annoying"
       ],
       cons: [
-        "for her role of a spam breaker, she runs into heavy p issues. Which makes her weirdly want another freeze breaker to break for her in her perfect content",
-        "killer is still niche",
-        "no instant fb or overflow or...anything. units she supports will really want that"
-      ],
-      extra: [
-        "is c3 yuyuko shill pairing. another thousand buffs to yuyucoco!!!! she really is pretty average outside of that though and pairing with coco is uh...certainly not something in high demand. still, shes good at it + isnt ass at everything else so go off"
+        "Lacks AoE Anomaly Infliction on Skill making her require a Yang Breaker/Gengetsu type unit to Duo",
+        "Despite having Good Killers and Innate Debuffs her LW tends to hold her back because of being mismatched between AoE and Last Word elements while having... really not that high innate damage on top of lacking Rank II innate damage amplification outside of 1 Party Yang Atk II on her Last Word "
       ]
     }
   },
@@ -1261,73 +1444,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "C3 Reimu",
-    img: "c3 reimu.webp",
-    tier: "A",
-    opts: { spd: true, e: true },
-    explanation: {
-      pros: [
-        "Self Sufficient in Yang & Agility Buffs Especially",
-        "Extremely Strong AoE Spellcard Damage, Decent LW Damage",
-        "Great Debuffs and Utility, reasonably good support."
-      ],
-      cons: [
-        "Lacks AoE Anomaly Breaks",
-        "Lacks Crit Atk"
-      ],
-      mixed: [
-        "Considerable Dmg to Eff Issues"
-      ],
-      extra: [
-        "@ except it's c3 cirno"
-      ]
-    }
-  },
-  {
-    name: "Cf1 Reimu",
-    img: "cf1 reimu.webp",
-    tier: "A",
-    opts: { tec: true, e: true },
-    explanation: {
-      pros: [
-        "Extremely High Damage to Res that she can Support makes her and her party have Decently Practical Damage on Res",
-        "7/7 Breaks make her value skyrocket"
-      ],
-      mixed: [
-        "Though her Damage is still High she Lacks p0 Killer Across her Entire Kit which does hurt her quite a bit",
-        "Can't act as a Geng despite having 7/7 breaks due to generally lacking good buffs and having low util outside of breaking so in practice she still kinda needs to be carried"
-      ],
-      cons: [
-        "Generally lacks t1 buffs across all 3 gauges, made even worse thanks to having double quick and high innate agi"
-      ],
-      extra: [
-        "Usage: Do not ever even THINK of using this unit without an amazingly competent AoE damage unit because she will just fucking die immediately she genuinely does nothing of value outside of having an upgraded version of eextewi skill but somehow worse util like what are we doing"
-      ]
-    }
-  },
-  {
-    name: "Cf1 Sanae",
-    img: "cf1 sanae.webp",
-    tier: "A",
-    opts: { spd: true, e: true },
-    explanation: {
-      pros: [
-        "Extremely High Last Word damage with killer that hits basically 90% of the game",
-        "High Agility Support throughout her Kit"
-      ],
-      boon: [
-        "90% of her AoE damage is in P0 which makes saving SP/not having to use skill 1 an advantage for her"
-      ],
-      mixed: [
-        "Self fast on inflict and Self P is still a detriment on her accuracy support even if it doesn't hurt her as much",
-        "Lacks Youkai Killer on her AoE (still hits a lot of characters)"
-      ],
-      cons: [
-        "Generally just lacks buffs throughout Gauges 2-3 making her AoE inconsistent while her LW lacks Def Down while she herself is rather difficult to properly support and make the most of."
-      ]
-    }
-  },
-  {
     name: "Ce1 Flandre",
     img: "C3 prae2.webp",
     tier: "A",
@@ -1354,107 +1470,71 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "C5= Mokou",
-    img: "c5 mokou.webp",
+    name: "C3' Urumi",
+    img: "c3' urumi.webp",
     tier: "A",
     opts: { atk: true, e: true },
     explanation: {
       pros: [
-        "She has the mv sanae skill but better (Free 50% Dmg Up)",
-        "Breaking is Decent",
-        "Praecard Beneficiary"
+        "Good focus on yang attack while really only being reliant on it for her damage.",
+        "Complimenting her specialization she has quite great damage"
       ],
       cons: [
-        "Disjointed LW bullet types",
-        "Shit Killers cull usefulness immediately, extreme killer bottleneck",
-        "Awful support, pretty much just agi scattered everywhere."
+        "Largely lacks most of the utility and support to be useful in other roles, and due to the above, isn't particularly consistent in her own damage role either."
       ],
-      nitpicks: [
-        "THAT EVIL 70% FREEZE INLINE THAT I HATE"
+      mixed: [
+        "Largely falls short in the realistic damage side, due to low scale buffs  low crit attack buffs"
+      ]
+    }
+  },
+  { 
+    name: "C5> Zanmu", 
+    img: "spring zanmu.webp", 
+    tier: "A", 
+    opts: { e: true, spd: true },
+    explanation: {
+      pros: [
+        "Wide Killer Range, High Dmg, even slight aoe nuking",
+        "Just stupid reliable as a yang gengetsu (almost, but not quite) equal, which is by far her best role (she is flexible enough to play the other ones)",
+        "Stupidly consistent support and breaking in addition to unique card options (flexibility) and unique pros+util (more flexibility)",
+        "Huge dmg to Res complements said buffs and damage (the even more flexibility in question)"
+      ],
+      mixed: [
+        "Wants more debuffs through cards",
+        "Very Late Breaks hurt AoE SC Damage if used as the nuke"
+      ],
+      cons: [
+        "Generally lacking in buffs and debuffs found in her kit, similar to mvmu without debuffs",
+        "Lacking utility to compliment her remaining versatility forcing other good options (example: needs to pair with unit who already doesnt lack p because no party p, also needs acc because no party acc between gauges, etc. Just less freedom compared to gengetsu)"
+      ],
+      nitpick: [
+        "should have been Mamizou"
+      ],
+      extra: [
+        "NOTABLE PAIRINGS (Not included in tiering): Cz2. She is Cz2's real girlfriend."
       ]
     }
   },
   {
-    name: "C5> Eiki",
-    img: "spring eiki.webp",
+    name: "C5= Yuuka",
+    img: "c5= yuuka.webp",
     tier: "A",
-    opts: { e: true, tec: true },
+    opts: { dbf: true, e: true },
     explanation: {
       pros: [
-        "Good enough Buffs and Support",
-        "Good Utility and Breaking",
-        "Dmg to Eff and Res contributes to very high damage when hitting killer"
+        "Perm Yin Def Down being permanently usable always, easy-to-utilize skill matchups that assists her LW damage",
+        "Really good damage in LW which is further supported by the bulk debuffs in skill and Damage to Res + Killer"
       ],
       cons: [
-        "Lackluster Killers; Nigh unusable outside of God content",
-        "Lacks Crit Atk and Rank I Buffs in General"
-      ],
-      boons: [
-        "AoE SC having p0 killer and anomaly break helps a lot"
-      ],
-      nitpicks: [
-        "Card reliant for def down"
+        "The usual Debuff having absolutely zero buffs makes her role of AoE nuking super gutted, AoE primary killer is also really bad so with that paired, she can't really nuke as well as Shecc/Nursen/Flutemu with the same issues (can still nuke in prim anti with decent support)."
       ],
       mixed: [
-        "Mixed bullet type can lead to easily being shafted"
+        "Can stun but... her stuns aren't exactly reliable outside of LW which is still good utility but inconsistent so it just exists (as if you'll ever use this outside of ds120/ebr)",
+        "Isn't immune to paralyze herself (lol)",
+        "Yin freeze... no one is yin freeze (oh I wonder). She doesn't need to use skill 1 but in that case, she would need a 7/7 breaker"
       ],
-      extra: [
-        "----- AWFUL theme",
-        "Against God: LW > L0g Sanae",
-        "When not against god: Damage < Lr Nitori",
-      ]
-    }
-  },
-  {
-    name: "C3' Junko",
-    img: "C3' Junko.webp",
-    tier: "A",
-    opts: { spd: true, e: true },
-    explanation: {
-      pros: [
-        "Hilarious damage for being fully neutral. AoE has very very high damage potential."
-      ],
-      cons: [
-        "Shitty breaking is not complemented by her speed!",
-        "Set up is so horrendously bad"
-      ],
-      nitpicks: [
-        "Junko is yet again ruining her personality for the sake of \"haha bunny mommy\""
-      ],
-      mixed: [
-        "Damage has huge variance due to dedicating most of her kit to RNG Crits while she lacks consistently good killers outside EBL content",
-        "Support is not useless, but very underwhelming.",
-        "(use mugetsu)"
-      ],
-      extra: [
-        "Her mega neutral nuke is the only thing keeping her in A since we value neutral damage a lot. This character needs a looot of support to actually work though. Her AoE is also quite good on killer but less reliable."
-      ]
-    }
-  },
-  {
-    name: "C3' Seiga",
-    img: "C3' Seiga.webp",
-    tier: "A",
-    opts: { e: true, tec: true },
-    explanation: {
-      pros: [
-        "Valuable and unique gimmicks",
-        "Blatantly overpowered breaking ability"
-      ],
-      cons: [
-        "Generally lacks Rank I buffs to a sad degree.",
-        "Lacks Def Down I on LW causing rank ii def down to feel worse. Lacks buffs in general, limiting her use.",
-        "The Worst, and I mean the worst Dmg to Eff issues in the game. Almost completely unusable outside of killing SPECIFICALLY the water enemy, which completely ruins majority of her viability"
-      ],
-      nitpicks: [
-        "Spellcard Animations are just so so slow"
-      ],
-      mixed: [
-        "Can't use Crit Acc/Eva buffs",
-        "Killers hit more than you'd expect but are too unconventional to be useful 90% of the time. While her damage potential is high she is very inconsistent in this manner."
-      ],
-      extra: [
-        "Seiga is a unit that *should* have most aspects of a competent kit. But in practice she is basically just a breaker. A good breaker, but still.",
+      dates: [
+        "Last updated 7/12/2026"
       ]
     }
   },
@@ -1481,136 +1561,161 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "Cf1# Reimu",
-    img: "ny reimu.webp",
+    name: "C3≦ Komachi",
+    img: "C3less than or equal to Komachi.webp",
+    tier: "A",
+    opts: { supp: true, e: true },
+    explanation: {
+      pros: [
+        "Extremely Good Support, up to 1.3k Yin Atk stat for free almost lol"
+      ],
+      boons: [
+        "Great Raw Damage",
+        "Weirdly realistic as she has proven herself to be"
+      ],
+      cons: [
+        "Terrible Killers",
+        "Terrible Breaks, Mid Util (Where Party Barr????)"
+      ],
+      extra: [
+        "Kinda @"
+      ]
+    }
+  },
+  {
+    name: "C3≦ Hisami",
+    img: "c3lte hisami.webp",
     tier: "A",
     opts: { spd: true, e: true },
     explanation: {
       pros: [
-        "Very high, yet weirdly unreliable last word nuking.",
-        "Attack anoms help a lot for her damage consistency in achieving her heights."
+        "High Damage Output on her Last Word, Further Supported by Good Buff & Support Counts Throughout her Kit"
       ],
       cons: [
-        "While her last word works fine, her aoe is especially lacking in killer. With some of the worst killer for a nuking aoe in the game and lacking the raw damage to make it nuke outside of killer content. She has all other facets of a strong aoe nuke role, but this is her massive flaw keeping her in the lower tiers."
+        "Simply Doesn't Have the Buffs/Universal Damage to Warrant a Higher Placement on top of being rather Awkward to use while having a generic Dmg to Eff Slop Kit"
       ],
       mixed: [
-        "Is yin, poison, extremely fast, and with selfish agi. Making her very difficult to play around in general. Even beyond normal tiering standard."
+        "AoE Killers... and damage are a little lower than where you'd Want them to be",
+        "She is a 6/4/7 Breaker with 2 AoE Burn on her First Skill + Quick which can make Effectively Pairing with her Awkward as you really want to Outspeed her to make the most of her kit"
+      ],
+      boons: [
+        "High Accuracy Support throughout her Kit"
+      ]
+    }
+  },
+  {
+    name: "C3∫ Yachie",
+    img: "c3int yachie.webp",
+    tier: "A",
+    opts: { spd: true, e: true },
+    explanation: {
+      pros: [
+        "Kit's Practicality is Saved by High Damage to Res, Innate Def Down, and Seperated Inflict and P Skills making her duos far more viable",
+        "Functions as a great Dest Support thanks to her Crit Acc buffing and otherwise decent utility (party 1.2p)"
+      ],
+      cons: [
+        "Bad p0 AoE killers do hold her back quite significantly",
+        "Just has no Accuracy or Crit Atk throughout her kit exasperating all her problems"
+      ],
+      boons: [
+        "LW Breaks 7",
+        "Has party unbind and CD reduce as well... for some reason"
+      ],
+      mixed: [
+        "Generally doesn't have enough buffs for full consistency between all gauges, notably being a problem for her last word despite having def down.",
+        "Notably numbers-locked as her raw damage just isn't high enough, especially as she doesn't benefit at all from her Crit Acc II or crit acc at all, making her highly reliant on outside support"
+      ]
+    }
+  },
+  { 
+    name: "Laa1 Sakuya", 
+    img: "laa1 sakuya.webp", 
+    tier: "A", 
+    opts: { atk: true, e: true },
+    explanation: {
+      pros: [
+        "Great Damage with Good Killers throughout her kit, complemented by Good Overflow",
+        "Decent Utility in All Aspects"
+      ],
+      mixed: [
+        "Support/Buffs are somewhat Below Average for her Tier. Notably lacking in Agility buffs (which she requires a lot of for her LW)",
+        "Has P issues which hurt her damage/breaking roles a good deal"
+      ],
+      cons: [
+        "Lacking Def Down exacerbates all these issues"
+      ],
+      nitpick: [
+        "Gimmicks are Very Mid"
       ],
       extra: [
-        "Remember everyone, a lastword will probably kill even if it hits 17mil or 3mil. But if your aoe isnt solid you will suffer in the current era.",
-        "Earlier unreliable was used to describe her lw, this is due to her last word having high innate crit acc and her having high crit acc buffs without being 100% at cap. Meaning one must be quite good at ensuring she has no issues with crit acc.",
-        "Her only time shes duod was with maidkasa in the easiest stage in 2 years in a 5 action comp and youre telling me her ass is supposed to contend with cz2 yikes."
+        "This character’s kit is rather generic and she is basically the epitome of S. Decent in all aspects without true flaws but lacks anything to be higher.",
+        "Note: Counts as 2 units for Yukkuri and Genic skills"
       ]
     }
   },
-  {
-    name: "L10.1 Reimu",
-    img: "idol_reimu.webp",
-    tier: "A",
-    opts: { e: true, tec: true },
+  { 
+    name: "Lm1 Maribel (Mugetsu)", 
+    img: "mugetsu.webp", 
+    tier: "A", 
+    opts: { spd: true, r: true },
     explanation: {
       pros: [
-        "High Damage Across her AoE and Last Word backed up by NEW BISES FOR HER LW!! With her LW Being complimented with Good Yang Attack Buffs and a Versatile Def Down Skill",
-        "Good Utility (Mostly Fast Breaking, Acc and P) with basically negative P issues for herself allowing herself to spam her attacks without concern for herself."
-      ],
-      cons: [
-        "Lacks Crit Atk and Yang Attack throughout Gauges",
-        "AoE Spellcard Killers are very narrow limiting her use severely"
-      ],
-      boons: [
-        "Great Stall Ability"
-      ]
-    }
-  },
-  {
-    name: "L10.1 Sakuya",
-    img: "l10.1 Sakuya.webp",
-    tier: "A",
-    opts: { e: true, dest: true },
-    explanation: {
-      pros: [
-        "Big Last Word Damage supported by Damage to Eff and Res",
-        "Great Crit Sustainability & Support"
-      ],
-      cons: [
-        "Lacks Acc and P Sustainability",
-        "Awful Buff Cleanse Restoration, Poor Breaking, and Bad p0 AoE Spellcard Killers make using her between gauges very challenging"
-      ],
-      boons: [
-        "4 Para Inflict on Skill makes Pairing with her Much more Realistic"
-      ]
-    }
-  },
-  {
-    name: "F1 Koishi",
-    img: "f1 koishi.webp",
-    tier: "A",
-    opts: { tec: true, e: true },
-    explanation: {
-      pros: [
-        "Wide Killer Range, Good Last Word & AoE Spellcard Damage",
-        "Great Anomaly Breaks, lots of poison application.",
-        "Great Self Setup"
-      ],
-      cons: [
-        "Extremely Selfish, Lacks Good Support or Util",
-        "Lacks crit buffs and p (she needs to boost a lot for her spellcards)",
-        "Content mismatches often, wants to be in metal because harder to replace but lw becomes useless and vise versa in wood. Rendering half her \"kit\" useless at anytime."
-      ],
-      boons: [
-        "Fast Anims"
-      ],
-      nitpicks: [
-        "Primarily scales off Yang Def with a small Yang Def stat",
-        "Her LW Poison Application has RNG"
+        "High-Damaging Last Word with Early Breaks and Debuffs",
+        "Powerful Yang and Crit Support throughout all Gauges thanks to her Kit and Card Options",
+        "Generally Great Party P and Breaking Utility (7/4) also supported by having Good Debuffs on All Attacks"
       ],
       mixed: [
-        "Questionable Skill Setup - While Quick helps with Breaks, it tends to hurt AoE nuking (even with that overflow)"
+        "In general, she will tend to struggle if you burn her skills early as her last word buffing isnt very helpful at enabling her own nuking",
+        "Niche Resonance limits pairing and doesn't give as much Damage Amplification vs. Modern Rank II-Era Buffs"
+      ],
+      cons: [
+        "Having Bad Self Anomaly Infliction is a genuine concern now as it can really limit her pairings, especially seeing as her AoE lacks a Poison Break thus hurting her role as a Universal Yang Buffer",
+        "Horrible AoE Spellcard Damage"
+      ],
+      nitpick: [
+        "Can't Quite take advantage of her Excessive Crit Acc Buffs",
+        "Needs to use extremely rare and tedious to grind cards to get her Ekari tier support (not accounting tediousness of cards into tiering it is just annoying)",
+        "Not Freeze/Para Immune"
+      ]
+    }
+  },
+  { 
+    name: "L80 Kokoro", 
+    img: "l80 kokoro.webp", 
+    tier: "A", 
+    opts: { r: true, atk: true },
+    explanation: {
+      pros: [
+        "Great Damage Output Across the Board",
+        "Good Utility (7 AoE Breaks), Good Self Buffs"
+      ],
+      mixed: [
+        "Killers are Passable but flawed (similar to Sprae)",
+        "Tends to have Weirdly Selfish Buffs"
+      ],
+      cons: [
+        "Wants more Innate Debuffs (UNLESS YOU PULL HER BANNER CARD, WHICH CAN REMEDY THAT)"
       ]
     }
   },
   {
-    name: "Lm1 Maribel - Mima",
-    img: "lm1 mima.webp",
+    name: "L80 Nue",
+    img: "l80 nue.webp",
     tier: "A",
-    opts: { r: true, dest: true },
+    opts: { r: true, spd: true },
     explanation: {
       pros: [
-        "High-Damaging Last Word supported by Attack Anomalies that she does a good job of Inflicting on Herself",
-        "Good Party Crit Support, can turn anyone into a Dest unit thanks to her Resonance"
-      ],
-      mixed: [
-        "Tends to be locked to only working against Moon Weak enemies due to Reliance on Damage to Eff"
+        "Good G3 + LW killers when used with her anthology card similar to L80 Kokoro"
       ],
       cons: [
-        "Bad AoE Spellcard Damage Consistency is a real concern especially as it deadass needs Yang Attack buffs to optimize its damage???",
-        "Support between Gauges is just bad. Has next to no Agility buffs, low Yin Attack buffs, and doesn't even have good Crit Attack buffs outside of Gauge 1",
-        "Lacks Utility, especially seeing as she has Accuracy Problems between Gauges (outside of Last Word)"
+        "AoE spellcard tends to fall flat even with the Star/Light +4 Crit card as even with the double sync as they are just not that useful for her realistic damage due to bad numbers, made infinitely worse due to having 0—yes ZERO supports. The closest one that works is Mugetsu but Mugetsu basically doesn’t have a Rank II so that falls flat due to aforementioned bad realistic AoE damage"
       ],
-      nitpicks: [
-        "mid?",
-        "? Not Freeze or Paralyze Immune"
+      mixed: [
+        "Good buff cheese for herself when paired with proper cards—however they are almost all selfish, hurting her supporting role",
+        "Has next to no util meaning she doesn’t really have a role as a supporter despite her speed"
       ],
       extra: [
-        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
-      ]
-    }
-  },
-  {
-    name: "Lr1 Renko (Shinki)",
-    img: "lr1 shinki.webp",
-    tier: "A",
-    opts: { atk: true, r: true },
-    explanation: {
-      pros: [
-        "Good Acc/P/Break Util throughout her kit"
-      ],
-      cons: [
-        "Bad AoE spell killer limits use overall. Further exemplified by having mismatched p0 element with her Last Word"
-      ],
-      mixed: [
-        "High LW Damage tied to excessive reliance on Damage to Eff, while lacking innate debuffs",
-        "Outside of Yang Atk, her Support is lackluster in that she has few party Crit/Agility buffs"
+        "All in all her kit is still quite good even if it’s 2025 kit philosophy and if she was poison most of these could easily be fixed and she could be above shecc but the combination of all these issues makes her unrealistic at best. Too bad Yang/Blind is basically extinct"
       ]
     }
   },
@@ -1636,70 +1741,6 @@ dataSet[dataSetVersion].characterData = [
         "This character would be in low B maybe C if it wasn’t for the stored power. ",
         "Usage: This character like EX++ for EBR purposes but is soo generic in terms of DS. Her AoE is just dead and she’s meant to break 7 on turn 1 but she also needs to pop all skills to make it worth it (buffs wise and her quick). Her t2 LW damage dies instantly without skill 2 which is a major problem because even with stored power it’s not that great thanks to eff dmg issues and lacking every single buff all at once every gauge. ",
         "You either run nysen + 5sp bot or die trying (or just..idk...hit eff+killer on the easiest ebl in the game (seriously) or have all these ignored and become a 120 bot)"
-      ]
-    }
-  },
-  {
-    name: "L80 Yuyuko",
-    img: "mv yuyu.webp",
-    tier: "A",
-    opts: { tec: true, r: true },
-    explanation: {
-      pros: [
-        "Good Supportive and Debuffing Skill",
-        "Wood Weakness Inflict immediately takes care of any single gauge, works at 5p"
-      ],
-      cons: [
-        "Poor Killers & Limited Yang Atk & Agi Buffs Limit Personal Damage Output"
-      ],
-      nitpicks: [
-        "Effectively Gauge 3 Locked"
-      ],
-      mixed: [
-        "Can't take advantage of Wood Weak Inflict outside of Last Word"
-      ]
-    }
-  },
-  {
-    name: "L80 Sanae",
-    img: "Mv sanae.webp",
-    tier: "A",
-    opts: { atk: true, r: true },
-    explanation: {
-      pros: [
-        "High Damage across her AoE Spellcard and Last Word, supported by Card Options and Fast Overflow",
-        "Good Buffing and Utility Between Gauges, notably moreso with the new D card"
-      ],
-      cons: [
-        "Elemental Disjointment between her AoE Spellcard and Last Word will hurt her, and as her LW is mixed Dual Element with non-negligible weight on her Laser lines means she can't take full advantage of the Barrier Status card hurting her in Duos",
-        "Lacking Support for her Dual Scaling Buffs will drag her performance down. Will also want more Crit Attack Buffs"
-      ],
-      mixed: [
-        "AoE Spellcard misses Youkai killer which can quickly make her damage fall off"
-      ]
-    }
-  },
-  { 
-    name: "L80 Reimu", 
-    img: "mv reimu.webp", 
-    tier: "A", 
-    opts: { r: true, spd: true },
-    explanation: {
-      pros: [
-        "Last Word + AoE Damage are Consistently High, supported by Mvmu's Ample Debuffs",
-        "D Sk2's Yang Def Down is Disposable allowing for Ease of Use, while her Sk1 has High Utility for All Gauges (yes party poison is util.) "
-      ],
-      cons: [
-        "AoE Spell Targets Yin which can make pairing her difficult in modern stages (especially as she is Yang/Burn) seeing how modern stages tend to overnerf one of the defs",
-        "Though Atk Anoms certainly help, she really tends to lack Yang/Crit Atk and even Agility between gauges as her Solo Buffs are quite mid. This can make her performance content where you don't hit both LW and AoE Eff (Sun/Star) fall off very quickly.",
-        "This in general leads to her having a hard time in modern stages where she can't just out-util stages anymore because not only does she have bad innate buffs and support, but simply lacks Damage Amplification overall."
-      ],
-      nitpick: [
-        "Lmao Eva II",
-        "Poison Anoms are 1t and she is susceptible to para/freeze"
-      ],
-      extra: [
-        "DS Solo Count: 18"
       ]
     }
   },
@@ -1741,6 +1782,26 @@ dataSet[dataSetVersion].characterData = [
       ]
     }
   },
+  { 
+    name: "A8& Eirin", 
+    img: "a8& eirin.webp", 
+    tier: "A", 
+    opts: { ex: true, tec: true },
+    explanation: {
+      pros: [
+        "Has 7/7 Breaks like any competent Tec unit with a great amount of Agi to necessitate it."
+      ],
+      mixed: [
+        "While her killers are AWESOME, her damage tends to be very bad. She is too fast to be used as a nuker 99% of the time. Low scaling and doesn't even have Dmg to Eff or Res"
+      ],
+      cons: [
+        "In addition to having subpar damage her support is also pretty bad, mostly on gauge 2. So she tends to die there as she generally has nothing to work with on that gauge."
+      ],
+      dates: [
+        "Last updated 21/12/2026"
+      ]
+    }
+  },
   {
     name: "A9& Yuuka",
     img: "a9& yuuka.webp",
@@ -1766,65 +1827,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "A10& Shizuha",
-    img: "a10& shizuha.webp",
-    tier: "A",
-    opts: { dest: true, ex: true },
-    explanation: {
-      pros: [
-        "Rather Good LW Nuke with Great Killers",
-        "Great Buffing Throughout All Gauges, Further Amplified by Cards"
-      ],
-      cons: [
-        "Low Innate Util",
-        "No Debuffs"
-      ],
-      mixed: [
-        "AoE Damage can leave more to be desires due to Average-ish Killers - Would Work w/ Atk Anoms but it's tenative. A lot of optimal use is in this aoe. HOWEVER on killer it is very good.",
-        "Party Paralyze can be Annoying"
-      ]
-    }
-  },
-  {
-    name: "A12& Nazrin",
-    img: "a12& nazrin.webp",
-    tier: "A",
-    opts: { atk: true, ex: true },
-    explanation: {
-      pros: [
-        "Good Killers and Damage Across the Board",
-        "Good Buffs throughout her Kit"
-      ],
-      cons: [
-        "Lacks Agi Buffs",
-        "Extremely Reliant on Dmg to Eff as her numbers tend to die without it (see seigun)"
-      ],
-      mixed: [
-        "Breaking could be Better",
-        "Reliant on Cards for Def Down",
-        "AoE killers aren't bad but could be better"
-      ]
-    }
-  },
-  {
-    name: "A12& Shou",
-    img: "a12& shou.webp",
-    tier: "A",
-    opts: { spd: true, ex: true },
-    explanation: {
-      pros: [
-        "Buffs All Relevant Stats without Huge Gaps, making her relatively easy to use"
-      ],
-      cons: [
-        "Lacks Debuffs so her damage is quite limited (RHP's -1 def down only gets you so far)"
-      ],
-      mixed: [
-        "Killers tend to be Unconventional for Consistent Use in Practice despite High Damage making her use more limited",
-        "Tends to want more of Everything despite having good enough floors - most notably Yin Atk and Def"
-      ]
-    }
-  },
-  {
     name: "A12.5& Hatate",
     img: "a12.5& hatate.webp",
     tier: "A",
@@ -1846,90 +1848,51 @@ dataSet[dataSetVersion].characterData = [
       ]
     }
   },
-  {
-    name: "A15& Seiran",
-    img: "a15& Seiran.webp",
-    tier: "A",
-    opts: { dest: true, ex: true },
+  { 
+    name: "A16& Satono", 
+    img: "a16& satono.webp", 
+    tier: "A", 
+    opts: { ex: true, spd: true },
     explanation: {
       pros: [
-        "Very Good LW Damage with Killers that hit more than one would expect",
-        "Overall Good Buffs"
+        "Wide Killer Range and Good Buff Counts on All Gauges give her a Good Damage Floor on her AoE and Last Word, not Lacking in any Major Count",
+        "Good Acc and Barrier sustainability leads to Good Consistentcy/Buffs throughout Performance to Back Up her Damage Role"
       ],
-      cons: [
-        "Very Inconsistent AoE Damage",
-        "Lacks Def Down or Accuracy"
-      ],
-      nitpicks: [
-        "Bad P Economy"
+      boons: [
+        "Immortal vs. 1 unit"
       ],
       mixed: [
-        "Breaks are a bit below Average",
-        "Killers are still Very Unconventional and Inconsistent aside from God"
+        "Below Average Support, mostly for Crit Atk, along with a Bad Skill 3 Gimmick hold back her role as anything but a Damage Bot",
+        "P Issues can hold back her AoE",
+        "6/3 (Average) Breaks that are Late (No Overflow) on her Quick skill basically means you either ignore her First Skill or pair her with Someone who can Outspeed Her and Break for Her to maximize her damage. Thankfully her First Skill is largely ignorable if pairing with a 7/7 breaker who breaks on their own but this can limit team comps nonetheless."
+      ],
+      cons: [
+        "Low Def Down, even with her BIS, which can hurt her Damage due to Late Breaks and Mediocre Gauge 2 Buffs",
+        "AoE only has Youkai Killer on 1 Line, with an overall low Damage Ceiling even with Full Overlap. This plus her reliance on Dmg to Eff and Mid G2 Buffs hurts her Damage Role as her AoE will sometimes just... fail."
       ]
     }
   },
-  {
-    name: "A15& Clownpiece",
-    img: "a16& clownpiss.webp",
-    tier: "A",
-    opts: { tec: true, ex: true },
+  { 
+    name: "A16.8& Kasen", 
+    img: "a16.8& kasen.webp", 
+    tier: "A", 
+    opts: { ex: true, dest: true },
     explanation: {
       pros: [
-        "Killers hit more than you'd expect",
-        "Exceptional Breaking Ability",
-        "Actually Great Supportive Ability and debuffing somehow"
-      ],
-      cons: [
-        "Tends to Fall Short in terms of Personal Damage due to low base power and dual setup issues",
-        "No sources of Acc"
+        "As of writing, the highest damage of any exfes across both lw and aoe supported by 3t damage buffs like ex kosuzu and decent-ish buffs between gauges thanks to mv shion ds card (tldr good damage role for a) also has  a debuff card for her last word"
       ],
       mixed: [
-        "She is mini-gengetsu in terms of breaking and support/util, HOWEVER as she lacks spd anoms she will require careful agi manipulation (for ds100) and/or stalling (for 120). This isn't too hard with Prae Cards and you can generally make it work however it might make some situations more difficult to work with than they should be"
+        "Similar to Gun Nemuno her rank I buffs aren't actually that good. mostly on g2. really needs to be carried to work.",
+        "Killer range is kinda mediocre and her base crit acc isn't great either which can limit use"
+      ],
+      cons: [
+        "Has zero burn inflict on her skills meaning she can't even really be carried by cs2 requiring her to pair with a 7/7 like froyo, live remi, or yuyukata. In general she has 0 utility role."
       ],
       extra: [
-        "Similar use to C8<< Kokoro wherein she has the gengetsu-esque util/support but falls short in terms of damage. Kokoro is still more realistically better but because we anti bias solo LW's (because those don't tend to work in practice) here she is."
-      ]
-    }
-  },
-  {
-    name: "A15.3& Doremy",
-    img: "a15.3& doremy.webp",
-    tier: "A",
-    opts: { def: true, ex: true },
-    explanation: {
-      pros: [
-        "Overall Good Damage with Good Killers across the Board",
-        "Good Overall Buffing Throughout her Kit makes said damage actually achievable, decent overall support/util in addition"
+        "Very low A. Subject to drop at first signs of failure due to having very low utility or support and generally being overly reliant on 3 units."
       ],
-      cons: [
-        "Extremely Disjointed Elements kills her practical immensely really ruining her."
-      ],
-      nitpicks: [
-        "Evil Self Yin Atk on AoE"
-      ]
-    }
-  },
-  {
-    name: "A17.5& Kutaka",
-    img: "a17.5& kutaka.webp",
-    tier: "A",
-    opts: { spd: true, ex: true },
-    explanation: {
-      pros: [
-        "Very High Damage Potential, including extremely high res nuking akin to zanmu",
-        "Good Support Across the Board"
-      ],
-      cons: [
-        "No Instant Self 3p?? And Late Breaks Immediately hurts consistent usability",
-        "Lackluster killers geniunely hold her back"
-      ],
-      mixed: [
-        "Disjointed LW and Spellcard Elements can be a nuisance to deal with",
-        "Reliant on Cards for Debuffs"
-      ],
-      extra: [
-        "Note: ASSUMING you save up the dolls to get her to 150 luck for the bonus 1.0P on debut... Mid-High S?? Genuinely saves a lot of her practicals lmao just watch for AoE damage because off killer... yikes"
+      dates: [
+        "Last updated 6/11/2026"
       ]
     }
   },
@@ -1977,82 +1940,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "R2.-5 Yuyuko",
-    img: "r2.-5 yuyuko.webp",
-    tier: "A",
-    opts: { spd: true, b: true },
-    explanation: {
-      pros: [
-        "Being Blessed with Atk Anoms, Good Killers, and Dmg to Res means she has actually achievable and good consistent damage across the board",
-        "Overall Decent Support/Util"
-      ],
-      cons: [
-        "Lacks Def Down"
-      ],
-      mixed: [
-        "Self Anoms are only 2t",
-        "Rainbow LW hurts a LW with a mediocre damage ceiling even more BUT it's fine because of dmg to res and having a good enough damage floor",
-        "Breaks are So-So (Only 4 breaks at a time BUT it's 4 breaks on 2 gauges and she breaks 2 anomalies so it could be worse)"
-      ]
-    }
-  },
-  {
-    name: "W1;4 Suika",
-    img: "w1.-4 suika.webp",
-    tier: "A",
-    opts: { dest: true, b: true },
-    explanation: {
-      pros: [
-        "Damage is higher than the original W1",
-        "Buffs are also higher than the original"
-      ],
-      cons: [
-        "Utility is just mid"
-      ],
-      mixed: [
-        "Damage variance is still high as her p0 killers are still poop butt"
-      ]
-    }
-  },
-  {
-    name: "F1;4 Koishi",
-    img: "f1;4 koishi.webp",
-    tier: "A",
-    opts: { tec: true, b: true },
-    explanation: {
-      pros: [
-        "Good Utility throughout her Kit, most notably Acc on AoE and 7/3 Breaks in her AoE (with 2p breaks making them actually usable by herself)",
-        "Good Yang Atk and Def Buffs throughout her Kit (however her Agi usually won’t let her outspeed so her Yang Support is somewhat lacking)",
-        "Competent Damage throughout her kit, abuser of Barrier Status Card, damage doesn’t fraud out immediately off eff. Fast breaks also enable AoE nuking."
-      ],
-      cons: [
-        "AoE Killer leaves a lot to be desired even if not technically bad numerically speaking, killers in general are very heavily carried by Parallel Presence killer in her Last Word which is a known unstable range.",
-        "Needs a good deal of Crit Atk and P to maximize her usage"
-      ]
-    }
-  },
-  {
-    name: "D8;9 Yuyuko",
-    img: "d8;9 yuyuko.webp",
-    tier: "A",
-    opts: { atk: true, b: true },
-    explanation: {
-      pros: [
-        "Decently High Damage across her AoE and Last Word supported by Wide Killers",
-        "Decent Buffs and Util throughout her Kit"
-      ],
-      mixed: [
-        "AoE and Last Word can never hit 10 yin attack because her p0 has self -1 yin atk for some reason"
-      ],
-      cons: [
-        "Though she follows A tier philosophy and kit metrics, generally just lacks the numbers to be higher, similar to the other battle pass units"
-      ],
-      extra: [
-        "Usage: Her AoE is 75% of her value as it has found pres much like bp flan, plus it can break. Note this AoE is very backloaded and the Found pres is only on line 6"
-      ]
-    }
-  },
-  {
     name: "F1;4 Marisa",
     img: "f1;4 marisa.webp",
     tier: "A",
@@ -2078,24 +1965,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "B3 Seiran",
-    img: "b3 seiran.webp",
-    tier: "A",
-    opts: { spd: true, u: true },
-    explanation: {
-      pros: [
-        "Great Damage Across the Board with Good Killers",
-        "Good Breaking, Debuffing, and Utility throughout her kit."
-      ],
-      cons: [
-        "Noticeably more selfish than a lot of units of this tier, though augmented by Card Options."
-      ],
-      mixed: [
-        "Can be reliant on damage to Eff, leading to Inconsistent Damage"
-      ]
-    }
-  },
-  {
     name: "B3 Shinmyoumaru",
     img: "b5 shinmy.webp",
     tier: "A",
@@ -2116,62 +1985,93 @@ dataSet[dataSetVersion].characterData = [
       ]
     }
   },
-  {
-    name: "Lr Ibaraki-Douji's Arm",
-    img: "Lr Armpdn supp.webp",
-    tier: "A",
-    opts: { supp: true, u: true },
+  { 
+    name: "Lr Aya", 
+    img: "zenki.webp", 
+    tier: "A", 
+    opts: { tec: true, u: true },
     explanation: {
       pros: [
-        "Good Reliable Damage Complemented by Damage to Res and Good Killers",
-        "Good Breaking",
-        "Good Yin Support across her Kit, Atk Anomalies help her even more"
-      ],
-      cons: [
-        "AoE Spell has worse (but not bad) innate killers, and even if she hits full killer it still isn't great in the damage department"
-      ],
-      nitpicks: [
-        "Vulnerable to Burn",
-        "Looks at me funny PART 2"
+        "Obscene Damage Across both her AoE and Last Word supported by Good Killers and a Shiny New BIS, along with having good self-sustainability.",
+        "Spamming Debuffs across her kit makes her valuable on all 3 gauges supported by Fast AoE Breaks and Praecards. New D-Card helps her support too.",
+        "Good Utility throughout her Kit"
       ],
       mixed: [
-        "Stuns aren't Guaranteed",
-        "Noticeable Damage Ceilings limit Damage Potential",
-        "Reliant on Cards for Debuffs"
+        "Killers, while Numerically Wide, are somewhat Unconventional in use. Would like to have Youkai Killer for Full Consistency, as her damage very quickly falls off killer.",
+        "Being disjointed between Wood on AoE and Earth on her LW makes only one usable at a time, usually having her AoE being more valuable while her LW often can't be used to its full potential. Still, it has much use outside of just damage so it's okay.",
+        "Breaks are just average (5/3) combined with not having innate 3p meaning you NEED to pair her with a burn inflictor with some party P rather than having her act as a psuedo-geng."
+      ],
+      cons: [
+        "On top of the above issues, really needs more Yin and Crit Atk to maximize her damage.",
+        "Res damage is honestly not great and she lacks a lot of the buffs to make up for it usually."
+      ],
+      extra: [
+        "Very underrated character especially post rein and d-cards. A bit limited by killers (@@@) and pairings but otherwise tends to destroys stages that she hits killer on lol."
       ]
     }
   },
   {
-    name: "A13 Seiga",
-    img: "seiga.webp",
+    name: "T5 Rin",
+    img: "t5 orin.webp",
     tier: "A",
-    opts: { dest: true, a: true },
+    opts: { atk: true, u: true },
     explanation: {
       pros: [
-        "Amazing support and self buffs",
-        "Incredible debuffs especially for a last gauge situation ",
-        "Access to incredible cards that can completely change her role granting her flexibility ",
-        "Great and reliable damage across the board",
-        "Good breaking ability"
+        "High damage output on aoe and last word, further complemented by perfect praecard access making her easily coast by on killer",
+        "Good buff counts across all gauges making her easy to support with someone like cs2# satori making her bona-fide A"
       ],
       cons: [
-        "Requires additional accuracy ",
-        "Tends to require help with spirit power despite Self 3p as her recovery is bad. AoE spell has a lot of damage/util so you'd like to spam it.",
-        "Support is befuddled by buff remove being extremely common"
-      ],
-      nitpicks: [
-        "Can't use her in yt thumbnails"
-      ],
-      mixed: [
-        "Killers, while not that bad, tend to be on the inconsistent side ",
-        "Boost scaling AOE spell makes her p problems more prevalent"
-      ],
-      extra: [
-        "Best A-Verse & Fes. Solos star & water ex. Don't let her rarity fool you, she is a good sfes disguised as a fes"
+        "Doesn't really have a notable util/support role to speak of while her damage numbers aren't enough to warrant an uptier"
       ]
     }
   },
   // start of B tier
+  {
+    name: "C3 Kagerou",
+    img: "c3 kagerou.webp",
+    tier: "B",
+    opts: { atk: true, e: true },
+    explanation: {
+      pros: [
+        "High Supportive Capabilities Throughout her Kit, being Especially Consistent in the Yang Atk Aspect while keeping up Good Crit Buffs as Well",
+        "7/4 Breaker that agrees with its role (i.e. agi scaling + quick) lets her actually be a good Yang Driver Between Comps",
+        "High-Damaging AoE Spellcards and Last Word lets her be more than just a support bot"
+      ],
+      mixed: [
+        "Will have P Issues Between Gauges making her breaking and damaging roles less consistent"
+      ],
+      cons: [
+        "Solo LW with bad Gauge 3 Support Again so everything goes in the gutter",
+      ],
+      extra: [
+        "Perhaps the best Solo LW with potential to be decent in trios as a mini freeze-getsu but seems to have problems with p and maybe non-eff damage. Being Freeze is almost a con in and of itself due to lacking proper pairings making her support less universal but i guess have fun in your c3 yuyuko comps. Would be high SS with an AoE LW like Villain. Sad."
+      ]
+    }
+  },
+  { 
+    name: "C3 Cirno", 
+    img: "C3 cirno.webp", 
+    tier: "B", 
+    opts: { spd: true, e: true },
+    explanation: {
+      pros: [
+        "Two freeze inflict skills, basically confirms her role as a great breaker",
+        "Buffing between gauges is extremely useful"
+      ],
+      mixed: [
+        "Damage on killer all around her kit is very good but it's limited to swimsuit and fairy content",
+        "Last gauge buffing specifically tends to cause her to suffer"
+      ],
+      cons: [
+        "for her role of a spam breaker, she runs into heavy p issues. Which makes her weirdly want another freeze breaker to break for her in her perfect content",
+        "killer is still niche",
+        "no instant fb or overflow or...anything. units she supports will really want that"
+      ],
+      extra: [
+        "is c3 yuyuko shill pairing. another thousand buffs to yuyucoco!!!! she really is pretty average outside of that though and pairing with coco is uh...certainly not something in high demand. still, shes good at it + isnt ass at everything else so go off"
+      ]
+    }
+  },
   {
     name: "C3 Miyoi",
     img: "c3 miyoi.webp",
@@ -2192,30 +2092,6 @@ dataSet[dataSetVersion].characterData = [
       ],
       extra: [
         "++++ Makes me feel lesbian"
-      ]
-    }
-  },
-  {
-    name: "C3 Tenshi",
-    img: "tenshi.webp",
-    tier: "B",
-    opts: { dest: true, e: true },
-    explanation: {
-      pros: [
-        "High, Semi-Universal Damage Potential with Gensokyo Killers & Damage to Res",
-        "Usable Yang & Crit Support Across her Kit"
-      ],
-      mixed: [
-        "Inconsistent Crit Rate from Lower Base Crit Acc & Lacking Consistent Crit Acc Buffs (No Atk Anoms)",
-        "AoE runs into consistency issues",
-        "Below Average Breaking Ability between being Effectively Mono-Water and having low Anomaly Breaks"
-      ],
-      cons: [
-        "Self Setup is slow (no atk anoms), very susceptable to Buff Cleanse (no atk anoms). Very needy for support.",
-        "Lacks Accuracy or Debuffs and is very reliant on them to achieve her damaage."
-      ],
-      nitpick: [
-        "Usefulness heavily hampered in killer nerf content"
       ]
     }
   },
@@ -2242,55 +2118,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "C3 Miko",
-    img: "C3 Miko.webp",
-    tier: "B",
-    opts: { spd: true, e: true },
-    explanation: {
-      pros: [
-        "Good Killers & Damage",
-        "Good Support for Buff Remove"
-      ],
-      boons: [
-        "Minmaxed AF stats "
-      ],
-      mixed: [
-        "Support is also Mixed so",
-        "Can’t use her Crit Acc Stuff",
-        "Mixed Bullet Type but High p0 Weight"
-      ],
-      cons: [
-        "Dmg to Eff Issues",
-        "Lacks Crit Atk",
-        "Mixed",
-        "Poor Breaking Ability"
-      ],
-      extra: [
-        "@"
-      ]
-    }
-  },
-  {
-    name: "C3 Byakuren",
-    img: "c3 byakuren.jfif",
-    tier: "B",
-    opts: { dest: true, e: true },
-    explanation: {
-      pros: [
-        "Very High Damage Potential, Especially on Last Word & Solo Target Spellcard",
-        "Great Self Buffing Ability To Scaling and Attack.",
-        "Guaranteed AoE Stun"
-      ],
-      boons: [
-        "Great Stalling Ability"
-      ],
-      cons: [
-        "Poor Killers, Dmg to Eff Issues, and (some) Crit Acc Issues Hamper Usefulness Immediately. Completely lacks Swimsuit Killer.",
-        "Lacks Debuffs and Accuracy"
-      ]
-    }
-  },
-  {
     name: "C3 Joon",
     img: "c3 joon.webp",
     tier: "B",
@@ -2309,6 +2136,29 @@ dataSet[dataSetVersion].characterData = [
         "Util unit when Util..",
         "Solo Clears 4 Ele Ex",
         "Note that while her support does seem crazy at a first glance things like her crazy party p aren't very necessary nowadays as most modern units are p sufficient and what other stuff she has can be replaced by lots of better people."
+      ]
+    }
+  },
+  {
+    name: "C3 Reimu",
+    img: "c3 reimu.webp",
+    tier: "B",
+    opts: { spd: true, e: true },
+    explanation: {
+      pros: [
+        "Self Sufficient in Yang & Agility Buffs Especially",
+        "Extremely Strong AoE Spellcard Damage, Decent LW Damage",
+        "Great Debuffs and Utility, reasonably good support."
+      ],
+      cons: [
+        "Lacks AoE Anomaly Breaks",
+        "Lacks Crit Atk"
+      ],
+      mixed: [
+        "Considerable Dmg to Eff Issues"
+      ],
+      extra: [
+        "@ except it's c3 cirno"
       ]
     }
   },
@@ -2458,24 +2308,86 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "C3≦ Komachi",
-    img: "C3less than or equal to Komachi.webp",
+    name: "C5> Eiki",
+    img: "spring eiki.webp",
     tier: "B",
-    opts: { supp: true, e: true },
+    opts: { e: true, tec: true },
     explanation: {
       pros: [
-        "Extremely Good Support, up to 1.3k Yin Atk stat for free almost lol"
-      ],
-      boons: [
-        "Great Raw Damage",
-        "Weirdly realistic as she has proven herself to be"
+        "Good enough Buffs and Support",
+        "Good Utility and Breaking",
+        "Dmg to Eff and Res contributes to very high damage when hitting killer"
       ],
       cons: [
-        "Terrible Killers",
-        "Terrible Breaks, Mid Util (Where Party Barr????)"
+        "Lackluster Killers; Nigh unusable outside of God content",
+        "Lacks Crit Atk and Rank I Buffs in General"
+      ],
+      boons: [
+        "AoE SC having p0 killer and anomaly break helps a lot"
+      ],
+      nitpicks: [
+        "Card reliant for def down"
+      ],
+      mixed: [
+        "Mixed bullet type can lead to easily being shafted"
       ],
       extra: [
-        "Kinda @"
+        "----- AWFUL theme",
+        "Against God: LW > L0g Sanae",
+        "When not against god: Damage < Lr Nitori",
+      ]
+    }
+  },
+  {
+    name: "C3' Seiga",
+    img: "C3' Seiga.webp",
+    tier: "B",
+    opts: { e: true, tec: true },
+    explanation: {
+      pros: [
+        "Valuable and unique gimmicks",
+        "Blatantly overpowered breaking ability"
+      ],
+      cons: [
+        "Generally lacks Rank I buffs to a sad degree.",
+        "Lacks Def Down I on LW causing rank ii def down to feel worse. Lacks buffs in general, limiting her use.",
+        "The Worst, and I mean the worst Dmg to Eff issues in the game. Almost completely unusable outside of killing SPECIFICALLY the water enemy, which completely ruins majority of her viability"
+      ],
+      nitpicks: [
+        "Spellcard Animations are just so so slow"
+      ],
+      mixed: [
+        "Can't use Crit Acc/Eva buffs",
+        "Killers hit more than you'd expect but are too unconventional to be useful 90% of the time. While her damage potential is high she is very inconsistent in this manner."
+      ],
+      extra: [
+        "Seiga is a unit that *should* have most aspects of a competent kit. But in practice she is basically just a breaker. A good breaker, but still.",
+      ]
+    }
+  },
+  {
+    name: "C3' Junko",
+    img: "C3' Junko.webp",
+    tier: "B",
+    opts: { spd: true, e: true },
+    explanation: {
+      pros: [
+        "Hilarious damage for being fully neutral. AoE has very very high damage potential."
+      ],
+      cons: [
+        "Shitty breaking is not complemented by her speed!",
+        "Set up is so horrendously bad"
+      ],
+      nitpicks: [
+        "Junko is yet again ruining her personality for the sake of \"haha bunny mommy\""
+      ],
+      mixed: [
+        "Damage has huge variance due to dedicating most of her kit to RNG Crits while she lacks consistently good killers outside EBL content",
+        "Support is not useless, but very underwhelming.",
+        "(use mugetsu)"
+      ],
+      extra: [
+        "Her mega neutral nuke is the only thing keeping her in A since we value neutral damage a lot. This character needs a looot of support to actually work though. Her AoE is also quite good on killer but less reliable."
       ]
     }
   },
@@ -2525,6 +2437,29 @@ dataSet[dataSetVersion].characterData = [
       ],
       extra: [
         "She is basically just Cz1 that trades in all the utility for... more damage... which Cz1 wasn't lacking in to begin with"
+      ]
+    }
+  },
+  {
+    name: "Cf1# Reimu",
+    img: "ny reimu.webp",
+    tier: "B",
+    opts: { spd: true, e: true },
+    explanation: {
+      pros: [
+        "Very high, yet weirdly unreliable last word nuking.",
+        "Attack anoms help a lot for her damage consistency in achieving her heights."
+      ],
+      cons: [
+        "While her last word works fine, her aoe is especially lacking in killer. With some of the worst killer for a nuking aoe in the game and lacking the raw damage to make it nuke outside of killer content. She has all other facets of a strong aoe nuke role, but this is her massive flaw keeping her in the lower tiers."
+      ],
+      mixed: [
+        "Is yin, poison, extremely fast, and with selfish agi. Making her very difficult to play around in general. Even beyond normal tiering standard."
+      ],
+      extra: [
+        "Remember everyone, a lastword will probably kill even if it hits 17mil or 3mil. But if your aoe isnt solid you will suffer in the current era.",
+        "Earlier unreliable was used to describe her lw, this is due to her last word having high innate crit acc and her having high crit acc buffs without being 100% at cap. Meaning one must be quite good at ensuring she has no issues with crit acc.",
+        "Her only time shes duod was with maidkasa in the easiest stage in 2 years in a 5 action comp and youre telling me her ass is supposed to contend with cz2 yikes."
       ]
     }
   },
@@ -2581,21 +2516,95 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "L80 Sakuya",
-    img: "l80 sakuya.webp",
+    name: "L10.1 Sakuya",
+    img: "l10.1 Sakuya.webp",
     tier: "B",
-    opts: { dbf: true, r: true },
+    opts: { e: true, dest: true },
     explanation: {
       pros: [
-        "Great Killers on All of Her Attacks giving her a Decent Damage Floor",
-        "Good Yang Debuffing Notably with Anthology + Re2.0 Buffs letting her Amplify Gauge 3 Damage a Lot"
+        "Big Last Word Damage supported by Damage to Eff and Res",
+        "Great Crit Sustainability & Support"
       ],
       cons: [
-        "Lacks Utility, notably in regards to having no AoE Anomaly Breaks"
+        "Lacks Acc and P Sustainability",
+        "Awful Buff Cleanse Restoration, Poor Breaking, and Bad p0 AoE Spellcard Killers make using her between gauges very challenging"
+      ],
+      boons: [
+        "4 Para Inflict on Skill makes Pairing with her Much more Realistic"
+      ]
+    }
+  },
+  {
+    name: "L10.1 Reimu",
+    img: "idol_reimu.webp",
+    tier: "B",
+    opts: { e: true, tec: true },
+    explanation: {
+      pros: [
+        "High Damage Across her AoE and Last Word backed up by NEW BISES FOR HER LW!! With her LW Being complimented with Good Yang Attack Buffs and a Versatile Def Down Skill",
+        "Good Utility (Mostly Fast Breaking, Acc and P) with basically negative P issues for herself allowing herself to spam her attacks without concern for herself."
+      ],
+      cons: [
+        "Lacks Crit Atk and Yang Attack throughout Gauges",
+        "AoE Spellcard Killers are very narrow limiting her use severely"
+      ],
+      boons: [
+        "Great Stall Ability"
+      ]
+    }
+  },
+  {
+    name: "F1 Koishi",
+    img: "f1 koishi.webp",
+    tier: "B",
+    opts: { tec: true, e: true },
+    explanation: {
+      pros: [
+        "Wide Killer Range, Good Last Word & AoE Spellcard Damage",
+        "Great Anomaly Breaks, lots of poison application.",
+        "Great Self Setup"
+      ],
+      cons: [
+        "Extremely Selfish, Lacks Good Support or Util",
+        "Lacks crit buffs and p (she needs to boost a lot for her spellcards)",
+        "Content mismatches often, wants to be in metal because harder to replace but lw becomes useless and vise versa in wood. Rendering half her \"kit\" useless at anytime."
+      ],
+      boons: [
+        "Fast Anims"
+      ],
+      nitpicks: [
+        "Primarily scales off Yang Def with a small Yang Def stat",
+        "Her LW Poison Application has RNG"
       ],
       mixed: [
-        "Severely Lacks Buffs outside of her Atk Anomalies",
-        "Personal Damage Caps are notably Below Average"
+        "Questionable Skill Setup - While Quick helps with Breaks, it tends to hurt AoE nuking (even with that overflow)"
+      ]
+    }
+  },
+  {
+    name: "Lm1 Maribel - Mima",
+    img: "lm1 mima.webp",
+    tier: "B",
+    opts: { r: true, dest: true },
+    explanation: {
+      pros: [
+        "High-Damaging Last Word supported by Attack Anomalies that she does a good job of Inflicting on Herself",
+        "Good Party Crit Support, can turn anyone into a Dest unit thanks to her Resonance"
+      ],
+      mixed: [
+        "Tends to be locked to only working against Moon Weak enemies due to Reliance on Damage to Eff"
+      ],
+      cons: [
+        "Bad AoE Spellcard Damage Consistency is a real concern especially as it deadass needs Yang Attack buffs to optimize its damage???",
+        "Support between Gauges is just bad. Has next to no Agility buffs, low Yin Attack buffs, and doesn't even have good Crit Attack buffs outside of Gauge 1",
+        "Lacks Utility, especially seeing as she has Accuracy Problems between Gauges (outside of Last Word)"
+      ],
+      nitpicks: [
+        "mid?",
+        "? Not Freeze or Paralyze Immune"
+      ],
+      extra: [
+        "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
       ]
     }
   },
@@ -2620,56 +2629,6 @@ dataSet[dataSetVersion].characterData = [
       ],
       extra: [
         "Make Yuri Fanfic of your Enemies as Pregnant, Highest DMG In the Game (at the time) What did NN Mean by this?"
-      ]
-    }
-  },
-  {
-    name: "L80 Junko",
-    img: "l80 junko.webp",
-    tier: "B",
-    opts: { tec: true, r: true },
-    explanation: {
-      pros: [
-        "Fully Neutral Last Word with Wide Killer Range means she can nuke anyone she isn’t nerfed against****** (In theory)",
-        "Amazing Anomaly Breaks, Best Pure Breaker in the Game. Good overall Utility"
-      ],
-      cons: [
-        "Poor AoE Spellcard Damage",
-        "Mixed Elemental Breaks and Damage type",
-        "Lacking in party buffs and crit atk",
-        "Due to having to balance so many buffs, damage tends to be extremely polarizing in practice."
-      ],
-      boons: [
-        "AoE SC has good overflow"
-      ],
-      nitpick: [
-        "Only Accuracy Gain is from AoE Spellcard",
-        "Very Useless Gimmick",
-        "Misses Para Pres p0"
-      ],
-      extra: [
-        "Functions similar to Expiece in practice. Amazing util as a breaker and while her killers are wide she is very much a buff sink and will require heavy effort to get use out of (mostlly only afforded in 120s.) If you can set up that nuke though, and she hits killers, that no ele dmg is no joke."
-      ]
-    }
-  },
-  {
-    name: "L80 Marisa",
-    img: "l80 marisa.webp",
-    tier: "B",
-    opts: { spd: true, r: true },
-    explanation: {
-      pros: [
-        "High Util between Gauges thanks to Short & Useful Skills and Good Breaks (6 Early)",
-        "Last Gauge Nuking is Decent thanks to Ample Innate Def Down"
-      ],
-      cons: [
-        "Notably Lacks AoE Spellcard Damage. Never use it for damage, ever.",
-        "Buffs and Support between Gauges is notably below average for her tier. Really isn't the amazing support she once was."
-      ],
-      extra: [
-        "@ instead lmao",
-        "Just use mugetsu usually, mvmors is less reliable as your other unit needs to be able to break themselves. and if you can use sanmu you always will.",
-        "NOTABLE PAIRINGS (Not included in tiering): Same as Mugetsu but worse. Yang/Burn is possibly the most neutered archetype in the game."
       ]
     }
   },
@@ -2722,6 +2681,103 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "L80 Satori",
+    img: "l80 satori.webp",
+    tier: "B",
+    opts: { dest: true, r: true },
+    explanation: {
+      pros: [
+        "Genuinely Good Last Word Damage Supported by Dmg to Eff and Res, Atk Anoms and New Crit II along with Innate Def Down and Good Killers + Crit Acc"
+      ],
+      cons: [
+        "AoE Spellcard Boasts High Theoretical Damage, Supported by Overflow and new P0 Killers, however its p0 Yin on an Otherwise Yang Unit makes it Excessively Difficult to Support in its Consistency. Further, the killer range itself it gains from Re2.0 is Lackluster, further making her damage role questionable",
+        "Aside from Crit II on her Last Word, and Overflow on 2 Anomalies on her AoE, generally lacks Support and Utility through her Kit"
+      ],
+      mixed: [
+        "Buffing Ability is simply Average, notably lacking on Agi between Gauges even with her 2.0 giving it Agi on her AoE"
+      ]
+    }
+  },
+  {
+    name: "L80 Yuyuko",
+    img: "mv yuyu.webp",
+    tier: "B",
+    opts: { tec: true, r: true },
+    explanation: {
+      pros: [
+        "Wood Weakness Inflict is the crux of her tier allowing for basically anyone (herself included) to handle Gauge 3 without issue",
+        "Good debuffing abilities complement her gauge 3 performance even further "
+      ],
+      cons: [
+        "Buffing abilities are very behind standard, especially as a dual scaling unit. She simply can’t keep up with what she needs for consistent damage.",
+        "Low damage ceilings in general (mostly on her aoe), low utility outside party Acc on boost lead to her having next to no presence outside gauge 3."
+      ],
+      mixed: [
+        "Killer range is average at best and bad at worst as it is mostly carried by parallel presence killer"
+      ]
+    }
+  },
+  {
+    name: "L80 Sanae",
+    img: "Mv sanae.webp",
+    tier: "B",
+    opts: { atk: true, r: true },
+    explanation: {
+      pros: [
+        "High Damage across her AoE Spellcard and Last Word, supported by Card Options and Fast Overflow",
+        "Good Buffing and Utility Between Gauges, notably moreso with the new D card"
+      ],
+      cons: [
+        "Elemental Disjointment between her AoE Spellcard and Last Word will hurt her, and as her LW is mixed Dual Element with non-negligible weight on her Laser lines means she can't take full advantage of the Barrier Status card hurting her in Duos",
+        "Lacking Support for her Dual Scaling Buffs will drag her performance down. Will also want more Crit Attack Buffs"
+      ],
+      mixed: [
+        "AoE Spellcard misses Youkai killer which can quickly make her damage fall off"
+      ]
+    }
+  },
+  { 
+    name: "L80 Reimu", 
+    img: "mv reimu.webp", 
+    tier: "B", 
+    opts: { r: true, spd: true },
+    explanation: {
+      pros: [
+        "Last Word + AoE Damage are Consistently High, supported by Mvmu's Ample Debuffs",
+        "D Sk2's Yang Def Down is Disposable allowing for Ease of Use, while her Sk1 has High Utility for All Gauges (yes party poison is util.) "
+      ],
+      cons: [
+        "AoE Spell Targets Yin which can make pairing her difficult in modern stages (especially as she is Yang/Burn) seeing how modern stages tend to overnerf one of the defs",
+        "Though Atk Anoms certainly help, she really tends to lack Yang/Crit Atk and even Agility between gauges as her Solo Buffs are quite mid. This can make her performance content where you don't hit both LW and AoE Eff (Sun/Star) fall off very quickly.",
+        "This in general leads to her having a hard time in modern stages where she can't just out-util stages anymore because not only does she have bad innate buffs and support, but simply lacks Damage Amplification overall."
+      ],
+      nitpick: [
+        "Lmao Eva II",
+        "Poison Anoms are 1t and she is susceptible to para/freeze"
+      ],
+      extra: [
+        "DS Solo Count: 18"
+      ]
+    }
+  },
+  {
+    name: "A7& Yukari",
+    img: "a7& yukari.webp",
+    tier: "B",
+    opts: { tec: true, ex: true },
+    explanation: {
+      pros: [
+        "7/7 breaking ability with multiple options for anomaly breaking is obviously very strong and enables many comps"
+      ],
+      cons: [
+        "Basically has 0 buffs throughout her kit and almost all of what she does have is selfish basically killing her tier instantly as, even with her amazing killer range, she is mixed and cannot buff herself to support it at all. Ruining both her damage role and her support role being somehow worse than EXPiece. So she is effectively just a breaker."
+      ],
+      mixed: [
+        "Has P issues between gauges unless the stage inflicts anomalies that she gains P from which can limit said breaking niche"
+      ]
+    }
+  },
+  {
     name: "A8& Tewi",
     img: "a8& tewi.webp",
     tier: "B",
@@ -2741,51 +2797,143 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "A9& Medicine",
-    img: "a9& medicine.webp",
+    name: "A10& Shizuha",
+    img: "a10& shizuha.webp",
     tier: "B",
-    opts: { dbf: true, ex: true },
+    opts: { dest: true, ex: true },
     explanation: {
       pros: [
-        "Yin Def II Debuff + Uses -3 Def Card + Burn = Good Debuffs",
-        "Breaking is Decent"
+        "Rather Good LW Nuke with Great Killers",
+        "Great Buffing Throughout All Gauges, Further Amplified by Cards"
       ],
       cons: [
-        "Mixed Bullet Type LW",
-        "Lacks Yin Atk Buffs to an atrocious degree",
-        "Poor Killers",
-        "Passive 1 Works Against Her (She can't break her own poison)"
+        "Low Innate Util",
+        "No Debuffs"
       ],
       mixed: [
-        "Atk Debuffs are worse than useless",
-        "Essentially Mono Wood",
-        "Self Buffs aren’t Bad but aren’t good",
-        "Lacks Yin Def Down outside of AoE"
+        "AoE Damage can leave more to be desires due to Average-ish Killers - Would Work w/ Atk Anoms but it's tenative. A lot of optimal use is in this aoe. HOWEVER on killer it is very good.",
+        "Party Paralyze can be Annoying"
       ]
     }
   },
   {
-    name: "A13& Futo",
-    img: "a13& futo.webp",
+    name: "A11& Kisume",
+    img: "a11& kisume.webp",
     tier: "B",
-    opts: { heal: true, ex: true },
+    opts: { dbf: true, ex: true },
     explanation: {
       pros: [
-        "Great Barr Support Skill, Infinite Barriers for 3 Turns"
-      ],
-      cons: [
-        "Breaks Lag Behind"
+        "Great Yin and Crit Debuffing Abilities throughout her Kit for High Damage Amplification, made More Versatile with a Seperated Quick Skill from her P and Anom Inflict Skill",
+        "Reasonable Damage Supplanted by Good Killers and High Dmg to Res"
       ],
       boons: [
-        "Has Fairy Killer"
+        "Actually Buffs Accuracy (Weirdly Rare for Dbf Units)"
+      ],
+      cons: [
+        "Has Zero Buffs in her Kit leading to Heavy Reliance on Teammates"
+      ]
+    }
+  },
+  {
+    name: "A12& Nazrin",
+    img: "a12& nazrin.webp",
+    tier: "B",
+    opts: { atk: true, ex: true },
+    explanation: {
+      pros: [
+        "Good Killers and Damage Across the Board",
+        "Good Buffs throughout her Kit"
+      ],
+      cons: [
+        "Lacks Agi Buffs",
+        "Extremely Reliant on Dmg to Eff as her numbers tend to die without it (see seigun)"
       ],
       mixed: [
-        "Really wants more Buffs Overall",
-        "Killers and Damage are overall so-so. Saved by high dmg to res. (AoE p0 killers are bald)"
+        "Breaking could be Better",
+        "Reliant on Cards for Def Down",
+        "AoE killers aren't bad but could be better"
+      ]
+    }
+  },
+  {
+    name: "A12& Shou",
+    img: "a12& shou.webp",
+    tier: "B",
+    opts: { spd: true, ex: true },
+    explanation: {
+      pros: [
+        "Buffs All Relevant Stats without Huge Gaps, making her relatively easy to use"
       ],
-      nitpick: [
-        "No Burn Break on LW",
-        "Acc on Boost is SELF"
+      cons: [
+        "Lacks Debuffs so her damage is quite limited (RHP's -1 def down only gets you so far)"
+      ],
+      mixed: [
+        "Killers tend to be Unconventional for Consistent Use in Practice despite High Damage making her use more limited",
+        "Tends to want more of Everything despite having good enough floors - most notably Yin Atk and Def"
+      ]
+    }
+  },
+  {
+    name: "A15& Seiran",
+    img: "a15& Seiran.webp",
+    tier: "B",
+    opts: { dest: true, ex: true },
+    explanation: {
+      pros: [
+        "Very Good LW Damage with Killers that hit more than one would expect",
+        "Overall Good Buffs"
+      ],
+      cons: [
+        "Very Inconsistent AoE Damage",
+        "Lacks Def Down or Accuracy"
+      ],
+      nitpicks: [
+        "Bad P Economy"
+      ],
+      mixed: [
+        "Breaks are a bit below Average",
+        "Killers are still Very Unconventional and Inconsistent aside from God"
+      ]
+    }
+  },
+  {
+    name: "A15& Clownpiece",
+    img: "a16& clownpiss.webp",
+    tier: "B",
+    opts: { tec: true, ex: true },
+    explanation: {
+      pros: [
+        "Killers hit more than you'd expect",
+        "Exceptional Breaking Ability",
+        "Actually Great Supportive Ability and debuffing somehow"
+      ],
+      cons: [
+        "Tends to Fall Short in terms of Personal Damage due to low base power and dual setup issues",
+        "No sources of Acc"
+      ],
+      mixed: [
+        "She is mini-gengetsu in terms of breaking and support/util, HOWEVER as she lacks spd anoms she will require careful agi manipulation (for ds100) and/or stalling (for 120). This isn't too hard with Prae Cards and you can generally make it work however it might make some situations more difficult to work with than they should be"
+      ],
+      extra: [
+        "Similar use to C8<< Kokoro wherein she has the gengetsu-esque util/support but falls short in terms of damage. Kokoro is still more realistically better but because we anti bias solo LW's (because those don't tend to work in practice) here she is."
+      ]
+    }
+  },
+  {
+    name: "A15.3& Doremy",
+    img: "a15.3& doremy.webp",
+    tier: "B",
+    opts: { def: true, ex: true },
+    explanation: {
+      pros: [
+        "Overall Good Damage with Good Killers across the Board",
+        "Good Overall Buffing Throughout her Kit makes said damage actually achievable, decent overall support/util in addition"
+      ],
+      cons: [
+        "Extremely Disjointed Elements kills her practical immensely really ruining her."
+      ],
+      nitpicks: [
+        "Evil Self Yin Atk on AoE"
       ]
     }
   },
@@ -2828,6 +2976,29 @@ dataSet[dataSetVersion].characterData = [
       ],
       nitpick: [
         "Not in WBaWC"
+      ]
+    }
+  },
+  {
+    name: "A17.5& Kutaka",
+    img: "a17.5& kutaka.webp",
+    tier: "B",
+    opts: { spd: true, ex: true },
+    explanation: {
+      pros: [
+        "Very High Damage Potential, including extremely high res nuking akin to zanmu",
+        "Good Support Across the Board"
+      ],
+      cons: [
+        "No Instant Self 3p?? And Late Breaks Immediately hurts consistent usability",
+        "Lackluster killers geniunely hold her back"
+      ],
+      mixed: [
+        "Disjointed LW and Spellcard Elements can be a nuisance to deal with",
+        "Reliant on Cards for Debuffs"
+      ],
+      extra: [
+        "Note: ASSUMING you save up the dolls to get her to 150 luck for the bonus 1.0P on debut... Mid-High S?? Genuinely saves a lot of her practicals lmao just watch for AoE damage because off killer... yikes"
       ]
     }
   },
@@ -2909,6 +3080,98 @@ dataSet[dataSetVersion].characterData = [
       ]
     }
   },
+ {
+    name: "R2.-5 Yuyuko",
+    img: "r2.-5 yuyuko.webp",
+    tier: "B",
+    opts: { spd: true, b: true },
+    explanation: {
+      pros: [
+        "Being Blessed with Atk Anoms, Good Killers, and Dmg to Res means she has actually achievable and good consistent damage across the board",
+        "Overall Decent Support/Util"
+      ],
+      cons: [
+        "Lacks Def Down"
+      ],
+      mixed: [
+        "Self Anoms are only 2t",
+        "Rainbow LW hurts a LW with a mediocre damage ceiling even more BUT it's fine because of dmg to res and having a good enough damage floor",
+        "Breaks are So-So (Only 4 breaks at a time BUT it's 4 breaks on 2 gauges and she breaks 2 anomalies so it could be worse)"
+      ]
+    }
+  },
+  {
+    name: "W1;4 Suika",
+    img: "w1.-4 suika.webp",
+    tier: "B",
+    opts: { dest: true, b: true },
+    explanation: {
+      pros: [
+        "Damage is higher than the original W1",
+        "Buffs are also higher than the original"
+      ],
+      cons: [
+        "Utility is just mid"
+      ],
+      mixed: [
+        "Damage variance is still high as her p0 killers are still poop butt"
+      ]
+    }
+  },
+  {
+    name: "F1;4 Koishi",
+    img: "f1;4 koishi.webp",
+    tier: "B",
+    opts: { tec: true, b: true },
+    explanation: {
+      pros: [
+        "Good Utility throughout her Kit, most notably Acc on AoE and 7/3 Breaks in her AoE (with 2p breaks making them actually usable by herself)",
+        "Good Yang Atk and Def Buffs throughout her Kit (however her Agi usually won’t let her outspeed so her Yang Support is somewhat lacking)",
+        "Competent Damage throughout her kit, abuser of Barrier Status Card, damage doesn’t fraud out immediately off eff. Fast breaks also enable AoE nuking."
+      ],
+      cons: [
+        "AoE Killer leaves a lot to be desired even if not technically bad numerically speaking, killers in general are very heavily carried by Parallel Presence killer in her Last Word which is a known unstable range.",
+        "Needs a good deal of Crit Atk and P to maximize her usage"
+      ]
+    }
+  },
+  {
+    name: "D8;9 Yuyuko",
+    img: "d8;9 yuyuko.webp",
+    tier: "B",
+    opts: { atk: true, b: true },
+    explanation: {
+      pros: [
+        "Decently High Damage across her AoE and Last Word supported by Wide Killers",
+        "Decent Buffs and Util throughout her Kit"
+      ],
+      mixed: [
+        "AoE and Last Word can never hit 10 yin attack because her p0 has self -1 yin atk for some reason",
+        "Found Presence Killer is not p0 on her AoE which can lead to large damage inconsistency unless she is already hitting secondary killers"
+      ],
+      cons: [
+        "Though she follows A tier philosophy and kit metrics, generally just lacks the numbers to be higher, similar to the other battle pass units"
+      ],
+      extra: [
+        "Usage: Her AoE is 75% of her value as it has found pres much like bp flan, plus it can break. Note this AoE is very backloaded and the Found pres is only on line 6"
+      ]
+    }
+  },
+  {
+    name: "S2.-5 Satori",
+    img: "s2.-5 satori.webp",
+    tier: "B",
+    opts: { heal: true, b: true },
+    explanation: {
+      pros: [
+        "Atk Anoms and decent buffs allows her to have buffs coverage consistently through gauges, making her damage consistent to use"
+      ],
+      cons: [
+        "No Anom inflict outside of LW (which is ass)",
+        "Her damage is still low"
+      ]
+    }
+  },
   {
     name: "B3 Raiko",
     img: "b5 raiko.webp",
@@ -2928,150 +3191,45 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "B3 Toyohime",
-    img: "b3 toyohime.webp",
+    name: "B3 Seiran",
+    img: "b3 seiran.webp",
     tier: "B",
-    opts: { heal: true, u: true },
+    opts: { spd: true, u: true },
     explanation: {
       pros: [
-        "Decent Support",
-        "Self Sufficient in Yang"
+        "Great Damage Across the Board with Good Killers",
+        "Good Breaking, Debuffing, and Utility throughout her kit."
       ],
       cons: [
-        "Poor AoE Breaks"
+        "Noticeably more selfish than a lot of units of this tier, though augmented by Card Options."
       ],
       mixed: [
-        "Could Use more Debuffs, however has access to Beach Shansoku Geidontei",
-        "Decently High Damage Potential, but mostly locked behind hitting her more middling killers as well"
-      ],
-      nitpick: [
-        "Yang Hard Scaler with Relatively Tiny Yang Def Stat"
+        "Can be reliant on damage to Eff, leading to Inconsistent Damage"
       ]
     }
   },
   {
-    name: "B3 Sagume",
-    img: "b3 sagume.webp",
+    name: "Lr Ibaraki-Douji's Arm",
+    img: "Lr Armpdn supp.webp",
     tier: "B",
     opts: { supp: true, u: true },
     explanation: {
       pros: [
-        "High Potential Last Word Damage, Decent AoE Spellcard Damage Potential",
-        "Decent Overall Support"
+        "Good Reliable Damage Complemented by Damage to Res and Good Killers",
+        "Good Breaking",
+        "Good Yin Support across her Kit, Atk Anomalies help her even more"
       ],
       cons: [
-        "Has Difficulties Setting up her Dual Scaling Alone",
-        "RNG Unbreakable Blind Inflict can be Very Annoying"
-      ],
-      mixed: [
-        "Somewhat Soupy Breaks",
-        "Somewhat Middling and Unfocused Support compared to other Support Options"
-      ]
-    }
-  },
-  {
-    name: "E1 Koakuma",
-    img: "e1 koakuma.webp",
-    tier: "B",
-    opts: { heal: true, u: true },
-    explanation: {
-      pros: [
-        "Great Damage All Around",
-        "Good Debuffing Ability"
-      ],
-      cons: [
-        "Overall Lacks Support to be Useful, has to juggle way too many buffs to be even remotely consistent on top of lacking breaks and having relatively subpar util",
-        "RNG Inflicts Freeze she doesn’t immediately break on AoE inlines",
-        "Lacks AoE Anomaly Breaks on her Spellcard"
-      ],
-      boons: [
-        "Good Overflow"
-      ],
-      mixed: [
-        "Party Anom Cleanse may be Annoying"
-      ],
-      nitpick: [
-        "No bis in modern day (yikes)"
-      ],
-      extra: [
-        "@"
-      ]
-    }
-  },
-  {
-    name: "W2 Kanako",
-    img: "lolinako.webp",
-    tier: "B",
-    opts: { supp: true, u: true },
-    explanation: {
-      pros: [
-        "Great Support Everywhere, Particularly for Yang",
-        "Solid Debuffs"
-      ],
-      cons: [
-        "Below Mid Anomaly Breaks",
-        "Lacks Good Killers. Damage sucks even if killers are hit.",
-        "Last Word has 4 Elements"
-      ],
-      boons: [
-        "Debuffs are on Sure-Hit Lines"
-      ],
-      mixed: [
-        "Overly Tied to Wood"
-      ]
-    }
-  },
-  {
-    name: "W5 Yuugi",
-    img: "yuugi.webp",
-    tier: "B",
-    opts: { tec: true, u: true },
-    explanation: {
-      pros: [
-        "Good Damage Potential on Last Word and AoE, complemented by quick breaks on her AoE",
-        "Decent Yin & Crit Support Across her Kit",
-        "Yin Debuffs Everywhere, making her a good Option for Yin Teams"
-      ],
-      cons: [
-        "Yin Debuffs after Spellcards Finish limit Personal Damage",
-        "Extremely dependent on Damage to Eff. Immediately dies against Non-Wood Enemies."
+        "AoE Spell has worse (but not bad) innate killers, and even if she hits full killer it still isn't great in the damage department"
       ],
       nitpicks: [
-        "Evasion down + no acc = IM SUFFERING STOOOP IT BURNNS",
-        "Who Will Wuse Wuugi Win Wenty Wenty Wive"
+        "Vulnerable to Burn",
+        "Looks at me funny PART 2"
       ],
       mixed: [
-        "Soupy Elements & Mediocre Breaks limit Utility and Damage",
-        "Needs P Support",
-        "Debuffs Evasion instead of buffing Accuracy leading to Inconsistent Damage and Breaks"
-      ],
-      extra: [
-        "@@@"
-      ]
-    }
-  },
-  {
-    name: "Z3 Satori",
-    img: "z3 satori.webp",
-    tier: "B",
-    opts: { supp: true, u: true },
-    explanation: {
-      pros: [
-        "Good Damage Potential on Last Word with Great Slicing and Youkai Killers ",
-        "Great Party Yin Support",
-        "Damage to Res makes her much more Universal"
-      ],
-      cons: [
-        "Somewhat Low Accuracy Gain, Low Accuracy Support",
-        "Lacks Quick and has a low Agility Stat, giving her a noticeable Damage Ceiling and not allowing her to get her Party Buffs out Quickly "
-      ],
-      mixed: [
-        "Rainbow Last Word (though alleviated by heavily weight on lines 1 and 6, and high dmg to res)",
-        "AoE spell, even with its good killer, still kinda sucks for dmg"
-      ],
-      extra: [
-        "@ (accuracy and buff problems from aoe)",
-        "Her low agi stat is a benefit still, dont worry, you use her as a aoe spell and lw nuke"
+        "Stuns aren't Guaranteed",
+        "Noticeable Damage Ceilings limit Damage Potential",
+        "Reliant on Cards for Debuffs"
       ]
     }
   },
@@ -3092,6 +3250,36 @@ dataSet[dataSetVersion].characterData = [
       ],
       mixed: [
         "Decently High Damage held back by Restrictive Innate Killers (Albeit with Full Overlap)"
+      ]
+    }
+  },
+  {
+    name: "A13 Seiga",
+    img: "seiga.webp",
+    tier: "B",
+    opts: { dest: true, a: true },
+    explanation: {
+      pros: [
+        "Amazing support and self buffs",
+        "Incredible debuffs especially for a last gauge situation ",
+        "Access to incredible cards that can completely change her role granting her flexibility ",
+        "Great and reliable damage across the board",
+        "Good breaking ability"
+      ],
+      cons: [
+        "Requires additional accuracy ",
+        "Tends to require help with spirit power despite Self 3p as her recovery is bad. AoE spell has a lot of damage/util so you'd like to spam it.",
+        "Support is befuddled by buff remove being extremely common"
+      ],
+      nitpicks: [
+        "Can't use her in yt thumbnails"
+      ],
+      mixed: [
+        "Killers, while not that bad, tend to be on the inconsistent side ",
+        "Boost scaling AOE spell makes her p problems more prevalent"
+      ],
+      extra: [
+        "Best A-Verse & Fes. Solos star & water ex. Don't let her rarity fool you, she is a good sfes disguised as a fes"
       ]
     }
   },
@@ -3117,80 +3305,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   // start of C
-  {
-    name: "C8<< Kokoro",
-    img: "C8lessthanlessthan Kokoro.webp",
-    tier: "C",
-    opts: { tec: true, e: true },
-    explanation: {
-      pros: [
-        "Behold the TRUE secret hidden gengetsu clone who is actually able to replace gengetsu*",
-        "Actually good breaking ability. 7 aoe breaks with 1p Break (She's not Bp Remi but it's still decent)",
-        "Decent Supportive Abilities"
-      ],
-      boons: [
-        "The SURPERIOR Chunni Design. I'm sorry Koishi fans she just is."
-      ],
-      mixed: [
-        "Killer Range isn't Bad but isn't Super Amazing"
-      ],
-      cons: [
-        "Solo LW instantly kills her"
-      ],
-      extra: [
-        "THE VILLAIN OF C TIER",
-        "RED for Gengetsu for she is the true gengetsu powercreep",
-        "she would be SS with an AOE Lw. Maybe low ex due to awful lw killer and awful lw pre effs. She is hilariously underseated due to her st lw. more than ex kosuzu is underseated due to needing gengetsu. In general theyll have the same buffing agi checks breaking etc. For usual play. HOWEVER, her aoe spell p0 is quite bad for what a st lw needs and she is noticeably worse than gengetsu for the nuking turn in duos giving her inconsistency. still, hilariously underseated. if our tierlist didnt hate st lws, shed be high A (aka, if we didnt anti bias her bc of st lw)"
-      ]
-    }
-  },
-  {
-    name: "C8<< Koishi",
-    img: "C8lessthanlessthan Koishi.webp",
-    tier: "C",
-    opts: { spd: true, e: true },
-    explanation: {
-      pros: [
-        "Decent Supporting Ability"
-      ],
-      boons: [
-        "Extremely Good Solo LW"
-      ],
-      mixed: [
-        "Misses out on Breaks/AoE Damage if she wants to maximize Support due to the nature of her kit design",
-        "Disjointed Elemental Spread"
-      ],
-      cons: [
-        "In general, lacks Agi I or II buffs",
-        "Extremely Bad Killers and Solo LW immediately culls usability"
-      ],
-      extra: [
-        "LAST TESTED: Jan 2026"
-      ]
-    }
-  },
-  {
-    name: "C3 Kagerou",
-    img: "c3 kagerou.webp",
-    tier: "C",
-    opts: { atk: true, e: true },
-    explanation: {
-      pros: [
-        "High Supportive Capabilities Throughout her Kit, being Especially Consistent in the Yang Atk Aspect while keeping up Good Crit Buffs as Well",
-        "7/4 Breaker that agrees with its role (i.e. agi scaling + quick) lets her actually be a good Yang Driver Between Comps",
-        "High-Damaging AoE Spellcards and Last Word lets her be more than just a support bot"
-      ],
-      mixed: [
-        "Will have P Issues Between Gauges making her breaking and damaging roles less consistent"
-      ],
-      cons: [
-        "Solo LW with bad Gauge 3 Support Again so everything goes in the gutter",
-      ],
-      extra: [
-        "Perhaps the best Solo LW with potential to be decent in trios as a mini freeze-getsu but seems to have problems with p and maybe non-eff damage. Being Freeze is almost a con in and of itself due to lacking proper pairings making her support less universal but i guess have fun in your c3 yuyuko comps. Would be high SS with an AoE LW like Villain. Sad."
-      ]
-    }
-  },
   {
     name: "C3 Kogasa",
     img: "c3 kogasa.webp",
@@ -3263,32 +3377,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "C3 Remilia",
-    img: "c3 remilia.webp",
-    tier: "C",
-    opts: { def: true, e: true },
-    explanation: {
-      pros: [
-        "High Damage Potential",
-        "Great Breaking Capability"
-      ],
-      boons: [
-        "Her stat distribution is very minmaxed"
-      ],
-      mixed: [
-        "Killers are a Mixed Bag"
-      ],
-      cons: [
-        "Lacking in Atk Self Setup or Support",
-        "No Accuracy in her Kit",
-        "Often times nerfed or lacks places for use in content"
-      ],
-      nitpick: [
-        "Bis isn't a bis for no reason"
-      ]
-    }
-  },
-  {
     name: "C3 Wakasagihime",
     img: "C3 wakasagihime.webp",
     tier: "C",
@@ -3309,6 +3397,79 @@ dataSet[dataSetVersion].characterData = [
       extra: [
         "Like Miyoi, makes me feel lesbian",
         "Ultimately unable to rise to B due to not committing to anything. Generally is lacking the atk buffs + Yang debuffs to properly go up. Wants more scaling to do proper damage. Wants more breaking (and a bit more P) to properly have util. She is simply mid-grades across the board and lacks swimsuit content to compensate"
+      ]
+    }
+  },
+  {
+    name: "C3 Tenshi",
+    img: "tenshi.webp",
+    tier: "C",
+    opts: { dest: true, e: true },
+    explanation: {
+      pros: [
+        "High, Semi-Universal Damage Potential with Gensokyo Killers & Damage to Res",
+        "Usable Yang & Crit Support Across her Kit"
+      ],
+      mixed: [
+        "Inconsistent Crit Rate from Lower Base Crit Acc & Lacking Consistent Crit Acc Buffs (No Atk Anoms)",
+        "AoE runs into consistency issues",
+        "Below Average Breaking Ability between being Effectively Mono-Water and having low Anomaly Breaks"
+      ],
+      cons: [
+        "Self Setup is slow (no atk anoms), very susceptable to Buff Cleanse (no atk anoms). Very needy for support.",
+        "Lacks Accuracy or Debuffs and is very reliant on them to achieve her damaage."
+      ],
+      nitpick: [
+        "Usefulness heavily hampered in killer nerf content"
+      ]
+    }
+  },
+  {
+    name: "C3 Miko",
+    img: "C3 Miko.webp",
+    tier: "C",
+    opts: { spd: true, e: true },
+    explanation: {
+      pros: [
+        "Good Killers & Damage",
+        "Good Support for Buff Remove"
+      ],
+      boons: [
+        "Minmaxed AF stats "
+      ],
+      mixed: [
+        "Support is also Mixed so",
+        "Can’t use her Crit Acc Stuff",
+        "Mixed Bullet Type but High p0 Weight"
+      ],
+      cons: [
+        "Dmg to Eff Issues",
+        "Lacks Crit Atk",
+        "Mixed",
+        "Poor Breaking Ability"
+      ],
+      extra: [
+        "@"
+      ]
+    }
+  },
+  {
+    name: "C3 Byakuren",
+    img: "c3 byakuren.jfif",
+    tier: "C",
+    opts: { dest: true, e: true },
+    explanation: {
+      pros: [
+        "Very High Damage Potential, Especially on Last Word & Solo Target Spellcard",
+        "Great Self Buffing Ability To Scaling and Attack.",
+        "Guaranteed AoE Stun"
+      ],
+      boons: [
+        "Great Stalling Ability"
+      ],
+      cons: [
+        "Poor Killers, Dmg to Eff Issues, and (some) Crit Acc Issues Hamper Usefulness Immediately. Completely lacks Swimsuit Killer.",
+        "Lacks Debuffs and Accuracy"
       ]
     }
   },
@@ -3359,21 +3520,50 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "C3∫ Ran",
-    img: "c3int ran.webp",
+    name: "C8<< Kokoro",
+    img: "C8lessthanlessthan Kokoro.webp",
     tier: "C",
-    opts: { dest: true, e: true },
+    opts: { tec: true, e: true },
     explanation: {
       pros: [
-        "The Best STLW in the Game backed by a High-Damaging AoE Spellcard making for consistent damage"
+        "Behold the TRUE secret hidden gengetsu clone who is actually able to replace gengetsu*",
+        "Actually good breaking ability. 7 aoe breaks with 1p Break (She's not Bp Remi but it's still decent)",
+        "Decent Supportive Abilities"
+      ],
+      boons: [
+        "The SURPERIOR Chunni Design. I'm sorry Koishi fans she just is."
       ],
       mixed: [
-        "High Buff Counts throughout her Kit, also further supplanted by High Acc Support. However she is rather slow so the buffs aren't as good as they would like to be (aka her skills)",
-        "Leans into Acc Support too much while leaving out space for other kinds of Util or Buffs (Nursen Issue)"
+        "Killer Range isn't Bad but isn't Super Amazing"
       ],
       cons: [
-        "Earth AoE (the bad one) has 7 breaks while the Metal AoE (the good one) doesn't even have anomaly infliction tethering her to require a good breaker or pair of breakers",
-        "Solo Last Word without debuffs so she loses a lot of her potential kit immediately"
+        "Solo LW instantly kills her"
+      ],
+      extra: [
+        "THE (former) VILLAIN OF C TIER",
+        "RED for Gengetsu for she is the true gengetsu powercreep",
+        "she would be SS with an AOE Lw. Maybe low ex due to awful lw killer and awful lw pre effs. She is hilariously underseated due to her st lw. more than ex kosuzu is underseated due to needing gengetsu. In general theyll have the same buffing agi checks breaking etc. For usual play. HOWEVER, her aoe spell p0 is quite bad for what a st lw needs and she is noticeably worse than gengetsu for the nuking turn in duos giving her inconsistency. still, hilariously underseated. if our tierlist didnt hate st lws, shed be high A (aka, if we didnt anti bias her bc of st lw)"
+      ]
+    }
+  },
+  {
+    name: "C5= Mokou",
+    img: "c5 mokou.webp",
+    tier: "C",
+    opts: { atk: true, e: true },
+    explanation: {
+      pros: [
+        "She has the mv sanae skill but better (Free 50% Dmg Up)",
+        "Breaking is Decent",
+        "Praecard Beneficiary"
+      ],
+      cons: [
+        "Disjointed LW bullet types",
+        "Shit Killers cull usefulness immediately, extreme killer bottleneck",
+        "Awful support, pretty much just agi scattered everywhere."
+      ],
+      nitpicks: [
+        "THAT EVIL 70% FREEZE INLINE THAT I HATE"
       ]
     }
   },
@@ -3477,6 +3667,43 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "Lr1 Renko (Shinki)",
+    img: "lr1 shinki.webp",
+    tier: "C",
+    opts: { atk: true, r: true },
+    explanation: {
+      pros: [
+        "Good Acc/P/Break Util throughout her kit"
+      ],
+      cons: [
+        "Bad AoE spell killer limits use overall. Further exemplified by having mismatched p0 element with her Last Word"
+      ],
+      mixed: [
+        "High LW Damage tied to excessive reliance on Damage to Eff, while lacking innate debuffs",
+        "Outside of Yang Atk, her Support is lackluster in that she has few party Crit/Agility buffs"
+      ]
+    }
+  },
+  {
+    name: "L80 Sakuya",
+    img: "l80 sakuya.webp",
+    tier: "C",
+    opts: { dbf: true, r: true },
+    explanation: {
+      pros: [
+        "Great Killers on All of Her Attacks giving her a Decent Damage Floor",
+        "Good Yang Debuffing Notably with Anthology + Re2.0 Buffs letting her Amplify Gauge 3 Damage a Lot"
+      ],
+      cons: [
+        "Lacks Utility, notably in regards to having no AoE Anomaly Breaks"
+      ],
+      mixed: [
+        "Severely Lacks Buffs outside of her Atk Anomalies",
+        "Personal Damage Caps are notably Below Average"
+      ]
+    }
+  },
+  {
     name: "L80 Shion",
     img: "l80 shion.webp",
     tier: "C",
@@ -3515,27 +3742,6 @@ dataSet[dataSetVersion].characterData = [
         "Mixed Yin/Yang hurts her in Practice",
         "Lacks Utility and Breaks and lacks Good Debuffs. 0 Acc in her Entire Kit",
         "Saddled by Poor Killers and Dmg to Eff Issues"
-      ]
-    }
-  },
-  {
-    name: "L80 Koishi",
-    img: "koosh.webp",
-    tier: "C",
-    opts: { dbf: true, r: true },
-    explanation: {
-      pros: [
-        "Solid Damage Potential on Last Word",
-        "Solid Overall Support and Breaking"
-      ],
-      mixed: [
-        "Middling Debuff Potential without Story Cards",
-        "Trades scaling for extremely high Yin Atk stat. This kind of backfires into making her equal to someone with mid stats into both",
-        "RNG"
-      ],
-      cons: [
-        "Terrible Spellcard Damage",
-        "In practice cant buff or debuff properly so just kinda does nothing if you dont babysit her"
       ]
     }
   },
@@ -3620,32 +3826,31 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "L80 Mokou",
-    img: "l80 mokou.webp",
+    name: "L80 Junko",
+    img: "l80 junko.webp",
     tier: "C",
-    opts: { heal: true, r: true },
+    opts: { tec: true, r: true },
     explanation: {
       pros: [
-        "The Primary Appeal of her Kit is her Yang Def and Atk II Buffs for the Party which can go a long way with proper support",
-        "Has up to 5 Def Down on her Last Word with innate debuff + Barrier Status card"
-      ],
-      boons: [
-        "Immortal vs. 1 unit"
-      ],
-      mixed: [
-        "Generally lacks Utility outside of Party Acc on Graze, Graze restoration and her 2 Unbinds"
+        "Fully Neutral Last Word with Wide Killer Range means she can nuke anyone she isn’t nerfed against****** (In theory)",
+        "Amazing Anomaly Breaks, Best Pure Breaker in the Game. Good overall Utility"
       ],
       cons: [
-        "Skill 2 Combined P, Yang Attack and Unbinds which can make her practical use very limited in situations where you want them to be spread out",
-        "Extremely bad Rank I buffs between Gauges made exponentially worse by being Dual Scaling as well as having 0 Crit Attack and Very Few Innate Yang Atk Buffs",
-        "High Damage Potential is further limited by having her Gensokyo killers being secondary while her p0 killers on her AoE and Last Word are virtually nonexistent (yes even if they're Para Pres, see FAQ)"
+        "Poor AoE Spellcard Damage",
+        "Mixed Elemental Breaks and Damage type",
+        "Lacking in party buffs and crit atk",
+        "Due to having to balance so many buffs, damage tends to be extremely polarizing in practice."
+      ],
+      boons: [
+        "AoE SC has good overflow"
       ],
       nitpick: [
-        "Extremely Long LW"
+        "Only Accuracy Gain is from AoE Spellcard",
+        "Very Useless Gimmick",
+        "Misses Para Pres p0"
       ],
       extra: [
-        "Immortal vs. Solo Enemy",
-        "Basically she is now an EBR merchant like the other recently buffed old relics."
+        "Functions similar to Expiece in practice. Amazing util as a breaker and while her killers are wide she is very much a buff sink and will require heavy effort to get use out of (mostlly only afforded in 120s.) If you can set up that nuke though, and she hits killers, that no ele dmg is no joke."
       ]
     }
   },
@@ -3686,31 +3891,6 @@ dataSet[dataSetVersion].characterData = [
       mixed: [
         "Needy for Crit Atk, P & Buffs",
         "Great AoE Spellcard Nuke is tied to Relatively Meager Killers"
-      ]
-    }
-  },
-  {
-    name: "L80 Satori",
-    img: "l80 satori.webp",
-    tier: "C",
-    opts: { dest: true, r: true },
-    explanation: {
-      pros: [
-        "Good Damage Potential on Last Word",
-        "Great Breaks All Around"
-      ],
-      cons: [
-        "Spells are extremely midling, AOE spell has a tough time setting up due to being yin ",
-        "Relatively meager self buffing ability (has almost no Agi Buffs) and debuffing ability for modern stages, requires mima treatment"
-      ],
-      mixed: [
-        "Somewhat Middling Support"
-      ],
-      nitpick: [
-        "Impossible to consistency check with "
-      ],
-      extra: [
-        "@"
       ]
     }
   },
@@ -3778,6 +3958,25 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "A6& Cirno",
+    img: "a6& cirno.webp",
+    tier: "C",
+    opts: { dbf: true, ex: true },
+    explanation: {
+      pros: [
+        "7 Yin Def Down on LW + 2 Def Down II are easily her best use making her a decent last gauge debuffer"
+      ],
+      boons: [
+        "Permanent Evasion Down is a decent, if niche, tool for Consistency Support"
+      ],
+      cons: [
+        "Lacks Buffs to Support Herself or the Party outside Debuffing",
+        "Doesn't break Freeze on her AoE and then her Perma Eva Down is on her Freeze Inflict Skill so you either bring a freeze breaker or you're fucked",
+        "Disjointed Elements, Bad Killers, and Low Scalings completely kill her damage (lower than EX Medi, btw) and performance outside gauge 3 leaving her to only be useful for debuffing a single gauge"
+      ]
+    }
+  },
+  {
     name: "A6& Koakuma",
     img: "a6& koa.webp",
     tier: "C",
@@ -3809,28 +4008,24 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "A7& Lily",
-    img: "a7& lily.webp",
+    name: "A9& Medicine",
+    img: "a9& medicine.webp",
     tier: "C",
-    opts: { dest: true, ex: true },
+    opts: { dbf: true, ex: true },
     explanation: {
       pros: [
-        "Youkai Killer",
-        "Acc Sufficient",
-        "Her Effects are Decent"
-      ],
-      mixed: [
-        "Killers Overlap with NLM Lines",
-        "Essentially a Mono Sun Unit",
-        "Needs a considerable amount of support"
+        "Rather good debuffing abilities all in all, with 2 seperate debuffing skills, burn, def down II and good debuffing on her AoE"
       ],
       cons: [
-        "Shit Breaks",
-        "Shit Spellcard Dmg",
-        "0 Anomaly Interactions on Ability"
+        "Generally just has no real buffs or util to speak of",
+        "Passive 1 Works Against Her (She can't break her own poison) making consistent farms essentially go to hell"
       ],
-      nitpick: [
-        "Her Skill 3 has 1 self barr cleanse. Like why"
+      mixed: [
+        "Atk Debuffs are worse than useless (as characters who have atk critmods want those high) especially bad since she has 0 innate def down on her last word because of it",
+        "Damage is genuinely not bad, but it is held back by bad killers, lacking buffs, mixed bullet types and generally just having very weak damage ceilings."
+      ],
+      dates: [
+        "Last updated 30/9/2026"
       ]
     }
   },
@@ -3853,6 +4048,31 @@ dataSet[dataSetVersion].characterData = [
       ],
       extra: [
         "we are not raising this unit, everyone who wants this unit raised should really revaluate our standards at what exdai actually does in a comp. she is a worse version of c3 kyouko. plain and simple. enjoy your c3 cirno tho!!"
+      ]
+    }
+  },
+  {
+    name: "A13& Futo",
+    img: "a13& futo.webp",
+    tier: "C",
+    opts: { heal: true, ex: true },
+    explanation: {
+      pros: [
+        "Great Barr Support Skill, Infinite Barriers for 3 Turns"
+      ],
+      cons: [
+        "Breaks Lag Behind"
+      ],
+      boons: [
+        "Has Fairy Killer"
+      ],
+      mixed: [
+        "Really wants more Buffs Overall",
+        "Killers and Damage are overall so-so. Saved by high dmg to res. (AoE p0 killers are bald)"
+      ],
+      nitpick: [
+        "No Burn Break on LW",
+        "Acc on Boost is SELF"
       ]
     }
   },
@@ -3935,25 +4155,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "B3;6 Eirin",
-    img: "b3;6 eirin.webp",
-    tier: "C",
-    opts: { tec: true, b: true },
-    explanation: {
-      pros: [
-        "Good Self Buffs"
-      ],
-      mixed: [
-        "Lacks Yang Atk outside of Spells",
-        "Mid Anomaly Breaks",
-        "Devastatingly High LW and AoE Damage tied to Poor, Mismatched Killers and Reliance on Dmg to Eff"
-      ],
-      cons: [
-        "Weirdly Selfish Buffs"
-      ]
-    }
-  },
-  {
     name: "D8.-5 Remilia",
     img: "d8.-5 remilia.webp",
     tier: "C",
@@ -4019,24 +4220,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "R8.-5 Youmu",
-    img: "r8.-5 youmu.webp",
-    tier: "C",
-    opts: { spd: true, b: true },
-    explanation: {
-      pros: [
-        "LW Nuke better than L1 Kanako on Usable Killer",
-        "Usable Buffs/Breaking"
-      ],
-      mixed: [
-        "Killer is Very Unconventional though her AoE has decent damage on kilelr"
-      ],
-      cons: [
-        "Lacks Util outside of Breaks"
-      ]
-    }
-  },
-  {
     name: "L25ws Yukari",
     img: "l25ws medikari.webp",
     tier: "C",
@@ -4049,6 +4232,24 @@ dataSet[dataSetVersion].characterData = [
       cons: [
         "AoE damage is dead",
         "Lacks Offensive Buffs, doesn't specialize in anything. Tends to be capped by numbers severely."
+      ]
+    }
+  },
+  {
+    name: "D8.-5 Youmu",
+    img: "d8.-5 youmu.webp",
+    tier: "C",
+    opts: { atk: true, b: true },
+    explanation: {
+      pros: [
+        "High Agi Buffs and has 4 AoE Burn"
+      ],
+      cons: [
+        "Basically has no other kinds of buffs",
+        "Doesn't work well as an AoE Nuke also in part because she likes to debuff herself???"
+      ],
+      dates: [
+        "Last updated 21/12/2026"
       ]
     }
   },
@@ -4194,6 +4395,48 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "B3 Toyohime",
+    img: "b3 toyohime.webp",
+    tier: "C",
+    opts: { heal: true, u: true },
+    explanation: {
+      pros: [
+        "Decent Support",
+        "Self Sufficient in Yang"
+      ],
+      cons: [
+        "Poor AoE Breaks"
+      ],
+      mixed: [
+        "Could Use more Debuffs, however has access to Beach Shansoku Geidontei",
+        "Decently High Damage Potential, but mostly locked behind hitting her more middling killers as well"
+      ],
+      nitpick: [
+        "Yang Hard Scaler with Relatively Tiny Yang Def Stat"
+      ]
+    }
+  },
+  {
+    name: "B3 Sagume",
+    img: "b3 sagume.webp",
+    tier: "C",
+    opts: { supp: true, u: true },
+    explanation: {
+      pros: [
+        "High Potential Last Word Damage, Decent AoE Spellcard Damage Potential",
+        "Decent Overall Support"
+      ],
+      cons: [
+        "Has Difficulties Setting up her Dual Scaling Alone",
+        "RNG Unbreakable Blind Inflict can be Very Annoying"
+      ],
+      mixed: [
+        "Somewhat Soupy Breaks",
+        "Somewhat Middling and Unfocused Support compared to other Support Options"
+      ]
+    }
+  },
+  {
     name: "Lr Kokoro",
     img: "kokoro.webp",
     tier: "C",
@@ -4243,6 +4486,35 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "E1 Koakuma",
+    img: "e1 koakuma.webp",
+    tier: "C",
+    opts: { heal: true, u: true },
+    explanation: {
+      pros: [
+        "Great Damage All Around",
+        "Good Debuffing Ability"
+      ],
+      cons: [
+        "Overall Lacks Support to be Useful, has to juggle way too many buffs to be even remotely consistent on top of lacking breaks and having relatively subpar util",
+        "RNG Inflicts Freeze she doesn’t immediately break on AoE inlines",
+        "Lacks AoE Anomaly Breaks on her Spellcard"
+      ],
+      boons: [
+        "Good Overflow"
+      ],
+      mixed: [
+        "Party Anom Cleanse may be Annoying"
+      ],
+      nitpick: [
+        "No bis in modern day (yikes)"
+      ],
+      extra: [
+        "@"
+      ]
+    }
+  },
+  {
     name: "E1 Flandre (Prae)",
     img: "e1 flan (prae).webp",
     tier: "C",
@@ -4263,29 +4535,6 @@ dataSet[dataSetVersion].characterData = [
       ],
       extra: [
         "It's literally prae"
-      ]
-    }
-  },
-  {
-    name: "E1 Sakuya",
-    img: "e1 sakuya.webp",
-    tier: "C",
-    opts: { dest: true, u: true },
-    explanation: {
-      pros: [
-        "Very High Damage Potential with High Crit Accuracy & Decent Killers",
-        "Self Sufficienct in Crit, Accuracy & P",
-        "Breaking Ability now up to par (good)"
-      ],
-      mixed: [
-        "Middling Self Setup in Yang Atk & Agility"
-      ],
-      cons: [
-        "Low Support",
-        "Sun locked"
-      ],
-      nitpick: [
-        "Lost her incinerate & charge in recent Buffs"
       ]
     }
   },
@@ -4400,19 +4649,12 @@ dataSet[dataSetVersion].characterData = [
     opts: { def: true, u: true },
     explanation: {
       pros: [
-        "Youkai Killer, Good LW Dmg",
-        "Literally Infinite Barriers for the party lmao??",
-        "Good Yang Buffs & Debuffs"
+        "Good Consistent Last Word backed by Innate Def Down and Youkai Killer",
+        "Amazing Party Barrier Support, further backed by good Yang buffs through her Kit, leading her to fill a good niche for those who want to Graze often for buffs."
       ],
       cons: [
-        "Spellcards aren't very impressive"
-      ],
-      mixed: [
-        "Could use more crit buffs & p",
-        "Random Crit Acc Buffs/Debuffs"
-      ],
-      nitpick: [
-        "Sfes gated, her raw numbers are not high enough to be any higher. if you doubled said numbers shed be ss "
+        "Lacks Crit Atk or P throughout her kit limiting her to only really be useful for one gauge.",
+        "AoE Spellcard does almost no damage and doesn't have any notable utility meaning she is effectively only useful for one turn."
       ]
     }
   },
@@ -4460,31 +4702,6 @@ dataSet[dataSetVersion].characterData = [
       ],
       nitpick: [
         "Mid Ass Stats"
-      ]
-    }
-  },
-  {
-    name: "T5 Tenshi",
-    img: "t5 tenshi.webp",
-    tier: "C",
-    opts: { spd: true, u: true },
-    explanation: {
-      pros: [
-        "Very High Damage Potential on Last Word ",
-        "Good Debuffs & Agility Support"
-      ],
-      mixed: [
-        "RNG Barr Support"
-      ],
-      cons: [
-        "Poor AoE Spellcard Damage",
-        "Needs heavy Yang & Crit support",
-        "Anomalies are Single Target",
-        "Damage to eff means her \"crazy damage\" is often overblown to the point it could fail"
-      ],
-      extra: [
-        "*Possbily the most overblown unit of all time, in a fire stage where she is unable to nuke all enemies (dmg to eff unit) she provides less than even some C tier units",
-        "Solos 4 Ele EX"
       ]
     }
   },
@@ -4556,6 +4773,58 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "W2 Kanako",
+    img: "lolinako.webp",
+    tier: "C",
+    opts: { supp: true, u: true },
+    explanation: {
+      pros: [
+        "Great Support Everywhere, Particularly for Yang",
+        "Solid Debuffs"
+      ],
+      cons: [
+        "Below Mid Anomaly Breaks",
+        "Lacks Good Killers. Damage sucks even if killers are hit.",
+        "Last Word has 4 Elements"
+      ],
+      boons: [
+        "Debuffs are on Sure-Hit Lines"
+      ],
+      mixed: [
+        "Overly Tied to Wood"
+      ]
+    }
+  },
+  {
+    name: "W5 Yuugi",
+    img: "yuugi.webp",
+    tier: "C",
+    opts: { tec: true, u: true },
+    explanation: {
+      pros: [
+        "Good Damage Potential on Last Word and AoE, complemented by quick breaks on her AoE",
+        "Decent Yin & Crit Support Across her Kit",
+        "Yin Debuffs Everywhere, making her a good Option for Yin Teams"
+      ],
+      cons: [
+        "Yin Debuffs after Spellcards Finish limit Personal Damage",
+        "Extremely dependent on Damage to Eff. Immediately dies against Non-Wood Enemies."
+      ],
+      nitpicks: [
+        "Evasion down + no acc = IM SUFFERING STOOOP IT BURNNS",
+        "Who Will Wuse Wuugi Win Wenty Wenty Wive"
+      ],
+      mixed: [
+        "Soupy Elements & Mediocre Breaks limit Utility and Damage",
+        "Needs P Support",
+        "Debuffs Evasion instead of buffing Accuracy leading to Inconsistent Damage and Breaks"
+      ],
+      extra: [
+        "@@@"
+      ]
+    }
+  },
+  {
     name: "W3 Parsee",
     img: "w3 parsee.webp",
     tier: "C",
@@ -4618,6 +4887,31 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "Z3 Satori",
+    img: "z3 satori.webp",
+    tier: "C",
+    opts: { supp: true, u: true },
+    explanation: {
+      pros: [
+        "Good Damage Potential on Last Word with Great Slicing and Youkai Killers ",
+        "Great Party Yin Support",
+        "Damage to Res makes her much more Universal"
+      ],
+      cons: [
+        "Somewhat Low Accuracy Gain, Low Accuracy Support",
+        "Lacks Quick and has a low Agility Stat, giving her a noticeable Damage Ceiling and not allowing her to get her Party Buffs out Quickly "
+      ],
+      mixed: [
+        "Rainbow Last Word (though alleviated by heavily weight on lines 1 and 6, and high dmg to res)",
+        "AoE spell, even with its good killer, still kinda sucks for dmg"
+      ],
+      extra: [
+        "@ (accuracy and buff problems from aoe)",
+        "Her low agi stat is a benefit still, dont worry, you use her as a aoe spell and lw nuke"
+      ]
+    }
+  },
+  {
     name: "A6 Reimu",
     img: "a6 reimu.webp",
     tier: "C",
@@ -4665,6 +4959,29 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "A6 Rumia",
+    img: "a6 rumia.webp",
+    tier: "C",
+    opts: { dest: true, a: true },
+    explanation: {
+      pros: [
+        "Decent Breaking Ability",
+        "p0 AoE killer means she can actuallly spell nuke. LW nuke potential is similarly not bad. Now both made better with 2.0 buffs leading to actually usable damage!!!"
+      ],
+      boons: [
+        "Deadass has one of the best stat spreads in the game"
+      ],
+      mixed: [
+        "Acc is reliant on Inlines",
+        "Debuffs lots of Crit but nothing for Yin Def",
+        "Tends to have Damage Variance due to low innate Crit Acc and Poor Killers."
+      ],
+      cons: [
+        "Requires Outside Support through Cards and Team Members"
+      ]
+    }
+  },
+  {
     name: "A6 Koakuma",
     img: "a6 koakuma.webp",
     tier: "C",
@@ -4684,30 +5001,6 @@ dataSet[dataSetVersion].characterData = [
       ],
       extra: [
         "Lowkey underrated? Her util/support is quite good in combo with cards and she's not completely useless damage-wise either."
-      ]
-    }
-  },
-  {
-    name: "A6 Patchouli",
-    img: "a6 patchouli.webp",
-    tier: "C",
-    opts: { dest: true, a: true },
-    explanation: {
-      pros: [
-        "Nice Damage Potential",
-        "Decent AoE Spell",
-        "Healthy amounts of Crit Acc"
-      ],
-      mixed: [
-        "Support & Self Setup are very Card Reliant",
-        "Dated Anomaly Breaks"
-      ],
-      cons: [
-        "Very Mixed Elements",
-        "Bad Killers"
-      ],
-      extra: [
-        "EX tier in satisfying animations"
       ]
     }
   },
@@ -4911,6 +5204,32 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "C3 Remilia",
+    img: "c3 remilia.webp",
+    tier: "D",
+    opts: { def: true, e: true },
+    explanation: {
+      pros: [
+        "High Damage Potential",
+        "Great Breaking Capability"
+      ],
+      boons: [
+        "Her stat distribution is very minmaxed"
+      ],
+      mixed: [
+        "Killers are a Mixed Bag"
+      ],
+      cons: [
+        "Lacking in Atk Self Setup or Support",
+        "No Accuracy in her Kit",
+        "Often times nerfed or lacks places for use in content"
+      ],
+      nitpick: [
+        "Bis isn't a bis for no reason"
+      ]
+    }
+  },
+  {
     name: "C3 Flandre",
     img: "c3 flandre.webp",
     tier: "D",
@@ -4929,32 +5248,6 @@ dataSet[dataSetVersion].characterData = [
         "Her Yin Def II Down is ST for no reason",
         "Lacks Quick",
         "You either debuff or you break, no in between with this unit thanks to how her skills work. Kind of defeats her entire point"
-      ]
-    }
-  },
-  {
-    name: "C3 Komachi",
-    img: "c3 komatits.webp",
-    tier: "D",
-    opts: { atk: true, e: true },
-    explanation: {
-      pros: [
-        "Self Setup is slightly more ok(?)"
-      ],
-      boons: [
-        "Competent ST LW (On Swimsuit)"
-      ],
-      mixed: [
-        "Gimmick is extremely niche"
-      ],
-      cons: [
-        "ST LW? On an Efes? REALLY???",
-        "Bad Killers (the sole unit they overlap is c3 youmu)",
-        "Extremely Selfish Buffs"
-      ],
-      extra: [
-        "Now capable of AoE anom breaks",
-        "\"4+ Game\" with that LW cutin..."
       ]
     }
   },
@@ -4999,6 +5292,28 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "C8<< Koishi",
+    img: "C8lessthanlessthan Koishi.webp",
+    tier: "D",
+    opts: { spd: true, e: true },
+    explanation: {
+      pros: [
+        "Decent Supporting Ability"
+      ],
+      boons: [
+        "Extremely Good Solo LW"
+      ],
+      mixed: [
+        "Misses out on Breaks/AoE Damage if she wants to maximize Support due to the nature of her kit design",
+        "Disjointed Elemental Spread"
+      ],
+      cons: [
+        "In general, lacks Agi I or II buffs",
+        "Extremely Bad Killers and Solo LW immediately culls usability"
+      ]
+    }
+  },
+  {
     name: "C3< Alice",
     img: "autumn alice.webp",
     tier: "D",
@@ -5037,6 +5352,25 @@ dataSet[dataSetVersion].characterData = [
       ],
       extra: [
         "Go watch gurrenn lagann it’s a great anime"
+      ]
+    }
+  },
+  {
+    name: "C3∫ Ran",
+    img: "c3int ran.webp",
+    tier: "D",
+    opts: { dest: true, e: true },
+    explanation: {
+      pros: [
+        "The Best STLW in the Game backed by a High-Damaging AoE Spellcard making for consistent damage"
+      ],
+      mixed: [
+        "High Buff Counts throughout her Kit, also further supplanted by High Acc Support. However she is rather slow so the buffs aren't as good as they would like to be (aka her skills)",
+        "Leans into Acc Support too much while leaving out space for other kinds of Util or Buffs (Nursen Issue)"
+      ],
+      cons: [
+        "Earth AoE (the bad one) has 7 breaks while the Metal AoE (the good one) doesn't even have anomaly infliction tethering her to require a good breaker or pair of breakers",
+        "Solo Last Word without debuffs so she loses a lot of her potential kit immediately"
       ]
     }
   },
@@ -5084,21 +5418,100 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "A6& Cirno",
-    img: "a6& cirno.webp",
+    name: "L80 Koishi",
+    img: "koosh.webp",
     tier: "D",
-    opts: { dbf: true, ex: true },
+    opts: { dbf: true, r: true },
     explanation: {
       pros: [
-        "7 Yin Def Down on LW + 2 Def Down II are easily her best use making her a decent last gauge debuffer"
+        "Solid Damage Potential on Last Word",
+        "Solid Overall Support and Breaking"
       ],
-      boons: [
-        "Permanent Evasion Down is a decent, if niche, tool for Consistency Support"
+      mixed: [
+        "Middling Debuff Potential without Story Cards",
+        "Trades scaling for extremely high Yin Atk stat. This kind of backfires into making her equal to someone with mid stats into both",
+        "RNG"
       ],
       cons: [
-        "Lacks Buffs to Support Herself or the Party outside Debuffing",
-        "Doesn't break Freeze on her AoE and then her Perma Eva Down is on her Freeze Inflict Skill so you either bring a freeze breaker or you're fucked",
-        "Disjointed Elements, Bad Killers, and Low Scalings completely kill her damage (lower than EX Medi, btw) and performance outside gauge 3 leaving her to only be useful for debuffing a single gauge"
+        "Terrible Spellcard Damage",
+        "In practice cant buff or debuff properly so just kinda does nothing if you dont babysit her"
+      ]
+    }
+  },
+  {
+    name: "L80 Mokou",
+    img: "l80 mokou.webp",
+    tier: "D",
+    opts: { heal: true, r: true },
+    explanation: {
+      pros: [
+        "The Primary Appeal of her Kit is her Yang Def and Atk II Buffs for the Party which can go a long way with proper support",
+        "Has up to 5 Def Down on her Last Word with innate debuff + Barrier Status card"
+      ],
+      boons: [
+        "Immortal vs. 1 unit"
+      ],
+      mixed: [
+        "Generally lacks Utility outside of Party Acc on Graze, Graze restoration and her 2 Unbinds"
+      ],
+      cons: [
+        "Skill 2 Combined P, Yang Attack and Unbinds which can make her practical use very limited in situations where you want them to be spread out",
+        "Extremely bad Rank I buffs between Gauges made exponentially worse by being Dual Scaling as well as having 0 Crit Attack and Very Few Innate Yang Atk Buffs",
+        "High Damage Potential is further limited by having her Gensokyo killers being secondary while her p0 killers on her AoE and Last Word are virtually nonexistent (yes even if they're Para Pres, see FAQ)"
+      ],
+      nitpick: [
+        "Extremely Long LW"
+      ],
+      extra: [
+        "Immortal vs. Solo Enemy",
+        "Basically she is now an EBR merchant like the other recently buffed old relics."
+      ]
+    }
+  },
+  {
+    name: "L80 Marisa",
+    img: "l80 marisa.webp",
+    tier: "D",
+    opts: { spd: true, r: true },
+    explanation: {
+      pros: [
+        "High Util between Gauges thanks to Short & Useful Skills and Good Breaks (6 Early)",
+        "Last Gauge Nuking is Decent thanks to Ample Innate Def Down"
+      ],
+      cons: [
+        "Notably Lacks AoE Spellcard Damage. Never use it for damage, ever.",
+        "Buffs and Support between Gauges is notably below average for her tier. Really isn't the amazing support she once was."
+      ],
+      extra: [
+        "@ instead lmao",
+        "Just use mugetsu usually, mvmors is less reliable as your other unit needs to be able to break themselves. and if you can use sanmu you always will.",
+        "NOTABLE PAIRINGS (Not included in tiering): Same as Mugetsu but worse. Yang/Burn is possibly the most neutered archetype in the game."
+      ]
+    }
+  },
+  {
+    name: "A7& Lily",
+    img: "a7& lily.webp",
+    tier: "D",
+    opts: { dest: true, ex: true },
+    explanation: {
+      pros: [
+        "Youkai Killer",
+        "Acc Sufficient",
+        "Her Effects are Decent"
+      ],
+      mixed: [
+        "Killers Overlap with NLM Lines",
+        "Essentially a Mono Sun Unit",
+        "Needs a considerable amount of support"
+      ],
+      cons: [
+        "Shit Breaks",
+        "Shit Spellcard Dmg",
+        "0 Anomaly Interactions on Ability"
+      ],
+      nitpick: [
+        "Her Skill 3 has 1 self barr cleanse. Like why"
       ]
     }
   },
@@ -5312,6 +5725,73 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "B3;6 Eirin",
+    img: "b3;6 eirin.webp",
+    tier: "D",
+    opts: { tec: true, b: true },
+    explanation: {
+      pros: [
+        "Good Self Buffs"
+      ],
+      mixed: [
+        "Lacks Yang Atk outside of Spells",
+        "Mid Anomaly Breaks",
+        "Devastatingly High LW and AoE Damage tied to Poor, Mismatched Killers and Reliance on Dmg to Eff"
+      ],
+      cons: [
+        "Weirdly Selfish Buffs"
+      ]
+    }
+  },
+  {
+    name: "R8.-5 Youmu",
+    img: "r8.-5 youmu.webp",
+    tier: "D",
+    opts: { spd: true, b: true },
+    explanation: {
+      pros: [
+        "LW Nuke better than L1 Kanako on Usable Killer",
+        "Usable Buffs/Breaking"
+      ],
+      mixed: [
+        "Killer is Very Unconventional though her AoE has decent damage on kilelr"
+      ],
+      cons: [
+        "Lacks Util outside of Breaks"
+      ]
+    }
+  },
+  {
+    name: "B1-1 Reisen",
+    img: "b1-1 reisen.webp",
+    tier: "D",
+    opts: { atk: true, b: true },
+    explanation: {
+      pros: [
+        "4 AoE poison inflict on skill (w nyshi duos?)",
+        "Has usable aoe nuke and lw buffs"
+      ],
+      cons: [
+        "Extremely selfish buffs",
+        "Solo LW"
+      ]
+    }
+  },
+  { 
+  name: "F1.-5 Reimu", 
+  img: "f1.-5 reimu.webp", 
+  tier: "D", 
+  opts: { atk: true, b: true },
+  explanation: {
+    pros: [
+      "aoe nuke probably and has youkai anti"
+    ],
+    cons: [
+      "self everything no fucking anom dual scaling ass stats dual attribute die"
+    ]
+    }
+  },
+  {
     name: "B1 Reisen",
     img: "b1 reisen.webp",
     tier: "D",
@@ -5328,10 +5808,31 @@ dataSet[dataSetVersion].characterData = [
       cons: [
         "Poor Anomaly Breaks",
         "Middling Spell Damage"
+      ]
+    }
+  },
+  { 
+    name: "B3 Reisen", 
+    img: "b3 reisen.webp", 
+    tier: "D", 
+    opts: { tec: true, u: true },
+    explanation: {
+      pros: [
+        "Self Buffs are Good",
+        "AoE is extremely good on killer"
+      ],
+      mixed: [
+        "Lots of useless stuff in her kit (acc down)",
+        "Elemental Combo + Bullet Types will never line up ever"
+      ],
+      cons: [
+        "Breaks Lag Behind in Modern Day, no AoE Anom breaks",
+        "Bad Killers",
+        "No Crit Atk",
+        "Divided Last Word"
       ],
       extra: [
-        "Great Voice",
-        "awful voice"
+        "Formerly top 1. A long time ago."
       ]
     }
   },
@@ -5612,6 +6113,29 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "E1 Sakuya",
+    img: "e1 sakuya.webp",
+    tier: "D",
+    opts: { dest: true, u: true },
+    explanation: {
+      pros: [
+        "Very High Damage Potential with High Crit Accuracy & Decent Killers",
+        "Self Sufficienct in Crit, Accuracy & P",
+        "Breaking Ability now up to par (good)"
+      ],
+      mixed: [
+        "Middling Self Setup in Yang Atk & Agility"
+      ],
+      cons: [
+        "Low Support",
+        "Sun locked"
+      ],
+      nitpick: [
+        "Lost her incinerate & charge in recent Buffs"
+      ]
+    }
+  },
+  {
     name: "H5 Doremy",
     img: "h5 doremy.webp",
     tier: "D",
@@ -5629,6 +6153,25 @@ dataSet[dataSetVersion].characterData = [
       ],
       extra: [
         "Spare yourself the dolls on this unit, just use them on b3 eiki"
+      ]
+    }
+  },
+  {
+    name: "H5 Yamame",
+    img: "h5 yamame.webp",
+    tier: "D",
+    opts: { heal: true, u: true },
+    explanation: {
+      pros: [
+        "Usable Last Word and AoE Damage with her Last Word having Decent Killers",
+        "Usable Utility in the form of and Barrier Restores and other Minor Traits"
+      ],
+      mixed: [
+        "elf Agi on Boost can mess up her turn order, leading to suboptimal use"
+      ],
+      cons: [
+        "AoE and Last Word are disjointed elements while she herself has no Dmg to Eff/Res, meaning if you want to use her for her AoE Nuke her Last Word becomes effectively worthless outside of being an Ikaruga Bot. Also AoE Killers are Lackluster.",
+        "Is a Dual Scaling Unit that RELIES ON HER Dual Scaling (Bad Yin Atk Stat) for her Damage, leading to her damage never being realistic ever."
       ]
     }
   },
@@ -5763,6 +6306,55 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "T5 Tenshi",
+    img: "t5 tenshi.webp",
+    tier: "D",
+    opts: { spd: true, u: true },
+    explanation: {
+      pros: [
+        "Very High Damage Potential on Last Word ",
+        "Good Debuffs & Agility Support"
+      ],
+      mixed: [
+        "RNG Barr Support"
+      ],
+      cons: [
+        "Poor AoE Spellcard Damage",
+        "Needs heavy Yang & Crit support",
+        "Anomalies are Single Target",
+        "Damage to eff means her \"crazy damage\" is often overblown to the point it could fail"
+      ],
+      extra: [
+        "*Possbily the most overblown unit of all time, in a fire stage where she is unable to nuke all enemies (dmg to eff unit) she provides less than even some C tier units",
+        "Solos 4 Ele EX"
+      ]
+    }
+  },
+  { 
+    name: "T5 Reisen", 
+    img: "t5 reisen.webp", 
+    tier: "D", 
+    opts: { dest: true, u: true },
+    explanation: {
+      pros: [
+        "Decent Yang/Crit Support",
+        "Actually Competent AoE Spellcard Damage on Killer"
+      ],
+      mixed: [
+        "Can't Dest"
+      ],
+      cons: [
+        "Breaking Sucks",
+        "Inflicts Anoms, doesn't break them.",
+        "Bad Killers",
+        "Awful just Abysmal Last Word"
+      ],
+      extra: [
+        "lol self dmg to eff up"
+      ]
+    }
+  },
+  {
     name: "W2 Suwako",
     img: "suwawa.webp",
     tier: "D",
@@ -5871,29 +6463,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "A6 Rumia",
-    img: "a6 rumia.webp",
-    tier: "D",
-    opts: { dest: true, a: true },
-    explanation: {
-      pros: [
-        "Decent Breaking Ability",
-        "p0 AoE killer means she can actuallly spell nuke. LW nuke potential is similarly not bad"
-      ],
-      boons: [
-        "Deadass has one of the best stat spreads in the game"
-      ],
-      mixed: [
-        "Acc is reliant on Inlines",
-        "Debuffs lots of Crit but nothing for Yin Def",
-        "Tends to have Damage Variance due to low innate Crit Acc and Poor Killers. Damage floor is very low."
-      ],
-      cons: [
-        "Requires Outside Support through Cards and Team Members"
-      ]
-    }
-  },
-  {
     name: "A6 Meiling",
     img: "a6 meiling.webp",
     tier: "D",
@@ -5911,6 +6480,30 @@ dataSet[dataSetVersion].characterData = [
         "Can't set up her dual scaling well",
         "Bad Killers",
         "Poor Breaking Ability"
+      ]
+    }
+  },
+  {
+    name: "A6 Patchouli",
+    img: "a6 patchouli.webp",
+    tier: "D",
+    opts: { dest: true, a: true },
+    explanation: {
+      pros: [
+        "Nice Damage Potential",
+        "Decent AoE Spell",
+        "Healthy amounts of Crit Acc"
+      ],
+      mixed: [
+        "Support & Self Setup are very Card Reliant",
+        "Dated Anomaly Breaks"
+      ],
+      cons: [
+        "Very Mixed Elements",
+        "Bad Killers"
+      ],
+      extra: [
+        "EX tier in satisfying animations"
       ]
     }
   },
@@ -6331,6 +6924,32 @@ dataSet[dataSetVersion].characterData = [
       ]
     }
   },
+  { 
+    name: "A11 Koishi", 
+    img: "a11 koishi.webp", 
+    tier: "D",  
+    opts: { spd: true, a: true },
+    explanation: {
+      pros: [
+        "1.1 Million AoE damage with Rein on killer (this is the only reason for her tier placement in D everything else is abysmal dogshit)"
+      ],
+      mixed: [
+        "Mid DMG on her LW even with killers hit. The damage ceiling is low with those slice values",
+        "Inflicts Anomalies post Spellcard",
+        "Self Setup and Debuffs are Decent but needs more help.",
+        "Good Killers are Secondary on her LW"
+      ],
+      cons: [
+        "Very Little in the way for Support",
+        "Anomaly Breaks are limited to shots",
+        "No Crit Atk"
+      ],
+      extra: [
+        "This units' main claim to fame was having her killers line up with a lot of CQ back in the day.",
+        "Solos water EX (somehow)"
+      ]
+    }
+  },
   {
     name: "A12.3 Meiling",
     img: "a12.3 Meiling.webp",
@@ -6350,22 +6969,6 @@ dataSet[dataSetVersion].characterData = [
       ],
       cons: [
         "Rather Selfish Buffs"
-      ]
-    }
-  },
-  {
-    name: "A13 Miko",
-    img: "a13 miko.webp",
-    tier: "D",
-    opts: { def: true, a: true },
-    explanation: {
-      pros: [
-        "Pretty Good Yang Def Buffs for the Party and Yang Atk Buffs for herself"
-      ],
-      cons: [
-        "RNG Anoms Post SCs",
-        "Breaks are a complete mess",
-        "Unimpressive Killers with no Crit Atk to Speak of"
       ]
     }
   },
@@ -6651,6 +7254,32 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   // E tier
+  {
+    name: "C3 Komachi",
+    img: "c3 komatits.webp",
+    tier: "E",
+    opts: { atk: true, e: true },
+    explanation: {
+      pros: [
+        "Self Setup is slightly more ok(?)"
+      ],
+      boons: [
+        "Competent ST LW (On Swimsuit)"
+      ],
+      mixed: [
+        "Gimmick is extremely niche"
+      ],
+      cons: [
+        "ST LW? On an Efes? REALLY???",
+        "Bad Killers (the sole unit they overlap is c3 youmu)",
+        "Extremely Selfish Buffs"
+      ],
+      extra: [
+        "Now capable of AoE anom breaks",
+        "\"4+ Game\" with that LW cutin..."
+      ]
+    }
+  },
   { 
   name: "F1;4 Reimu", 
   img: "f1;4 Reimu.webp", 
@@ -6753,30 +7382,6 @@ dataSet[dataSetVersion].characterData = [
       ],
       extra: [
         "ex tier was made because of her btw"
-      ]
-    }
-  },
-  { 
-    name: "B3 Reisen", 
-    img: "b3 reisen.webp", 
-    tier: "E", 
-    opts: { tec: true, u: true },
-    explanation: {
-      pros: [
-        "Self Buffs are Good"
-      ],
-      mixed: [
-        "Lots of useless stuff in her kit (acc down)",
-        "Elemental Combo + Bullet Types will never line up ever"
-      ],
-      cons: [
-        "Breaks Lag Behind in Modern Day, no AoE Anom breaks",
-        "Bad Killers",
-        "No Crit Atk",
-        "Divided Last Word"
-      ],
-      extra: [
-        "Formerly top 1. A long time ago."
       ]
     }
   },
@@ -6884,6 +7489,29 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
+    name: "B5 Medicine", 
+    img: "b5 medicine.png", 
+    tier: "E", 
+    opts: { dbf: true, u: true },
+    explanation: {
+      pros: [
+        "Very strong Spellcard 2 on Killer given proper support",
+        "Barrier Unbind + Minor Barrier Restoration is kinda useful, plus she has Acc on Graze making her Utility somewhat Usable"
+      ],
+      mixed: [
+        "Barrier Anomaly Cleanse is always a mixed bag"
+      ],
+      cons: [
+        "Lacks Buffs Everywhere",
+        "Incapable of AoE Breaking Poison on her Spellcards, where her AoE Poison Application is also RNG",
+        "Bad Killers and a Solo LW that is TRIPLE SCALING makes her useless at worst and a niche pick at best."
+      ],
+      extra: [
+        "If she can hit her killers her LW nuke becomes extremely potent. Good luck with that though"
+      ]
+    }
+  },
+  { 
     name: "E1 Remilia", 
     img: "e1 remi.webp", 
     tier: "E", 
@@ -6962,29 +7590,6 @@ dataSet[dataSetVersion].characterData = [
         "Rather Selfish, Buffs aren't that good either",
         "Solo Target LW",
         "Bad Killers"
-      ]
-    }
-  },
-  { 
-    name: "T5 Reisen", 
-    img: "t5 reisen.webp", 
-    tier: "E", 
-    opts: { dest: true, u: true },
-    explanation: {
-      pros: [
-        "Decent Yang/Crit Support"
-      ],
-      mixed: [
-        "Can't Dest"
-      ],
-      cons: [
-        "Breaking Sucks",
-        "Inflicts Anoms, doesn't break them.",
-        "Bad Killers",
-        "Awful just Abysmal Last Word"
-      ],
-      extra: [
-        "lol self dmg to eff up"
       ]
     }
   },
@@ -7193,25 +7798,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "A9 Aya", 
-    img: "a9 aya.webp", 
-    tier: "E", 
-    opts: { dbf: true, a: true },
-    explanation: {
-      mixed: [
-        "Her Buffs and Debuffs are both very mid. Barely any Yang Def Down (the important one)"
-      ],
-      cons: [
-        "Soupy & Dated Breaks",
-        "Her Killers are Bad",
-        "Needs a lot of Support. Even then her damage and util is still bad"
-      ],
-      extra: [
-        "at least her theme is nice"
-      ]
-    }
-  },
-  { 
     name: "A10 Kanako", 
     img: "a10 kanko (why is bitch so big wtf).webp", 
     tier: "E", 
@@ -7264,32 +7850,6 @@ dataSet[dataSetVersion].characterData = [
         "Breaking Ability is Bad, Tri-Element LW",
         "No Crit Atk",
         "Lacks Supp/Util, big victim of Powercreep"
-      ]
-    }
-  },
-  { 
-    name: "A11 Koishi", 
-    img: "a11 koishi.webp", 
-    tier: "E", 
-    opts: { spd: true, a: true },
-    explanation: {
-      pros: [
-        "Actually Capable AoE Spell with Decent Killers too (it's above base fishi in terms of dmg)"
-      ],
-      mixed: [
-        "Mid DMG on her LW even with killers hit. The damage ceiling is low with those slice values",
-        "Inflicts Anomalies post Spellcard",
-        "Self Setup and Debuffs are Decent but needs more help.",
-        "Good Killers are Secondary on her LW"
-      ],
-      cons: [
-        "Very Little in the way for Support",
-        "Anomaly Breaks are limited to shots",
-        "No Crit Atk"
-      ],
-      extra: [
-        "This units' main claim to fame was having her killers line up with a lot of CQ back in the day.",
-        "Solos water EX (somehow)"
       ]
     }
   },
@@ -7351,6 +7911,22 @@ dataSet[dataSetVersion].characterData = [
       ],
       extra: [
         "note: yoshika's lore is actually so good wtf. yoshika x kasen forever"
+      ]
+    }
+  },
+  {
+    name: "A13 Miko",
+    img: "a13 miko.webp",
+    tier: "E",
+    opts: { def: true, a: true },
+    explanation: {
+      pros: [
+        "Pretty Good Yang Def Buffs for the Party and Yang Atk Buffs for herself"
+      ],
+      cons: [
+        "RNG Anoms Post SCs",
+        "Breaks are a complete mess",
+        "Unimpressive Killers with no Crit Atk to Speak of"
       ]
     }
   },
@@ -7643,6 +8219,22 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
+    name: "L1 Nareko", 
+    img: "l1 nareko.webp", 
+    tier: "E", 
+    opts: { def: true, g: true },
+    explanation: {
+      pros: [
+        "has 3 def down on lw",
+        "best breaks in e tier"
+      ],
+      cons: [
+        "bad buffs",
+        "bad damage"
+      ]
+    }
+  },
+  { 
     name: "L1 Nue", 
     img: "l1 nue.webp", 
     tier: "E", 
@@ -7710,6 +8302,21 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
+    name: "L1 Shizuha", 
+    img: "l1 shizuha.webp", 
+    tier: "E", 
+    opts: { supp: true, g: true },
+    explanation: {
+      pros: [
+        "HUGE party 1.5p on rein",
+        "AoE and LW can nuke Oni killer stages unironically"
+      ],
+      cons: [
+        "0/10 in anything else in her kit you know the drill"
+      ]
+    }
+  },
+  { 
     name: "L1 Toyohime", 
     img: "l1 toyohime.webp", 
     tier: "E", 
@@ -7729,6 +8336,20 @@ dataSet[dataSetVersion].characterData = [
       ],
       extra: [
         "She has a good amount of main story farms and she's one of the best purple heart slaves in the game. Truly a queen of queens."
+      ]
+    }
+  },
+  { 
+    name: "L1 Yorihime", 
+    img: "l1 yorihime.webp", 
+    tier: "E", 
+    opts: { spd: true, g: true },
+    explanation: {
+      pros: [
+        "Aoe nuke maybe with high killer"
+      ],
+      cons: [
+        "wdym the 6 year old unit has nothing to offer except damage"
       ]
     }
   },
@@ -7819,17 +8440,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "Aa Cirno", 
-    img: "yukkuri cirno.webp", 
-    tier: "Yukkuri", 
-    opts: { atk: true, y: true },
-    explanation: {
-      pros: [
-        "Wait, she has the budget Mima skill and p0 killers? Ummmm???"
-      ]
-    }
-  },
-  { 
     name: "Aa Reimu", 
     img: "yukkuri reimu.webp", 
     tier: "Yukkuri", 
@@ -7841,13 +8451,40 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "Aa Yuyuko", 
-    img: "Aa Yuyuko.webp", 
+    name: "Aa Sakuya", 
+    img: "aa sakuya.webp", 
     tier: "Yukkuri", 
-    opts: { dbf: true, y: true },
+    opts: { heal: true, y: true },
     explanation: {
       pros: [
-        "Debuff!!!!!!!!!!!"
+        "has debuffs and ssome buffs"
+      ],
+      mixed: [
+        "Kinda selfish and only really has party barrier cleanse",
+        "is mixed lol"
+      ]
+    }
+  },
+  { 
+    name: "Aa Cirno", 
+    img: "yukkuri cirno.webp", 
+    tier: "Yukkuri", 
+    opts: { atk: true, y: true },
+    explanation: {
+      pros: [
+        "Wait, she has the budget Mima skill and p0 killers? Ummmm???"
+      ]
+    }
+  },
+  { 
+    name: "Aa Youmu", 
+    img: "Aa youmu.webp", 
+    tier: "Yukkuri", 
+    opts: { tec: true, y: true },
+    explanation: {
+      pros: [
+        "A selfish yukkuri with 10% agi scale??",
+        "Excellent."
       ]
     }
   },
@@ -7863,14 +8500,13 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "Aa Youmu", 
-    img: "Aa youmu.webp", 
+    name: "Aa Yuyuko", 
+    img: "Aa Yuyuko.webp", 
     tier: "Yukkuri", 
-    opts: { tec: true, y: true },
+    opts: { dbf: true, y: true },
     explanation: {
       pros: [
-        "A selfish yukkuri with 10% agi scale??",
-        "Excellent."
+        "Debuff!!!!!!!!!!!"
       ]
     }
   },
@@ -7890,6 +8526,17 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
+    name: "Aa Marisa", 
+    img: "yukkuri marisa.webp", 
+    tier: "Yukkuri", 
+    opts: { supp: true, y: true },
+    explanation: {
+      pros: [
+        "Party Crit Atk Up & some small P support"
+      ]
+    }
+  },
+  { 
     name: "Aa Alice", 
     img: "Aa alice.webp", 
     tier: "Yukkuri", 
@@ -7901,14 +8548,14 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "Aa Marisa", 
-    img: "yukkuri marisa.webp", 
-    tier: "Yukkuri", 
-    opts: { supp: true, y: true },
-    explanation: {
-      pros: [
-        "Party Crit Atk Up & some small P support"
-      ]
-    }
+  name: "Aa Satori", 
+  img: "aa satori.webp", 
+  tier: "Yukkuri", 
+  opts: { spd: true, y: true },
+  explanation: {
+    pros: [
+      "she has agi reso + agi up????"
+    ]
   }
+}
 ];
