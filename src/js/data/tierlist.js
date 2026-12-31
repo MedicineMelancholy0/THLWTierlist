@@ -33,7 +33,7 @@ dataSet[dataSetVersion].characterData = [
   { 
     name: "D8 Alice", 
     img: "d8 alice.webp", 
-    tier: "EX", 
+    tier: "PH", 
     opts: { p: true, tec: true },
     explanation: {
       pros: [
@@ -60,7 +60,7 @@ dataSet[dataSetVersion].characterData = [
   { 
     name: "L0o Satori", 
     img: "lo satori.webp", 
-    tier: "EX", 
+    tier: "PH", 
     opts: { p: true, dbf: true },
     explanation: {
       pros: [
@@ -81,6 +81,73 @@ dataSet[dataSetVersion].characterData = [
       extra: [
         "her actual use will largely be as a l0g gengetsu but in just yang comps, which works quite well. In general she will run out of things to complain about lol? How funny",
         "Solos 5 ele ex (infinite barrier lmao)"
+      ]
+    }
+  },
+  { 
+    name: "A16æ Okina", 
+    img: "a16ae okina.webp", 
+    tier: "PH", 
+    opts: { tec: true, ph: true },
+    explanation: {
+      pros: [
+        "Insane practical damage boosted by 50% Damage to Res, Atk Anoms with 7/7 Early Breaks makes this unit effectively a Yang Froyo with an amazing skillset that allows her to retain gimmick for her gauge 3.",
+        "Agility is in a good range for both supporting units as a Gengbot (especially since her targets are Yang Hard units) and to function as a nuker with a higher agi supporter"
+      ],
+      mixed: [
+        "Fitting a gengbot role herself is hard for her due to lack of additional agi and the overall low buffs outside of Yang Hard but as a damage unit this doesnt ever matter and it moreso benefits her usage of atk anoms much more."
+      ],
+      cons: [
+        "Has precisely zero acc in her kit which doesnt affect her breaker role as she has sure-hit but it sure as hell hurts her damage role lol",
+        "Damage is cleanly cleaved into three thanks to being dual scaling where she has next to no scaling buffs for last gauge which can make her lw damage end up mid despite the atrociously high calc number kinda like smiko"
+      ]
+    }
+  },
+  { 
+    name: "Ce1# Sakuya", 
+    img: "ce1# sakuya.webp", 
+    tier: "PH", 
+    opts: { dbf: true, e: true },
+    explanation: {
+      pros: [
+        "Broken supportive gimmick - perma 3 yang def down with good res damage potential makes her universally powerful for basically any good yang unit",
+        "Has accuracy to back her up with actually hitting things (mentioned because NN fucking hates nysen)",
+        "Literally similar utility to nysen and better support matchup to back her up"
+      ],
+      mixed: [
+        "No party sp and her aoe killer range is deceivingly high (parapres) so she's more or less in a supportive role (which will be explained in a bit)."
+      ],
+      cons: [
+        "Her most immediate problem is that she's a mono blind unit in the game of ZERO yang blind units compatible for her, so her ability to support weaker units is basically nonexistent. Supporting her is kind of an issue since her blind inflict is also paired with her perma def down. For her supportive role, this isn't a problem for stronger instant break units that do not care about said restrictions like PH Okina, C3 Yuyuko. Not as much of an issue if more good yang blinds appear but I won't count on it. ",
+        "Her agi is actually slow for supporting any modern high agility/slicing units which would require her self fast to outspeed them which would impede on her other gimmicks that makes her especially stand out and her overall buffs are still pretty low so she still needs someone to self sustain their buffs (but not as much glaringly immediate as nysen). This isn't a problem if she hits anti however, so all is good, just make her a nuker whenever possible since it's a more comfortable role."
+      ],
+      extra: [
+        "Note: This unit is SO overtuned it's boring kit design. If you noticed with the amount of mentions in this, she copied everything from nysen's kit and removed most of the flaws and that's just very lazy. However her and nysen makes up to -11 yang def down per turn which is very funny so we're forgiving her (this is bias from a specific person)"
+      ],
+      dates: [
+        "Last updated 1/1/2027"
+      ]
+    }
+  },
+  { 
+    name: "L0r Byakuren", 
+    img: "l0r byakuren.webp", 
+    tier: "EX", 
+    opts: { p: true, def: true },
+    explanation: {
+      pros: [
+        "John damage with 60% dmg to eff + res, atk anom, insane sk3 scale, self sufficient buffs all round and wide range of anti, aoe def down bis that makes her usable everywhere",
+        "Insane acc replenishment girl is NOT missing 😭, also good sp which basically makes any 4 para breakers usable for her "
+      ],
+      boons: [
+        "7/4 break albeit really slow + no good overflow so this is more situational for supporting yang hard units who are notoriously slower anyways"
+      ],
+      mixed: [
+        "She doesn't actually provide the atk anom herself so she will need support still",
+        "Reliance on a yang gengbot is somewhat high"
+      ],
+      dates: [
+        "Last updated 30/10/2026"
       ]
     }
   },
@@ -142,43 +209,26 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "A16æ Okina", 
-    img: "a16ae okina.webp", 
+    name: "Ce9# Remilia", 
+    img: "ce9# remilia.webp", 
     tier: "EX", 
-    opts: { tec: true, ph: true },
+    opts: { e: true, supp: true },
     explanation: {
       pros: [
-        "Insane practical damage boosted by 50% Damage to Res, Atk Anoms with 7/7 Early Breaks makes this unit effectively a Yang Froyo with an amazing skillset that allows her to retain gimmick for her gauge 3.",
-        "Agility is in a good range for both supporting units as a Gengbot (especially since her targets are Yang Hard units) and to function as a nuker with a higher agi supporter"
+        "Yang 7/4 Poison breaker with double self fast, immense amount of party sp, support literally covers everything you want as a slice yang unit (acc/crit atk/yang atk/agi) BY BULK and she also has a conveniently good skill matchup to toggle between 2 gauges as usual.",
+        "If that's not enough, NN decides that all of her attacks have good anti (human/youkai/god/servant) with decent res damage for someone who doesn't have dmg to res up. Which means she also works as a nuker when paired with a more specialized supporter breaker for her (Bl4 being the best one)"
       ],
       mixed: [
-        "Fitting a gengbot role herself is hard for her due to lack of additional agi and the overall low buffs outside of Yang Hard but as a damage unit this doesnt ever matter and it moreso benefits her usage of atk anoms much more."
+        "Her breaks aren't exactly early so she cannot do two roles at once",
+        "As mentioned, she doesn't have damage to res so her performance as a nuker is more or less not as great as specialized nukers of the same tier due to the reliance in more specialized supporters or other yang gengs in general that we don't have because she is one.",
+        "Doesn't really have debuffs in LW and the only thing that separates her from Cs2 is literally just that.",
+        "Can't support if they don't have poison inflict in skill lmao."
       ],
-      cons: [
-        "Has precisely zero acc in her kit which doesnt affect her breaker role as she has sure-hit but it sure as hell hurts her damage role lol",
-        "Damage is cleanly cleaved into three thanks to being dual scaling where she has next to no scaling buffs for last gauge which can make her lw damage end up mid despite the atrociously high calc number kinda like smiko"
-      ]
-    }
-  },
-  { 
-    name: "L0r Byakuren", 
-    img: "l0r byakuren.webp", 
-    tier: "EX", 
-    opts: { p: true, def: true },
-    explanation: {
-      pros: [
-        "John damage with 60% dmg to eff + res, atk anom, insane sk3 scale, self sufficient buffs all round and wide range of anti, aoe def down bis that makes her usable everywhere",
-        "Insane acc replenishment girl is NOT missing 😭, also good sp which basically makes any 4 para breakers usable for her "
-      ],
-      boons: [
-        "7/4 break albeit really slow + no good overflow so this is more situational for supporting yang hard units who are notoriously slower anyways"
-      ],
-      mixed: [
-        "She doesn't actually provide the atk anom herself so she will need support still",
-        "Reliance on a yang gengbot is somewhat high"
+      extra: [
+        "Note: Guys what's wrong with these 2 New years, they're literally just upgraded versions of the last New Years, these are lazy kit designs. But overall, she does have the gengbot job for yang (finally) and surely she can help the stupid yang poison to work now with her fucking perfect supportive kit."
       ],
       dates: [
-        "Last updated 30/10/2026"
+        "Last updated 1/1/2027"
       ]
     }
   },
