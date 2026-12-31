@@ -290,6 +290,21 @@
   </div>
 <br>
 
+<!-- PH -->
+<div class="tier-group" id="tier-group-PH">
+  <div class="tier-section">
+    <div class="tiers" onclick="toggleTierRow('PH')">
+      <img src="src/assets/tiers/ph.png" class="tier-banner" alt="PH Tier">
+    </div>
+    <div class="tier-expl" onclick="openModal('ph-tier-modal')">
+      Tier Explanation (ORDERED) <span class="unit-count">(0 Units)</span>
+    </div>
+  </div>
+
+  <div id="PH" class="tier-row"></div>
+  <hr class="tier-divider">
+</div>
+
 <!-- EX -->
 <div class="tier-group" id="tier-group-EX">
   <div class="tier-section">
@@ -444,7 +459,7 @@
 <!-- Main display logic after tierlist.js finishes executing -->
 <script>
   let characters = [];
-  const activeTiers = ["EX", "SS", "S", "A", "B", "C", "D", "E", "Yukkuri"];
+  const activeTiers = ["PH", "EX", "SS", "S", "A", "B", "C", "D", "E", "Yukkuri"];
 
   document.addEventListener("DOMContentLoaded", () => {
   // 1. Initialize dataset
@@ -786,6 +801,7 @@
       <div class="con">
         <span class="close-btn" onclick="closeModal('changelog-modal')">&times;</span>
         <div class="sub-header header-pro">Changelog</div>
+        <p class="modal-p">1/1/27 ~ Happy New Year! Added PH Tier consisting of D8 Alice, L0o Satori, A16ae Okina, and the new Ce1# Sakuya. Added Ce9# Remilia to EX.</p>
         <p class="modal-p">21/12/26 ~ Added A8& Eirin to A and D8.-5 Youmu to C. Downtiered C3 Komachi to E.</p>
         <p class="modal-p">14/12/26 ~ Added C5= Keine to SS.</p>
         <p class="modal-p">7/12/26 ~ Added C5= Yuuka to A. Downtiered Lm1 Mugetsu to A. Downtiered A15& Clownpiece and A15.3& Doremy to B.</p>
@@ -1002,6 +1018,18 @@
         <p class="modal-p"><b>Will you ever make a story card tierlist?</b></p>
         <p class="modal-p">No and we never will. The issue is, by design, theyre all supposed to be puzzle pieces. So the only real way to rate them is how often they can be used as such.</p>
 
+      </div>
+    </div>
+  </div>
+
+  <div id="ph-tier-modal" class="modal">
+    <div class="modal-overlay">
+      <div class="con">
+        <span class="close-btn" onclick="closeModal('ph-tier-modal')">&times;</span>
+        <div class="sub-header header-pro">PH Tier Explanation</div>
+        <p class="modal-p">
+          Characters that are universal in every aspect and are basically a must-have pairing for most units in the game, with next to no real flaws capable of holding them back even in anti-shill content. 
+        </p>
       </div>
     </div>
   </div>
@@ -1361,16 +1389,30 @@ document.addEventListener('DOMContentLoaded', () => {
 <!-- piss ass stats -->
 <script>
 
-const TIER_SCORES = { EX: 8, SS: 7, S: 6, A: 5, B: 4, C: 3, D: 2, E:1 };
+const TIER_SCORES = { PH: 60, EX: 36, SS: 22, S: 13, A: 8, B: 4, C: 2, D: 1.5, E: 1 };
+
+function scoreToTierLabel(avg) {
+  let closestTier = "E";
+  let smallestDiff = Infinity;
+
+  for (const [tier, score] of Object.entries(TIER_SCORES)) {
+    const diff = Math.abs(avg - score);
+    if (diff < smallestDiff) {
+      smallestDiff = diff;
+      closestTier = tier;
+    }
+  }
+  return closestTier;
+}
 
 const TIER_COLORS = {
-  EX: "#e91e8f", SS: "#8e5bd6", S: "#e8b4b8", A: "#f0af6e",
+  PH: "#e0b324", EX: "#e91e8f", SS: "#8e5bd6", S: "#e8b4b8", A: "#f0af6e",
   B: "#8fbf82", C: "#5aa9e6", D: "#6a41db", E: "#cf9a5c"
 };
 
-const SCORE_TIER_LABELS = { 8: "EX", 7: "SS", 6: "S", 5: "A", 4: "B", 3: "C", 2: "D", 1: "E" };
+const SCORE_TIER_LABELS = { 9: "PH", 8: "EX", 7: "SS", 6: "S", 5: "A", 4: "B", 3: "C", 2: "D", 1: "E" };
 function scoreToTierLabel(avg) {
-  const rounded = Math.min(8, Math.max(1, Math.round(avg)));
+  const rounded = Math.min(9, Math.max(1, Math.round(avg)));
   return SCORE_TIER_LABELS[rounded];
 }
 
@@ -1449,23 +1491,25 @@ function renderStats() {
   });
 
   const rarityStats = computeAveragesByGroup(characters, RARITY_KEYS);
+  const maxRarityVal = Math.max(1, ...rarityStats.map(r => r.value));
   renderVBarChart(document.getElementById("stats-rarity"), rarityStats, {
-    maxValue: 8,
+    maxValue: maxRarityVal, // scales bars cleanly to the highest rarity average
     colorFn: () => "#d4a017",
     renderTop: row => row.count === 0
       ? `<div class="vbar-tier">—</div>`
       : `<div class="vbar-tier">${scoreToTierLabel(row.value)}</div><div class="vbar-count">(${row.count})</div>`,
-    tooltip: row => `${row.label} — avg ${row.value.toFixed(1)}, ${row.count} characters`
+    tooltip: row => `${row.label} — weighted avg ${row.value.toFixed(1)}, ${row.count} characters`
   });
 
   const classStats = computeAveragesByGroup(characters, CLASS_KEYS);
+  const maxClassVal = Math.max(1, ...classStats.map(c => c.value));
   renderVBarChart(document.getElementById("stats-class"), classStats, {
-    maxValue: 8,
+    maxValue: maxClassVal, // stops all class bars from hugging the bottom
     colorFn: () => "#a83232",
     renderTop: row => row.count === 0
       ? `<div class="vbar-tier">—</div>`
       : `<div class="vbar-tier">${scoreToTierLabel(row.value)}</div><div class="vbar-count">(${row.count})</div>`,
-    tooltip: row => `${row.label} — avg ${row.value.toFixed(1)}, ${row.count} characters`
+    tooltip: row => `${row.label} — weighted avg ${row.value.toFixed(1)}, ${row.count} characters`
   });
 }
 
