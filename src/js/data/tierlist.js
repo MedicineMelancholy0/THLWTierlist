@@ -104,32 +104,6 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   { 
-    name: "Ce1# Sakuya", 
-    img: "ny sakuya.webp", 
-    tier: "PH", 
-    opts: { dbf: true, e: true },
-    explanation: {
-      pros: [
-        "Broken supportive gimmick - perma 3 yang def down with good res damage potential makes her universally powerful for basically any good yang unit",
-        "Has accuracy to back her up with actually hitting things (mentioned because NN fucking hates nysen)",
-        "Literally similar utility to nysen and better support matchup to back her up"
-      ],
-      mixed: [
-        "No party sp and her aoe killer range is deceivingly high (parapres) so she's more or less in a supportive role (which will be explained in a bit)."
-      ],
-      cons: [
-        "Her most immediate problem is that she's a mono blind unit in the game of ZERO yang blind units compatible for her, so her ability to support weaker units is basically nonexistent. Supporting her is kind of an issue since her blind inflict is also paired with her perma def down. For her supportive role, this isn't a problem for stronger instant break units that do not care about said restrictions like PH Okina, C3 Yuyuko. Not as much of an issue if more good yang blinds appear but I won't count on it. ",
-        "Her agi is actually slow for supporting any modern high agility/slicing units which would require her self fast to outspeed them which would impede on her other gimmicks that makes her especially stand out and her overall buffs are still pretty low so she still needs someone to self sustain their buffs (but not as much glaringly immediate as nysen). This isn't a problem if she hits anti however, so all is good, just make her a nuker whenever possible since it's a more comfortable role."
-      ],
-      extra: [
-        "Note: This unit is SO overtuned it's boring kit design. If you noticed with the amount of mentions in this, she copied everything from nysen's kit and removed most of the flaws and that's just very lazy. However her and nysen makes up to -11 yang def down per turn which is very funny so we're forgiving her (this is bias from a specific person)"
-      ],
-      dates: [
-        "Last updated 1/1/2027"
-      ]
-    }
-  },
-  { 
     name: "L0r Byakuren", 
     img: "l0r byakuren.webp", 
     tier: "EX", 
@@ -205,6 +179,32 @@ dataSet[dataSetVersion].characterData = [
       extra: [
         "Has nn bias because nn loves the color red so her secondary killer is bluemu secondary killer but better????",
         "DS Solo Count: IDK a lot"
+      ]
+    }
+  },
+  { 
+    name: "Ce1# Sakuya", 
+    img: "ny sakuya.webp", 
+    tier: "EX", 
+    opts: { dbf: true, e: true },
+    explanation: {
+      pros: [
+        "Broken supportive gimmick - perma 3 yang def down with good res damage potential makes her universally powerful for basically any good yang unit",
+        "Has accuracy to back her up with actually hitting things (mentioned because NN fucking hates nysen)",
+        "Literally similar utility to nysen and better support matchup to back her up"
+      ],
+      mixed: [
+        "No party sp and her aoe killer range is deceivingly high (parapres) so she's more or less in a supportive role (which will be explained in a bit)."
+      ],
+      cons: [
+        "Her most immediate problem is that she's a mono blind unit in the game of ZERO yang blind units compatible for her, so her ability to support weaker units is basically nonexistent. Supporting her is kind of an issue since her blind inflict is also paired with her perma def down. For her supportive role, this isn't a problem for stronger instant break units that do not care about said restrictions like PH Okina, C3 Yuyuko. Not as much of an issue if more good yang blinds appear but I won't count on it. ",
+        "Her agi is actually slow for supporting any modern high agility/slicing units which would require her self fast to outspeed them which would impede on her other gimmicks that makes her especially stand out and her overall buffs are still pretty low so she still needs someone to self sustain their buffs (but not as much glaringly immediate as nysen). This isn't a problem if she hits anti however, so all is good, just make her a nuker whenever possible since it's a more comfortable role."
+      ],
+      extra: [
+        "Note: This unit is SO overtuned it's boring kit design. If you noticed with the amount of mentions in this, she copied everything from nysen's kit and removed most of the flaws and that's just very lazy. However her and nysen makes up to -11 yang def down per turn which is very funny so we're forgiving her (this is bias from a specific person)"
+      ],
+      dates: [
+        "Last updated 1/1/2027"
       ]
     }
   },
