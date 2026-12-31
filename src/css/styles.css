@@ -268,6 +268,10 @@ body.small-icons .expl {
   margin: 0 auto 28px auto;    
 }
 
+#PH {
+  background-color: rgba(46, 84, 88, 0.4);
+}
+
 #EX {
   background-color: rgba(333, 10, 91, 0.4);
 }
@@ -305,6 +309,10 @@ body.small-icons .expl {
 }
 
 /* Custom Tier Opacities for Light Mode */
+:root:has(#mode_light:checked) #EX {
+  background-color: rgba(202, 209, 65, 0.6);
+}
+
 :root:has(#mode_light:checked) #EX {
   background-color: rgba(255, 10, 91, 0.6);
 }
@@ -516,6 +524,10 @@ body.small-icons .expl {
 
 :root:has(#mode_light:checked) .cname {
   color: #ffff;
+}
+
+#PH .cname {
+  background-color: rgba(46, 84, 88, 0.7);
 }
 
 #EX .cname {
