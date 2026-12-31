@@ -105,7 +105,7 @@ dataSet[dataSetVersion].characterData = [
   },
   { 
     name: "Ce1# Sakuya", 
-    img: "ce1# sakuya.webp", 
+    img: "ny sakuya.webp", 
     tier: "PH", 
     opts: { dbf: true, e: true },
     explanation: {
@@ -210,7 +210,7 @@ dataSet[dataSetVersion].characterData = [
   },
   { 
     name: "Ce9# Remilia", 
-    img: "ce9# remilia.webp", 
+    img: "ny remilia.webp", 
     tier: "EX", 
     opts: { e: true, supp: true },
     explanation: {
